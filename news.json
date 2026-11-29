@@ -1,6 +1,6 @@
 {
- "version": 233,
- "updated": "2026-11-28T21:39:54Z",
+ "version": 234,
+ "updated": "2026-11-29T02:57:40Z",
  "fallback": "en",
  "regions": [
   {
@@ -14,6 +14,46 @@
     "LU"
    ],
    "items": [
+    {
+     "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+     "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+     "time": "2026-11-29T01:43:27Z"
+    },
+    {
+     "title": "Erdbeben in Kalifornien verursacht leichte Schäden",
+     "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
+     "time": "2026-11-29T01:42:59Z"
+    },
+    {
+     "title": "1.000 Polizisten bei Razzia gegen Dynamo-Ultras in Dresden – vier Haftbefehle vollstreckt",
+     "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/polizei-straftaten-kriminelle-vereinigung,razzia-ultras-dynamo-dresden-100.html",
+     "time": "2026-11-28T23:32:08Z"
+    },
+    {
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13004.html",
+     "time": "2026-11-28T23:19:05Z"
+    },
+    {
+     "title": "Parteitag stimmt gegen stärkere Abgrenzung des BSW von der AfD - prominente Parteiaustritte",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1691828.html",
+     "time": "2026-11-28T23:07:43Z"
+    },
+    {
+     "title": "Jusos sprechen sich auf Bundeskongress für Frau an der Spitze der SPD aus",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1691830.html",
+     "time": "2026-11-28T23:07:01Z"
+    },
+    {
+     "title": "Kabayel verteidigt WM-Titel im Schwergewicht",
+     "url": "https://www.sportschau.de/regional/wdr/wdr-handtuch-fliegt-frueh-kabayel-verteidigt-wm-titel-im-schwergewicht-100.html",
+     "time": "2026-11-28T23:05:00Z"
+    },
+    {
+     "title": "Union trennt sich von Trainer Lustrinelli",
+     "url": "https://www.sportschau.de/regional/rbb/rbb-union-trennt-sich-von-trainer-lustrinelli-heldt-muss-zum-saisonende-gehen-102.html",
+     "time": "2026-11-28T22:16:23Z"
+    },
     {
      "title": "New York feiert 100. Thanksgiving-Parade nach",
      "url": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
@@ -30,49 +70,9 @@
      "time": "2026-11-28T19:33:43Z"
     },
     {
-     "title": "Keine schärfere Abgrenzung des BSW von der AfD: Parteiaustritte nach Abstimmung auf Parteitag",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1691750.html",
-     "time": "2026-11-28T19:18:10Z"
-    },
-    {
      "title": "Jan-Peter Bartels, ARD Berlin, zur Diskussion über den Entwurf für die Rentenreform",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1691746.html",
      "time": "2026-11-28T19:18:09Z"
-    },
-    {
-     "title": "Tag der Krebsvorsorge: HPV-Impfung gegen Gebärmutterhalskrebs",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1691754.html",
-     "time": "2026-11-28T19:18:07Z"
-    },
-    {
-     "title": "Moderne Kunst auf 50.000 Quadratmetern: Eröffnung des Kanal-Museums in Brüssel",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1691756.html",
-     "time": "2026-11-28T19:18:02Z"
-    },
-    {
-     "title": "1.000 Polizisten bei Razzia gegen Dynamo-Ultras in Dresden - drei Haftbefehle vollstreckt",
-     "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/polizei-straftaten-kriminelle-vereinigung,razzia-ultras-dynamo-dresden-100.html",
-     "time": "2026-11-28T19:16:51Z"
-    },
-    {
-     "title": "AfD und Grüne kritisieren BSW für Parteitagsbeschluss",
-     "url": "https://www.tagesschau.de/inland/bsw-afd-gruene-kritik-100.html",
-     "time": "2026-11-28T19:10:23Z"
-    },
-    {
-     "title": "\"No-Name\" Jana Fritz sorgt für Furore",
-     "url": "https://www.sportschau.de/regional/br/br-no-name-jana-fritz-sorgt-bei-alice-robinsons-sieg-fuer-furore-102.html",
-     "time": "2026-11-28T18:42:29Z"
-    },
-    {
-     "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
-     "time": "2026-11-28T18:08:12Z"
-    },
-    {
-     "title": "Kimmich verliert die Nerven, Bayern wichtige Punkte - 0:0 beim Hamburger SV",
-     "url": "https://www.sportschau.de/fussball/bundesliga/kimmich-verliert-die-nerven-bayern-wichtige-punkte,spielbericht-hamburger-sv-bayern-muenchen-102.html",
-     "time": "2026-11-28T17:59:49Z"
     }
    ]
   },
@@ -85,6 +85,16 @@
    ],
    "items": [
     {
+     "title": "Krieg im Nahen Osten – Ärzte ohne Grenzen: Mitarbeiter bei israelischem Angriff getötet",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-aerzte-ohne-grenzen-mitarbeiter-bei-israelischem-angriff-getoetet",
+     "time": "2026-11-28T21:42:56Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Ukraine: Tote und Verletzte nach Angriffen im Norden des Landes",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-tote-und-verletzte-nach-angriffen-im-norden-des-landes",
+     "time": "2026-11-28T21:42:52Z"
+    },
+    {
      "title": "2:2 im Rheinpark – Der FCZ wahrt in Vaduz seine lange Ungeschlagenheit",
      "url": "https://www.srf.ch/sport/fussball/super-league/2-2-im-rheinpark-der-fcz-wahrt-in-vaduz-seine-lange-ungeschlagenheit",
      "time": "2026-11-28T21:38:40Z"
@@ -93,11 +103,6 @@
      "title": "Verstörendes Überwachungsvideo – Was ist bekannt zur tödlichen Spitalgewalt in Kroatien?",
      "url": "https://www.srf.ch/news/international/verstoerendes-ueberwachungsvideo-was-ist-bekannt-zur-toedlichen-spitalgewalt-in-kroatien",
      "time": "2026-11-28T20:32:54Z"
-    },
-    {
-     "title": "Krieg im Nahen Osten – Ärzte ohne Grenzen: Mitarbeiter bei israelischem Angriff getötet",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-aerzte-ohne-grenzen-mitarbeiter-bei-israelischem-angriff-getoetet",
-     "time": "2026-11-28T20:29:23Z"
     },
     {
      "title": "Wohl Fahrlässigkeit – Zehn Schüler bei Explosion in Afghanistan getötet",
@@ -138,11 +143,6 @@
      "title": "Delegiertenversammlung – Die Mitte will keine neuen Atomkraftwerke zulassen",
      "url": "https://www.srf.ch/news/schweiz/delegiertenversammlung-die-mitte-will-keine-neuen-atomkraftwerke-zulassen",
      "time": "2026-11-28T17:10:19Z"
-    },
-    {
-     "title": "Bundesratskandidat – Beim Töchterchen schmilzt der Hardliner Thomas Aeschi",
-     "url": "https://www.srf.ch/news/schweiz/bundesratskandidat-beim-toechterchen-schmilzt-der-hardliner-thomas-aeschi",
-     "time": "2026-11-28T16:58:02Z"
     }
    ]
   },
@@ -156,6 +156,16 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "La Russa, sincera e affettuosa vicinanza al ministro Roccella",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/la-russa-sincera-e-affettuosa-vicinanza-al-ministro-roccella_42cfe6c0-919b-4b7f-b158-abf89bcd7a3e.html",
+     "time": "2026-11-28T22:09:39Z"
+    },
+    {
+     "title": "Meloni, si vergogni chi ha superato limite decenza, vicina a Roccella",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/meloni-si-vergogni-chi-ha-superato-limite-decenza-vicina-a-roccella_624abe99-568a-4868-9721-00a43fdf0857.html",
+     "time": "2026-11-28T22:05:45Z"
+    },
     {
      "title": "Kiev, 'colpita unità di élite russa a Berdyansk, 30 morti e 70 feriti'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/kiev-colpita-unita-di-elite-russa-a-berdyansk-30-morti-e-70-feriti_b498477f-6280-4da0-bb5b-5bbec2f4950c.html",
@@ -195,16 +205,6 @@
      "title": "MotoGp: Valencia; Bezzecchi vince la sprint, Marc Marquez chiude 13/o dopo penalità",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/motogp-valencia-bezzecchi-vince-la-sprint-marc-marquez-chiude-13o-dopo_ed70efee-e23d-4748-a268-c863fde05d1d.html",
      "time": "2026-11-28T14:47:30Z"
-    },
-    {
-     "title": "Caso Diaco-Ravagnani, anche il Garante per la Privacy accende un faro",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/caso-diaco-ravagnani-anche-il-garante-per-la-privacy-accende-un-faro_5dee5333-3634-4242-97e8-d460143b1087.html",
-     "time": "2026-11-28T14:15:27Z"
-    },
-    {
-     "title": "Lupi (Nm), sostegno a Kiev ma contrari a una escalation nel Mediterraneo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/lupi-nm-sostegno-a-kiev-ma-contrari-a-una-escalation-nel-mediterraneo_6af2ff0c-4322-47cb-829c-e08cc574d044.html",
-     "time": "2026-11-28T13:40:17Z"
     }
    ]
   },
