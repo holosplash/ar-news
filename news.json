@@ -1,6 +1,6 @@
 {
- "version": 237,
- "updated": "2026-11-30T02:09:39Z",
+ "version": 238,
+ "updated": "2026-11-30T12:10:58Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "BSW sucht weiter überparteilichen Ministerpräsidenten für Sachsen-Anhalt",
-     "url": "https://www.tagesschau.de/inland/landtagswahlen/sachsen-anhalt-kandidatensuche-ministerpraesident-bsw-wittig-100.html",
-     "time": "2026-11-30T01:34:32Z"
+     "title": "Hannover: Brand in Studentenwohnheim - jetzt ermittelt die Polizei",
+     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/brand-in-studentenwohnheim-polizei-ermittelt-gegen-bewohner,wohnheim-104.html",
+     "time": "2026-11-30T12:08:51Z"
     },
     {
-     "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
-     "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
-     "time": "2026-11-30T00:04:18Z"
+     "title": "Kanzler Merz zu Papstaudienz und politischen Gesprächen in Rom",
+     "url": "https://www.tagesschau.de/ausland/europa/merz-papst-leo-audienz-100.html",
+     "time": "2026-11-30T11:59:28Z"
     },
     {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13010.html",
-     "time": "2026-11-29T23:23:02Z"
+     "title": "Israelische Siedler greifen Journalisten im Westjordanland an",
+     "url": "https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html",
+     "time": "2026-11-30T11:34:15Z"
     },
     {
-     "title": "Leipzigs Baumgartner schießt Freiburg von der Spitze",
-     "url": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
-     "time": "2026-11-29T23:00:37Z"
+     "title": "Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck",
+     "url": "https://www.tagesschau.de/ausland/europa/internationaler-strafgerichtshof-umgang-sanktionen-100.html",
+     "time": "2026-11-30T11:05:38Z"
     },
     {
-     "title": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg",
-     "url": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
-     "time": "2026-11-29T23:00:18Z"
+     "title": "Jess Thorup wird neuer Trainer von Union Berlin",
+     "url": "https://www.sportschau.de/regional/rbb/rbb-jess-thorup-wird-neuer-trainer-von-union-berlin-102.html",
+     "time": "2026-11-30T10:50:38Z"
     },
     {
-     "title": "BVB verliert gegen Leverkusen",
-     "url": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
-     "time": "2026-11-29T23:00:10Z"
+     "title": "80. Geburtstag: Marina Abramović - Ikone der Performancekunst",
+     "url": "https://www.tagesschau.de/kultur/marina-abramovic-110.html",
+     "time": "2026-11-30T10:47:15Z"
     },
     {
-     "title": "Tennis: Italien triumphiert gegen Spanien erneut im Davis Cup",
-     "url": "https://www.sportschau.de/tennis/davis-cup/italien-holt-vierten-davis-cup-titel-in-folge,italien-verteidigt-davis-cup-titel-100.html",
-     "time": "2026-11-29T22:26:34Z"
+     "title": "Mindestens zwölf Verletzte bei Brand in Studierendenwohnheim in Hannover",
+     "url": "https://www.tagesschau.de/video/video-1692428.html",
+     "time": "2026-11-30T10:43:47Z"
     },
     {
-     "title": "Weltweite Umweltbewegung \"Trash Heroes\": Freiwillige gegen Vermüllung",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1692252.html",
-     "time": "2026-11-29T22:00:18Z"
+     "title": "Nordkoreas Machthaber Kim vor Besuch in China",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+     "time": "2026-11-30T09:47:52Z"
     },
     {
-     "title": "Diskussion über Rentenreform nach Gesetzentwurf von Arbeitsminister Schweitzer",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1692250.html",
-     "time": "2026-11-29T21:57:22Z"
+     "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+     "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+     "time": "2026-11-30T09:45:51Z"
     },
     {
-     "title": "Vorgezogene Parlamentswahlen in Spanien: Konservative Volkspartei liegt vorne",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1692248.html",
-     "time": "2026-11-29T21:56:11Z"
+     "title": "Marktbericht: DAX legt vor Inflationsdaten zu",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+     "time": "2026-11-30T09:43:20Z"
     },
     {
-     "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-     "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-     "time": "2026-11-29T20:29:30Z"
+     "title": "\"Erste Privataudienz\", Tilmann Kleinjung, ARD Rom, zum Treffen von Kanzler Merz und Papst Leo XIV.",
+     "url": "https://www.tagesschau.de/video/video-1692382.html",
+     "time": "2026-11-30T09:21:18Z"
     },
     {
-     "title": "Aicher furios, Shiffrin enttäuscht erneut",
-     "url": "https://www.sportschau.de/regional/br/br-slalom-killington-aicher-furios-shiffrin-enttaeuscht-erneut-104.html",
-     "time": "2026-11-29T20:21:54Z"
+     "title": "Alberto Núñez Feijóo: Der Anti-Sánchez",
+     "url": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+     "time": "2026-11-30T09:16:27Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Rechtsruck in Spanien – Sozialist Pedro Sánchez abgewählt",
-     "url": "https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-abgewaehlt",
-     "time": "2026-11-29T23:58:50Z"
+     "title": "BIP steigt leicht an – Die Schweizer Wirtschaft wächst nur noch wenig",
+     "url": "https://www.srf.ch/news/wirtschaft/bip-steigt-leicht-an-die-schweizer-wirtschaft-waechst-nur-noch-wenig",
+     "time": "2026-11-30T11:40:26Z"
     },
     {
-     "title": "Riesenslalom Copper Mountain – Pinheiro Braathen dominiert weiter – Schweizer Podestserie reisst",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-copper-mountain-pinheiro-braathen-dominiert-weiter-schweizer-podestserie-reisst",
-     "time": "2026-11-29T21:13:33Z"
+     "title": "Bundesratswahlen – Wilde Bundesratswahl: Schnegg hält sich alle Optionen offen",
+     "url": "https://www.srf.ch/news/dialog/bundesratswahlen-wilde-bundesratswahl-schnegg-haelt-sich-alle-optionen-offen",
+     "time": "2026-11-30T11:23:09Z"
     },
     {
-     "title": "Frauen-Slalom in Killington – Rast wiederholt Sieg von 2024 – Shiffrin macht die 100 voll",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-killington-rast-wiederholt-sieg-von-2024-shiffrin-macht-die-100-voll",
-     "time": "2026-11-29T20:05:26Z"
+     "title": "SVP-Nationalrat vor Gericht – Michaël Buffat zu drei Jahren Freiheitsstrafe verurteilt",
+     "url": "https://www.srf.ch/news/schweiz/svp-nationalrat-vor-gericht-michael-buffat-zu-drei-jahren-freiheitsstrafe-verurteilt",
+     "time": "2026-11-30T11:14:48Z"
     },
     {
-     "title": "Übersicht in Grafiken – So hat die Schweiz abgestimmt – von Kantonen bis Gemeinden",
-     "url": "https://www.srf.ch/news/schweiz/uebersicht-in-grafiken-so-hat-die-schweiz-abgestimmt-von-kantonen-bis-gemeinden",
-     "time": "2026-11-29T20:04:21Z"
+     "title": "Rechtsruck in Spanien – Sozialist Pedro Sánchez tritt zurück",
+     "url": "https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-tritt-zurueck",
+     "time": "2026-11-30T11:09:41Z"
     },
     {
-     "title": "Abstimmungen Kanton Bern – Resultate aus Berner Gemeinden von A-Z",
-     "url": "https://www.srf.ch/news/abstimmungen-kanton-bern-resultate-aus-berner-gemeinden-von-a-z-1",
-     "time": "2026-11-29T19:40:42Z"
+     "title": "Grossrazzia – Zahlreiche Festnahmen in Schaffhausen, Zürich und Thurgau",
+     "url": "https://www.srf.ch/news/schweiz/grossrazzia-zahlreiche-festnahmen-in-schaffhausen-zuerich-und-thurgau",
+     "time": "2026-11-30T10:50:40Z"
     },
     {
-     "title": "Ja zum Kriegsmaterialgesetz – Deutscher Botschafter: «Dies löst das Grundproblem nicht»",
-     "url": "https://www.srf.ch/news/ja-zum-kriegsmaterialgesetz-deutscher-botschafter-dies-loest-das-grundproblem-nicht",
-     "time": "2026-11-29T18:37:04Z"
+     "title": "Kulturnews in Kurzform – Bisher unbekannter «Denker» von Rodin wird in Genf versteigert",
+     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-bisher-unbekannter-denker-von-rodin-wird-in-genf-versteigert",
+     "time": "2026-11-30T10:47:05Z"
     },
     {
-     "title": "Besuch in Schokoladenfabrik – Warum Ostern in der Schokoladenfabrik schon im Advent beginnt",
-     "url": "https://www.srf.ch/news/schweiz/besuch-in-schokoladenfabrik-warum-ostern-in-der-schokoladenfabrik-schon-im-advent-beginnt",
-     "time": "2026-11-29T18:32:15Z"
+     "title": "Kopftuch bei Kindern – «Mami, ich will ein Kopftuch tragen»",
+     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kopftuch-bei-kindern-mami-ich-will-ein-kopftuch-tragen",
+     "time": "2026-11-30T10:30:39Z"
     },
     {
-     "title": "Abstimmungen und Wahlen – Das Schweizer Stimmvolk hat entschieden: der Ticker zum Nachlesen",
-     "url": "https://www.srf.ch/news/schweiz/abstimmungen-und-wahlen-das-schweizer-stimmvolk-hat-entschieden-der-ticker-zum-nachlesen",
-     "time": "2026-11-29T18:27:07Z"
+     "title": "Viquerat nach Nationenwechsel – Der neue Schweizer Top-Schwimmer ist Uhren-Fan",
+     "url": "https://www.srf.ch/sport/mehr-sport/schwimmen/viquerat-nach-nationenwechsel-der-neue-schweizer-top-schwimmer-ist-uhren-fan",
+     "time": "2026-11-30T10:24:24Z"
     },
     {
-     "title": "Grosser Preis von Katar – Antonelli vor Russell: Mercedes-Machtdemonstration in Katar",
-     "url": "https://www.srf.ch/sport/motorsport/formel-1/grosser-preis-von-katar-antonelli-vor-russell-mercedes-machtdemonstration-in-katar",
-     "time": "2026-11-29T18:15:59Z"
+     "title": "Krieg im Nahen Osten – Huthis drohen mit Angriffen auf saudische Häfen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-huthis-drohen-mit-angriffen-auf-saudische-haefen",
+     "time": "2026-11-30T10:17:01Z"
     },
     {
-     "title": "Elefantenrunde – Ausgeknallt beim Feuerwerk – bei Rente und Waffen kracht’s weiter",
-     "url": "https://www.srf.ch/news/schweiz/elefantenrunde-ausgeknallt-beim-feuerwerk-bei-rente-und-waffen-kracht-s-weiter",
-     "time": "2026-11-29T17:44:45Z"
+     "title": "Tötungsdelikt Wohlen 2024 – 26-Jährigen erstochen: 18-Jähriger vom Jugendgericht verurteilt",
+     "url": "https://www.srf.ch/news/schweiz/toetungsdelikt-wohlen-2024-26-jaehrigen-erstochen-18-jaehriger-vom-jugendgericht-verurteilt",
+     "time": "2026-11-30T09:54:48Z"
     },
     {
-     "title": "Ja zur Feuerwerksinitiative – Keine lauten Böller mehr für Privatpersonen: Die Reaktionen",
-     "url": "https://www.srf.ch/news/ja-zur-feuerwerksinitiative-keine-lauten-boeller-mehr-fuer-privatpersonen-die-reaktionen",
-     "time": "2026-11-29T17:41:14Z"
+     "title": "Hilfe für gefährdete Pumas – Los Angeles eröffnet die grösste Wildtierbrücke der Welt",
+     "url": "https://www.srf.ch/news/international/hilfe-fuer-gefaehrdete-pumas-los-angeles-eroeffnet-die-groesste-wildtierbruecke-der-welt",
+     "time": "2026-11-30T09:27:36Z"
     },
     {
-     "title": "Einreise in Schengen-Raum – Serbischer Pass für Kadyrows Sohn? Wie Russen Sanktionen umgehen",
-     "url": "https://www.srf.ch/news/international/einreise-in-schengen-raum-serbischer-pass-fuer-kadyrows-sohn-wie-russen-sanktionen-umgehen",
-     "time": "2026-11-29T17:38:35Z"
+     "title": "Spezialchemiekonzern – Clariant übernimmt Ashland und richtet Portfolio neu aus",
+     "url": "https://www.srf.ch/news/wirtschaft/spezialchemiekonzern-clariant-uebernimmt-ashland-und-richtet-portfolio-neu-aus",
+     "time": "2026-11-30T08:44:46Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Pechino, Kim Jong-un in visita di Stato in Cina su invito di Xi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/pechino-kim-jong-un-in-visita-di-stato-in-cina-su-invito-di-xi_5acc0104-adc6-4a57-8f1e-76d491889f32.html",
-     "time": "2026-11-30T01:27:30Z"
+     "title": "Sanchez, 'mi dimetto da leader e da deputato, sarò un semplice militante'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/sanchez-mi-dimetto-da-leader-e-da-deputato-saro-un-semplice-militante_2a4acae7-6bfb-45cf-8b4f-998503c26ee8.html",
+     "time": "2026-11-30T11:16:49Z"
     },
     {
-     "title": "La giornata più intensa di viaggi negli Stati Uniti, oltre 5.400 voli in ritardo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/la-giornata-piu-intensa-di-viaggi-negli-stati-uniti-oltre-5.400-voli_9980594a-e6d5-4737-b85d-af54a3eccb47.html",
-     "time": "2026-11-30T00:36:56Z"
+     "title": "Meloni, sul Pnrr risultato straordinario senza perdere neanche un euro",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/meloni-sul-pnrr-risultato-straordinario-senza-perdere-neanche-un-euro_83b8d3ab-498b-4e56-a134-6cd8c18b3498.html",
+     "time": "2026-11-30T11:12:17Z"
     },
     {
-     "title": "Davis: Sinner sui social, 'complimenti, incredibile'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/davis-sinner-sui-social-complimenti-incredibile_8096c1f1-bcd0-49e7-9226-4b8717aee018.html",
-     "time": "2026-11-29T23:43:30Z"
+     "title": "Trump, 'Israele non deve attaccare l'Iran prima di un nuovo governo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/trump-israele-non-deve-attaccare-liran-prima-di-un-nuovo-governo_aa941906-7f5a-4519-bc52-d3cbaf1c2215.html",
+     "time": "2026-11-30T11:11:10Z"
     },
     {
-     "title": "Feijoo, 'governerò per tutti gli spagnoli, per chiunque abbiano votato",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/feijoo-governero-per-tutti-gli-spagnoli-per-chiunque-abbiano-votato_1cd38fcf-6a7c-4286-875c-140237713a1a.html",
-     "time": "2026-11-29T23:21:26Z"
+     "title": "Sanchez si dimette da segretario del Partito socialista",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/sanchez-si-dimette-da-segretario-del-partito-socialista_ad3590b2-1e55-4c3e-9e60-cd03ba5d3263.html",
+     "time": "2026-11-30T10:46:20Z"
     },
     {
-     "title": "Davis: Abodi 'Italia meravigliosa, vittoria di talento e cuore'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/davis-abodi-italia-meravigliosa-vittoria-di-talento-e-cuore_76e67d7f-7fcc-4762-a696-90be68ff2527.html",
-     "time": "2026-11-29T22:48:24Z"
+     "title": "Incassi cinema, testa a testa tra Hunger Games e La notte delle fragole",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/incassi-cinema-testa-a-testa-tra-hunger-games-e-la-notte-delle-fragole_767bb152-650a-425c-804f-928bcb8ff4a1.html",
+     "time": "2026-11-30T10:39:58Z"
     },
     {
-     "title": "++Irene Montero lascerà seggio di eurodeputata e abbandona la politica",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/irene-montero-lascera-seggio-di-eurodeputata-e-abbandona-la-politica_5dc1e728-2333-4ec6-9956-70f2729db867.html",
-     "time": "2026-11-29T22:47:50Z"
+     "title": "Garlasco, Pg Milano presenta istanza di revisione per Stasi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/garlasco-pg-milano-presenta-istanza-di-revisione-per-stasi_d1b40050-eb5c-4e70-b272-106d657351bd.html",
+     "time": "2026-11-30T10:38:21Z"
     },
     {
-     "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_16c41167-16a9-4fb8-8060-2898f8687646.html",
-     "time": "2026-11-29T22:44:26Z"
+     "title": "Istat, l'inflazione a novembre stabile al 5,5%",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/istat-linflazione-a-novembre-stabile-al-55_dc519dfe-8d7a-41ce-b639-88fa347f84c7.html",
+     "time": "2026-11-30T10:07:19Z"
     },
     {
-     "title": "Congratulazioni di Von der Leyen a Feijoo, 'sosterremo insieme i valori Ue'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/congratulazioni-di-von-der-leyen-a-feijoo-sosterremo-insieme-i-valori-ue_f621ef9c-e4cf-4983-9991-0b0e950c2dd0.html",
-     "time": "2026-11-29T22:35:41Z"
+     "title": "Le Pen esulta per la vittoria di Vox in Spagna, 'risultato storico'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/le-pen-esulta-per-la-vittoria-di-vox-in-spagna-risultato-storico_45818f57-b7f4-4310-aaf8-f87b61422b96.html",
+     "time": "2026-11-30T10:05:59Z"
     },
     {
-     "title": "Santiago Abascal, 'missione compiuta! Sanchez se ne va, lo abbiamo cacciato'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/santiago-abascal-missione-compiuta-sanchez-se-ne-va-lo-abbiamo-cacciato_27b20726-de3a-4dfc-9523-9c8c46b954b3.html",
-     "time": "2026-11-29T22:33:03Z"
+     "title": "I Socialisti europei, 'aprendo a Vox Pp mette a rischio i valori democratici'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/i-socialisti-europei-aprendo-a-vox-pp-mette-a-rischio-i-valori-democratici_09f9c94d-fbcf-4608-99f3-7cf5f8030b8e.html",
+     "time": "2026-11-30T10:02:46Z"
     },
     {
-     "title": "Davis: Buonfiglio 'la quarta di fila, che meraviglia'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/davis-buonfiglio-la-quarta-di-fila-che-meraviglia_3766f6ad-e3f8-4f9f-9f75-27e34282e9de.html",
-     "time": "2026-11-29T22:25:08Z"
+     "title": "Teheran contesta la presenza dei 2 italiani nella base attaccata in Kuwait",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/teheran-contesta-la-presenza-dei-2-italiani-nella-base-attaccata-in-kuwait_f1a03509-10a5-4d64-837b-67221fa3e2a9.html",
+     "time": "2026-11-30T09:52:29Z"
     }
    ]
   },
@@ -215,64 +215,64 @@
    "countries": [],
    "items": [
     {
-     "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T23:19:35Z"
+     "title": "Why Senegal's president is threatening to dissolve parliament",
+     "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T11:35:34Z"
     },
     {
-     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-     "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T21:25:49Z"
+     "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+     "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T10:37:42Z"
     },
     {
-     "title": "Harry Styles fan injured after falling from balcony at concert",
-     "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T21:00:57Z"
+     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T10:17:10Z"
     },
     {
-     "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-     "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T17:36:28Z"
+     "title": "Modi revives bill to dramatically redraw India's political map",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T10:07:27Z"
     },
     {
-     "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T14:47:03Z"
+     "title": "Kim Jong Un to visit China, says state media",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T09:53:36Z"
     },
     {
-     "title": "Switzerland votes to ease strict arms export rules",
-     "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T14:09:46Z"
+     "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+     "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T09:52:09Z"
     },
     {
-     "title": "The Beach Boys co-founder Mike Love dies aged 85",
-     "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T10:50:34Z"
+     "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+     "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T09:12:54Z"
     },
     {
-     "title": "Why Spain's election is so important",
-     "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T08:41:47Z"
+     "title": "Brazil legend Neymar passes 500 career goals",
+     "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T08:07:46Z"
     },
     {
-     "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-     "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T05:44:25Z"
+     "title": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+     "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T07:52:13Z"
     },
     {
-     "title": "Google halts 'illegal construction' of Belgian AI data centre",
-     "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T02:28:05Z"
+     "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T06:29:34Z"
     },
     {
-     "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-     "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T02:17:31Z"
+     "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+     "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T06:28:29Z"
     },
     {
-     "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-     "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T02:00:28Z"
+     "title": "Spain's far right eyeing role in power for first time in 51 years",
+     "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-30T06:03:19Z"
     }
    ]
   }
