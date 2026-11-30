@@ -1,6 +1,6 @@
 {
- "version": 236,
- "updated": "2026-11-29T20:23:04Z",
+ "version": 237,
+ "updated": "2026-11-30T02:09:39Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
+     "title": "BSW sucht weiter überparteilichen Ministerpräsidenten für Sachsen-Anhalt",
+     "url": "https://www.tagesschau.de/inland/landtagswahlen/sachsen-anhalt-kandidatensuche-ministerpraesident-bsw-wittig-100.html",
+     "time": "2026-11-30T01:34:32Z"
+    },
+    {
+     "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+     "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+     "time": "2026-11-30T00:04:18Z"
+    },
+    {
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13010.html",
+     "time": "2026-11-29T23:23:02Z"
+    },
+    {
+     "title": "Leipzigs Baumgartner schießt Freiburg von der Spitze",
+     "url": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
+     "time": "2026-11-29T23:00:37Z"
+    },
+    {
+     "title": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg",
+     "url": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
+     "time": "2026-11-29T23:00:18Z"
+    },
+    {
+     "title": "BVB verliert gegen Leverkusen",
+     "url": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
+     "time": "2026-11-29T23:00:10Z"
+    },
+    {
+     "title": "Tennis: Italien triumphiert gegen Spanien erneut im Davis Cup",
+     "url": "https://www.sportschau.de/tennis/davis-cup/italien-holt-vierten-davis-cup-titel-in-folge,italien-verteidigt-davis-cup-titel-100.html",
+     "time": "2026-11-29T22:26:34Z"
+    },
+    {
+     "title": "Weltweite Umweltbewegung \"Trash Heroes\": Freiwillige gegen Vermüllung",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1692252.html",
+     "time": "2026-11-29T22:00:18Z"
+    },
+    {
+     "title": "Diskussion über Rentenreform nach Gesetzentwurf von Arbeitsminister Schweitzer",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1692250.html",
+     "time": "2026-11-29T21:57:22Z"
+    },
+    {
+     "title": "Vorgezogene Parlamentswahlen in Spanien: Konservative Volkspartei liegt vorne",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1692248.html",
+     "time": "2026-11-29T21:56:11Z"
+    },
+    {
      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
      "url": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-     "time": "2026-11-29T20:08:59Z"
+     "time": "2026-11-29T20:29:30Z"
     },
     {
-     "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-     "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-     "time": "2026-11-29T19:34:37Z"
-    },
-    {
-     "title": "tagesschau mit Gebärdensprache",
-     "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12400.html",
-     "time": "2026-11-29T19:32:28Z"
-    },
-    {
-     "title": "Biathlon: Nawrath und Strelow glänzen zum Abschluss",
-     "url": "https://www.sportschau.de/wintersport/biathlon/nawrath-und-strelow-glaenzen-zum-abschluss,biathlon-sprint-maenner-108.html",
-     "time": "2026-11-29T19:29:57Z"
-    },
-    {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82308.html",
-     "time": "2026-11-29T19:26:06Z"
-    },
-    {
-     "title": "Schuster bleibt Präsident des Zentralrats der Juden",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692216.html",
-     "time": "2026-11-29T19:22:20Z"
-    },
-    {
-     "title": "Regierungsbildung in Israel: Keine Einigung zwischen Netanjahu und Eisenkot",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692212.html",
-     "time": "2026-11-29T19:19:56Z"
-    },
-    {
-     "title": "Schweizer stimmen für Böllerverbot und Lockerung der Waffenexporte",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692210.html",
-     "time": "2026-11-29T19:18:19Z"
-    },
-    {
-     "title": "Russischer Angriffskrieg fordert Todesopfer auf beiden Seiten",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692208.html",
-     "time": "2026-11-29T19:17:06Z"
-    },
-    {
-     "title": "Rekordbeteiligung bei Parlamentswahl in Spanien - Kristina Böker, ARD Madrid",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692206.html",
-     "time": "2026-11-29T19:13:41Z"
-    },
-    {
-     "title": "Spanien wählt: Rechtsruck könnte Sánchez stürzen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692204.html",
-     "time": "2026-11-29T19:11:32Z"
-    },
-    {
-     "title": "Koalition ringt um Rentenreform",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1692192.html",
-     "time": "2026-11-29T19:06:10Z"
+     "title": "Aicher furios, Shiffrin enttäuscht erneut",
+     "url": "https://www.sportschau.de/regional/br/br-slalom-killington-aicher-furios-shiffrin-enttaeuscht-erneut-104.html",
+     "time": "2026-11-29T20:21:54Z"
     }
    ]
   },
@@ -85,6 +85,16 @@
    ],
    "items": [
     {
+     "title": "Rechtsruck in Spanien – Sozialist Pedro Sánchez abgewählt",
+     "url": "https://www.srf.ch/news/international/rechtsruck-in-spanien-sozialist-pedro-sanchez-abgewaehlt",
+     "time": "2026-11-29T23:58:50Z"
+    },
+    {
+     "title": "Riesenslalom Copper Mountain – Pinheiro Braathen dominiert weiter – Schweizer Podestserie reisst",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-copper-mountain-pinheiro-braathen-dominiert-weiter-schweizer-podestserie-reisst",
+     "time": "2026-11-29T21:13:33Z"
+    },
+    {
      "title": "Frauen-Slalom in Killington – Rast wiederholt Sieg von 2024 – Shiffrin macht die 100 voll",
      "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-killington-rast-wiederholt-sieg-von-2024-shiffrin-macht-die-100-voll",
      "time": "2026-11-29T20:05:26Z"
@@ -93,11 +103,6 @@
      "title": "Übersicht in Grafiken – So hat die Schweiz abgestimmt – von Kantonen bis Gemeinden",
      "url": "https://www.srf.ch/news/schweiz/uebersicht-in-grafiken-so-hat-die-schweiz-abgestimmt-von-kantonen-bis-gemeinden",
      "time": "2026-11-29T20:04:21Z"
-    },
-    {
-     "title": "Parlamentswahl – Rechtsbündnis in Spanien laut ersten Prognosen vorn",
-     "url": "https://www.srf.ch/news/international/parlamentswahl-rechtsbuendnis-in-spanien-laut-ersten-prognosen-vorn",
-     "time": "2026-11-29T19:44:03Z"
     },
     {
      "title": "Abstimmungen Kanton Bern – Resultate aus Berner Gemeinden von A-Z",
@@ -138,11 +143,6 @@
      "title": "Einreise in Schengen-Raum – Serbischer Pass für Kadyrows Sohn? Wie Russen Sanktionen umgehen",
      "url": "https://www.srf.ch/news/international/einreise-in-schengen-raum-serbischer-pass-fuer-kadyrows-sohn-wie-russen-sanktionen-umgehen",
      "time": "2026-11-29T17:38:35Z"
-    },
-    {
-     "title": "15. Runde der Super League – Immer wieder Essende: YB bindet Sion zurück",
-     "url": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck",
-     "time": "2026-11-29T17:32:19Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Axios, Israele autorizza il dispiegamento della Forza di stabilizzazione a Gaza",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/axios-israele-autorizza-il-dispiegamento-della-forza-di-stabilizzazione-a-gaza_6f791858-a79c-4a95-8af9-76f572a91a40.html",
-     "time": "2026-11-29T20:03:02Z"
+     "title": "Pechino, Kim Jong-un in visita di Stato in Cina su invito di Xi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/pechino-kim-jong-un-in-visita-di-stato-in-cina-su-invito-di-xi_5acc0104-adc6-4a57-8f1e-76d491889f32.html",
+     "time": "2026-11-30T01:27:30Z"
     },
     {
-     "title": "Sci: Rast vince slalom Killington, beffata Shiffrin e azzurra Della Mea 13/a",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/sci-rast-vince-slalom-killington-beffata-shiffrin-e-azzurra-della-mea_0f73ec7e-c1c3-4a01-b9e7-08ab5b742c39.html",
-     "time": "2026-11-29T20:01:06Z"
+     "title": "La giornata più intensa di viaggi negli Stati Uniti, oltre 5.400 voli in ritardo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/la-giornata-piu-intensa-di-viaggi-negli-stati-uniti-oltre-5.400-voli_9980594a-e6d5-4737-b85d-af54a3eccb47.html",
+     "time": "2026-11-30T00:36:56Z"
     },
     {
-     "title": "Segretario Pp, 'spoglio al cardiopalma, molti seggi si decideranno sul filo di lana'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/segretario-pp-spoglio-al-cardiopalma-molti-seggi-si-decideranno-sul-filo-di-lana_5749e253-dfee-4d6f-a692-6d30d2fcf314.html",
-     "time": "2026-11-29T19:58:56Z"
+     "title": "Davis: Sinner sui social, 'complimenti, incredibile'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/davis-sinner-sui-social-complimenti-incredibile_8096c1f1-bcd0-49e7-9226-4b8717aee018.html",
+     "time": "2026-11-29T23:43:30Z"
     },
     {
-     "title": "Anp si dice aperta a tenere elezioni nel primo semestre del 2027",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/anp-si-dice-aperta-a-tenere-elezioni-nel-primo-semestre-del-2027_038a1fd0-bd93-4bf8-8569-c2b58e41bd87.html",
-     "time": "2026-11-29T19:52:54Z"
+     "title": "Feijoo, 'governerò per tutti gli spagnoli, per chiunque abbiano votato",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/30/feijoo-governero-per-tutti-gli-spagnoli-per-chiunque-abbiano-votato_1cd38fcf-6a7c-4286-875c-140237713a1a.html",
+     "time": "2026-11-29T23:21:26Z"
     },
     {
-     "title": "Intention poll Spagna, per Tve Popolari-Vox verso la maggioranza assoluta",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/intention-poll-spagna-per-tve-popolari-vox-verso-la-maggioranza-assoluta_6fab53c5-bb5b-4977-9c9e-5408a4f5b8f2.html",
-     "time": "2026-11-29T19:13:54Z"
+     "title": "Davis: Abodi 'Italia meravigliosa, vittoria di talento e cuore'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/davis-abodi-italia-meravigliosa-vittoria-di-talento-e-cuore_76e67d7f-7fcc-4762-a696-90be68ff2527.html",
+     "time": "2026-11-29T22:48:24Z"
     },
     {
-     "title": "Svezia, Kristersson incassa i sostegni per un governo di minoranza",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/svezia-kristersson-incassa-i-sostegni-per-un-governo-di-minoranza_bba495d3-2a5a-42de-98c4-aa70ffbfb00d.html",
-     "time": "2026-11-29T19:09:06Z"
+     "title": "++Irene Montero lascerà seggio di eurodeputata e abbandona la politica",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/irene-montero-lascera-seggio-di-eurodeputata-e-abbandona-la-politica_5dc1e728-2333-4ec6-9956-70f2729db867.html",
+     "time": "2026-11-29T22:47:50Z"
     },
     {
-     "title": "SpaceX attacca il Wp, 'la storia che l'Iran ha usato Starlink è falsa'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/spacex-attacca-il-wp-la-storia-che-liran-ha-usato-starlink-e-falsa_b510a875-b45e-4eae-bc66-76a098498d92.html",
-     "time": "2026-11-29T19:06:01Z"
+     "title": "Sanchez, 'non è il risultato che aspettavamo, notte triste per la Spagna'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/sanchez-non-e-il-risultato-che-aspettavamo-notte-triste-per-la-spagna_16c41167-16a9-4fb8-8060-2898f8687646.html",
+     "time": "2026-11-29T22:44:26Z"
     },
     {
-     "title": "Serie A: Roma-Monza 4-0",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/serie-a-roma-monza-4-0_234a38bb-5d02-43a5-8011-9d9df45105e6.html",
-     "time": "2026-11-29T18:58:21Z"
+     "title": "Congratulazioni di Von der Leyen a Feijoo, 'sosterremo insieme i valori Ue'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/congratulazioni-di-von-der-leyen-a-feijoo-sosterremo-insieme-i-valori-ue_f621ef9c-e4cf-4983-9991-0b0e950c2dd0.html",
+     "time": "2026-11-29T22:35:41Z"
     },
     {
-     "title": "F1: Antonelli, volevo far vincere Russell ma box mi ha detto andava bene così",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/f1-antonelli-volevo-far-vincere-russell-ma-box-mi-ha-detto-andava-bene-cosi_044c9ec6-93dc-4adc-9c77-c5a12e090a5c.html",
-     "time": "2026-11-29T18:14:52Z"
+     "title": "Santiago Abascal, 'missione compiuta! Sanchez se ne va, lo abbiamo cacciato'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/santiago-abascal-missione-compiuta-sanchez-se-ne-va-lo-abbiamo-cacciato_27b20726-de3a-4dfc-9523-9c8c46b954b3.html",
+     "time": "2026-11-29T22:33:03Z"
     },
     {
-     "title": "F1: Qatar; presidente Aci La Russa \"10 e lode per Kimi Antonelli\"",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/f1-qatar-presidente-aci-la-russa-10-e-lode-per-kimi-antonelli_4bfa7856-4955-4593-bd10-a6d2bc14e7bf.html",
-     "time": "2026-11-29T18:01:27Z"
+     "title": "Davis: Buonfiglio 'la quarta di fila, che meraviglia'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/11/29/davis-buonfiglio-la-quarta-di-fila-che-meraviglia_3766f6ad-e3f8-4f9f-9f75-27e34282e9de.html",
+     "time": "2026-11-29T22:25:08Z"
     }
    ]
   },
@@ -214,6 +214,21 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-29T23:19:35Z"
+    },
+    {
+     "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+     "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-29T21:25:49Z"
+    },
+    {
+     "title": "Harry Styles fan injured after falling from balcony at concert",
+     "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-11-29T21:00:57Z"
+    },
     {
      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
@@ -258,21 +273,6 @@
      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
      "time": "2026-11-29T02:00:28Z"
-    },
-    {
-     "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
-     "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T00:58:01Z"
-    },
-    {
-     "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
-     "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-29T00:01:11Z"
-    },
-    {
-     "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-     "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-11-28T23:14:55Z"
     }
    ]
   }
