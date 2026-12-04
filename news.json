@@ -1,6 +1,6 @@
 {
- "version": 243,
- "updated": "2026-12-04T09:53:41Z",
+ "version": 244,
+ "updated": "2026-12-04T18:55:23Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Fünf Tote bei Unfall in russischer Atomanlage",
-     "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
-     "time": "2026-12-04T09:10:18Z"
+     "title": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
+     "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
+     "time": "2026-12-04T18:15:13Z"
     },
     {
-     "title": "\"Mindestens fünf Tote\", Alexander Franz, ARD-aktuell, zum Zwischenfall an Atomanlage in Russland",
-     "url": "https://www.tagesschau.de/video/video-1694980.html",
-     "time": "2026-12-04T09:07:18Z"
+     "title": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
+     "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
+     "time": "2026-12-04T17:30:13Z"
     },
     {
-     "title": "Mindestens 62 Tote bei Ausschreitungen in indonesischer Provinz Papua",
-     "url": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html",
-     "time": "2026-12-04T08:22:30Z"
+     "title": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
+     "time": "2026-12-04T17:27:28Z"
     },
     {
-     "title": "Retrospektive Takashi Murakami, KAI Water Culture House in Kopenhagen, Maya-Gräber in Guatemala",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10606.html",
-     "time": "2026-12-04T08:16:41Z"
-    },
-    {
-     "title": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
-     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
-     "time": "2026-12-04T07:49:50Z"
-    },
-    {
-     "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-     "time": "2026-12-04T07:01:05Z"
-    },
-    {
-     "title": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
-     "url": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html",
-     "time": "2026-12-04T06:36:33Z"
-    },
-    {
-     "title": "Marktbericht: Anleger warten auf US-Jobdaten",
+     "title": "Marktbericht: Anleger wagen sich wieder vor",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-     "time": "2026-12-04T06:29:50Z"
+     "time": "2026-12-04T17:18:11Z"
     },
     {
-     "title": "11KM: Wird Ulrich Siegmund Ministerpräsident in Sachsen-Anhalt?",
-     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-sachsen-anhalt-siegmund-100.html",
-     "time": "2026-12-04T06:08:24Z"
+     "title": "Ulrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zu Zwischenfall in russischer Atomanlage Sarow",
+     "url": "https://www.tagesschau.de/video/video-1695246.html",
+     "time": "2026-12-04T17:17:33Z"
     },
     {
-     "title": "\"Verheerende Woche für Kiew\", Vassili Golod, ARD Kiew, zur Lage in Ukraine",
-     "url": "https://www.tagesschau.de/video/video-1694904.html",
-     "time": "2026-12-04T06:02:09Z"
+     "title": "tagesschau in Einfacher Sprache",
+     "url": "https://www.tagesschau.de/tagesschau_in_einfacher_sprache/tse-1540.html",
+     "time": "2026-12-04T16:53:40Z"
     },
     {
-     "title": "Eine Woche schwerer russischer Angriffe auf die Ukraine",
-     "url": "https://www.tagesschau.de/video/video-1694902.html",
-     "time": "2026-12-04T05:56:59Z"
+     "title": "Parteitag der Richtungssuche der Grünen in Berlin",
+     "url": "https://www.tagesschau.de/video/video-1695206.html",
+     "time": "2026-12-04T16:29:00Z"
     },
     {
-     "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
-     "time": "2026-12-04T05:44:56Z"
+     "title": "Von NRW nach Baden-Württemberg: Gleichstromleitung \"Ultranet\" geht in Betrieb",
+     "url": "https://www.tagesschau.de/video/video-1695196.html",
+     "time": "2026-12-04T16:28:54Z"
+    },
+    {
+     "title": "Nvidia-Chef Huang sagt im US-Senat wegen mutmaßlicher Spionageaffäre aus",
+     "url": "https://www.tagesschau.de/video/video-1695184.html",
+     "time": "2026-12-04T16:17:22Z"
+    },
+    {
+     "title": "Schutz kritischer Infrastruktur: Innenminister beraten über Drohnenabwehr",
+     "url": "https://www.tagesschau.de/video/video-1695178.html",
+     "time": "2026-12-04T16:09:18Z"
+    },
+    {
+     "title": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
+     "time": "2026-12-04T16:07:03Z"
+    },
+    {
+     "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+     "time": "2026-12-04T16:07:03Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Bernexpo in Schieflage – Neuer Berner Festhalle stand das Wasser bis zum Hals",
-     "url": "https://www.srf.ch/news/schweiz/bernexpo-in-schieflage-neuer-berner-festhalle-stand-das-wasser-bis-zum-hals",
-     "time": "2026-12-04T09:47:29Z"
+     "title": "Neue Spitze fürs WEF – Christine Lagarde wird neue Präsidentin des WEF",
+     "url": "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef",
+     "time": "2026-12-04T18:08:04Z"
     },
     {
-     "title": "Kulturnews in Kurzform – «Kevin – Allein zu Haus»-Regisseur erhält Stern am Walk of Fame",
-     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-kevin-allein-zu-haus-regisseur-erhaelt-stern-am-walk-of-fame",
-     "time": "2026-12-04T09:32:27Z"
+     "title": "Handball-EM der Frauen – Trotz vieler Fehler: Den Schweizerinnen glückt der EM-Auftakt",
+     "url": "https://www.srf.ch/sport/mehr-sport/handball/handball-em-der-frauen-trotz-vieler-fehler-den-schweizerinnen-glueckt-der-em-auftakt",
+     "time": "2026-12-04T18:04:08Z"
     },
     {
-     "title": "Nach Protesten – Unabhängigkeitskonflikt in West-Papua eskaliert – dutzende Tote",
-     "url": "https://www.srf.ch/news/international/nach-protesten-unabhaengigkeitskonflikt-in-west-papua-eskaliert-dutzende-tote",
-     "time": "2026-12-04T09:26:12Z"
+     "title": "Warum legen Menschen Feuer? – Wenn der Feuerwehrmann zum Brandstifter wird",
+     "url": "https://www.srf.ch/news/gesellschaft/warum-legen-menschen-feuer-wenn-der-feuerwehrmann-zum-brandstifter-wird",
+     "time": "2026-12-04T18:00:12Z"
     },
     {
-     "title": "Angespannte Sicherheitslage – So will sich die Schweiz gegen hybride Angriffe wappnen",
-     "url": "https://www.srf.ch/news/schweiz/angespannte-sicherheitslage-so-will-sich-die-schweiz-gegen-hybride-angriffe-wappnen",
-     "time": "2026-12-04T09:13:10Z"
+     "title": "Historische Einordnung – «Beim Thema Rechtsextremismus ist die Schweiz der Normalfall»",
+     "url": "https://www.srf.ch/news/schweiz/historische-einordnung-beim-thema-rechtsextremismus-ist-die-schweiz-der-normalfall",
+     "time": "2026-12-04T17:47:08Z"
     },
     {
-     "title": "400 km östlich von Moskau – Russisches Atomforschungszentrum meldet schweren Vorfall – 5 Tote",
-     "url": "https://www.srf.ch/news/international/400-km-oestlich-von-moskau-russisches-atomforschungszentrum-meldet-schweren-vorfall-5-tote",
-     "time": "2026-12-04T08:44:42Z"
+     "title": "Davos im Tief – Holden: «Haben immer noch die Möglichkeit, 3 Titel zu gewinnen»",
+     "url": "https://www.srf.ch/sport/eishockey/national-league/davos-im-tief-holden-haben-immer-noch-die-moeglichkeit-3-titel-zu-gewinnen",
+     "time": "2026-12-04T16:54:39Z"
     },
     {
-     "title": "Die besten Serien 2026 – Die Höhepunkte des Serien-Jahres – und ein interessanter Versuch",
-     "url": "https://www.srf.ch/kultur/film-serien/die-besten-serien-2026-die-hoehepunkte-des-serien-jahres-und-ein-interessanter-versuch",
-     "time": "2026-12-04T08:40:46Z"
+     "title": "OSZE in der Krise – Wie Putin Europas Sicherheitsordnung zertrümmert",
+     "url": "https://www.srf.ch/news/international/osze-in-der-krise-wie-putin-europas-sicherheitsordnung-zertruemmert",
+     "time": "2026-12-04T16:47:37Z"
     },
     {
-     "title": "Bundesratswahl vom 9. Dezember – SVP-Nationalrat Thomas Matter warnt andere Parteien",
-     "url": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-svp-nationalrat-thomas-matter-warnt-andere-parteien",
-     "time": "2026-12-04T07:49:48Z"
+     "title": "Verschärfte Visa-Regeln – Wo Gäste aus Russland in der Schweiz übernachten",
+     "url": "https://www.srf.ch/news/schweiz/verschaerfte-visa-regeln-wo-gaeste-aus-russland-in-der-schweiz-uebernachten",
+     "time": "2026-12-04T16:27:34Z"
     },
     {
-     "title": "Krise um den Hof zu Wil – Wie ein Ostschweizer Vorzeigeprojekt zum Sanierungsfall wurde",
-     "url": "https://www.srf.ch/news/schweiz/krise-um-den-hof-zu-wil-wie-ein-ostschweizer-vorzeigeprojekt-zum-sanierungsfall-wurde",
-     "time": "2026-12-04T07:40:36Z"
+     "title": "Nach EGMR-Urteil – Europarat fordert Schweiz zu mehr Einsatz beim Klimaschutz auf",
+     "url": "https://www.srf.ch/news/schweiz/nach-egmr-urteil-europarat-fordert-schweiz-zu-mehr-einsatz-beim-klimaschutz-auf",
+     "time": "2026-12-04T16:24:56Z"
     },
     {
-     "title": "EU verbietet «Nudifier»-Apps – Was bedeutet das KI-Nacktbild-Verbot für die Schweiz?",
-     "url": "https://www.srf.ch/news/international/eu-verbietet-nudifier-apps-was-bedeutet-das-ki-nacktbild-verbot-fuer-die-schweiz",
-     "time": "2026-12-04T06:50:56Z"
+     "title": "Bundesratswahl – Fleissig und konservativ: Wie Pierre Alain Schnegg politisiert",
+     "url": "https://www.srf.ch/news/schweiz/bundesratswahl-fleissig-und-konservativ-wie-pierre-alain-schnegg-politisiert",
+     "time": "2026-12-04T16:24:42Z"
     },
     {
-     "title": "Drohung von Hackern – Roche offenbar von Cyberattacke betroffen",
-     "url": "https://www.srf.ch/news/schweiz/drohung-von-hackern-roche-offenbar-von-cyberattacke-betroffen",
-     "time": "2026-12-04T06:38:38Z"
+     "title": "Asylstrategie 2027 – Verfahren, Sicherheit, Integration: Beat Jans legt Asylpaket vor",
+     "url": "https://www.srf.ch/news/schweiz/asylstrategie-2027-verfahren-sicherheit-integration-beat-jans-legt-asylpaket-vor",
+     "time": "2026-12-04T15:56:04Z"
     },
     {
-     "title": "NHL in der Nacht auf Freitag – Vier Schweizer Torschützen und ein Shutout mit 11 Paraden",
-     "url": "https://www.srf.ch/sport/eishockey/nhl/nhl-in-der-nacht-auf-freitag-vier-schweizer-torschuetzen-und-ein-shutout-mit-11-paraden",
-     "time": "2026-12-04T06:34:12Z"
+     "title": "Spotify Wrapped 2026 – Was unser Musikgeschmack über die Partnerwahl verrät",
+     "url": "https://www.srf.ch/news/gesellschaft/spotify-wrapped-2026-was-unser-musikgeschmack-ueber-die-partnerwahl-verraet",
+     "time": "2026-12-04T15:54:48Z"
     },
     {
-     "title": "Schweizer OSZE-Vorsitz – «Eine Krise ist noch lange kein Grund, die OSZE abzuschaffen»",
-     "url": "https://www.srf.ch/news/international/schweizer-osze-vorsitz-eine-krise-ist-noch-lange-kein-grund-die-osze-abzuschaffen",
-     "time": "2026-12-04T05:10:57Z"
+     "title": "Bundesratswahl vom 9. Dezember – Ueli Maurer stellt sich hinter SVP-Bundesratsticket",
+     "url": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-ueli-maurer-stellt-sich-hinter-svp-bundesratsticket",
+     "time": "2026-12-04T15:49:41Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Passeggeri record per Ryanair in Italia (905.000) per il ponte dell'Immacolata",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/passeggeri-record-per-ryanair-in-italia-905.000-per-il-ponte-dellimmacolata_6842a128-d7d2-46cb-b2ae-b1cccfc72de2.html",
-     "time": "2026-12-04T09:51:57Z"
+     "title": "Ex consigliere alla sicurezza di Trump condannato a 6 mesi di carcere",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/ex-consigliere-alla-sicurezza-di-trump-condannato-a-6-mesi-di-carcere_5d21cb1a-889d-43c2-9dcf-2fde361d7741.html",
+     "time": "2026-12-04T18:35:44Z"
     },
     {
-     "title": "Coldiretti, 650mila in agriturismo per il ponte dell'Immacolata",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/coldiretti-650mila-in-agriturismo-per-il-ponte-dellimmacolata_102a1f18-f8d0-49c2-b258-59110676d6cf.html",
-     "time": "2026-12-04T09:34:19Z"
+     "title": "Bitcoin scivola sotto i 50.000 dollari per la prima volta dal 2024",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/bitcoin-scivola-sotto-i-50.000-dollari-per-la-prima-volta-dal-2024_4440738f-ebcb-4052-8b18-96107d2c73cb.html",
+     "time": "2026-12-04T18:11:20Z"
     },
     {
-     "title": "A.Fontana, nella Lega ci trattano come paria ma poi portano avanti le nostre idee",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/a.fontana-nella-lega-ci-trattano-come-paria-ma-poi-portano-avanti-le-nostre_f98f94af-0316-4121-b5d6-81909eafa34c.html",
-     "time": "2026-12-04T09:13:09Z"
+     "title": "Christine Lagarde nominata per la guida del Forum di Davos",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/christine-lagarde-nominata-per-la-guida-del-forum-di-davos_0c2d1020-443a-40ad-8a97-0daf70156043.html",
+     "time": "2026-12-04T17:36:20Z"
     },
     {
-     "title": "Sciopero generale dei sindacati di base, disagi dalla scuola ai trasporti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/sciopero-generale-dei-sindacati-di-base-disagi-dalla-scuola-ai-trasporti_7e13c490-a563-4d8e-8399-2c73351ca2a7.html",
-     "time": "2026-12-04T08:57:13Z"
+     "title": "Il gas risale sopra quota 80 euro sulla piazza Ttf di Amsterdam",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/il-gas-risale-sopra-quota-80-euro-sulla-piazza-ttf-di-amsterdam_b8d79a5c-b3ad-4211-be96-788881a7ccb7.html",
+     "time": "2026-12-04T17:11:39Z"
     },
     {
-     "title": "Incidente in sito nucleare russo, 5 morti nello staff secondo servizi emergenza",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/incidente-in-sito-nucleare-russo-5-morti-nello-staff-secondo-servizi-emergenza_e50e0e34-d37a-4b7d-9e05-4988e200ee68.html",
-     "time": "2026-12-04T08:55:58Z"
+     "title": "Lo spread tra Btp e Bund tedeschi chiude a 100,1 punti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/lo-spread-tra-btp-e-bund-tedeschi-chiude-a-1001-punti_c2cccc45-9f7f-48b6-a110-01d5dbf7c373.html",
+     "time": "2026-12-04T17:08:57Z"
     },
     {
-     "title": "Autorità russe, 'incidente al centro nucleare di Sarov, nessun rischio'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/autorita-russe-incidente-al-centro-nucleare-di-sarov-nessun-rischio_8fab16d9-4e1e-498d-bbf2-f92183a89c95.html",
-     "time": "2026-12-04T08:37:24Z"
+     "title": "Hit parade, Sfera Ebbasta al top. Tra le new entry Vasco, Peter Gabriel e Mace",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/hit-parade-sfera-ebbasta-al-top.-tra-le-new-entry-vasco-peter_babeb6d0-5de8-4122-a5d5-e35328dff451.html",
+     "time": "2026-12-04T17:03:53Z"
     },
     {
-     "title": "Borsa: l'Europa apre debole con lente sull'Ia, Parigi +0,13%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-leuropa-apre-debole-con-lente-sullia-parigi-013_35934ad3-d248-4cfb-8822-840d9ffee5d4.html",
-     "time": "2026-12-04T08:19:00Z"
+     "title": "Borsa: Milano chiude debole (-0,4%), pesano Technoprobe e Prysmian",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-milano-chiude-debole-04-pesano-technoprobe-e-prysmian_bcb17084-1e94-436f-8685-be5221a8f1be.html",
+     "time": "2026-12-04T17:02:45Z"
     },
     {
-     "title": "Borsa: Milano in avvio in calo dello 0,65%, male Technoprobe e Stm",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-milano-in-avvio-in-calo-dello-065-male-technoprobe-e-stm_7821ccc1-6612-4ea8-b343-2b77a5c0c7dc.html",
-     "time": "2026-12-04T08:11:33Z"
+     "title": "Cremlino, 'Putin non andrà al G20 di Miami, ci sarà Lavrov'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/cremlino-putin-non-andra-al-g20-di-miami-ci-sara-lavrov_26dbd2b4-8ff6-4c1d-8d88-19041c4738c3.html",
+     "time": "2026-12-04T17:01:00Z"
     },
     {
-     "title": "Lo spread tra Btp e Bund in avvio è stabile a 102,5 punti base",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/lo-spread-tra-btp-e-bund-in-avvio-e-stabile-a-1025-punti-base_ac22402e-5662-474a-bdd1-85a0c36fa86a.html",
-     "time": "2026-12-04T07:51:19Z"
+     "title": "Borsa: l'Europa chiude a 2 velocità, Parigi -0,22%, Londra +0,46%",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-leuropa-chiude-a-2-velocita-parigi-022-londra-046_26bcfe22-7eb5-49d7-a052-bc00ff07ca91.html",
+     "time": "2026-12-04T16:52:58Z"
     },
     {
-     "title": "Borsa: Asia in profondo rosso, pesa ancora l'intelligenza artificiale",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-asia-in-profondo-rosso-pesa-ancora-lintelligenza-artificiale_3ecadbf1-83f9-40c6-8580-9a8010634879.html",
-     "time": "2026-12-04T07:50:50Z"
+     "title": "Colosimo scrive agli inquirenti su caso De Gennaro, chieste le lettere",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/colosimo-scrive-agli-inquirenti-su-caso-de-gennaro-chieste-le-lettere_efa53652-3a83-4106-8d65-790179d0c84e.html",
+     "time": "2026-12-04T16:48:27Z"
     }
    ]
   },
@@ -215,64 +215,64 @@
    "countries": [],
    "items": [
     {
+     "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T18:54:42Z"
+    },
+    {
+     "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T18:34:47Z"
+    },
+    {
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T18:33:59Z"
+    },
+    {
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T18:24:10Z"
+    },
+    {
+     "title": "Five killed in explosion at Russian nuclear centre, officials say",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T18:19:52Z"
+    },
+    {
      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T09:35:40Z"
+     "time": "2026-12-04T16:52:39Z"
     },
     {
-     "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T09:21:24Z"
+     "title": "How deadly riots in Indonesia's Papua region unfolded",
+     "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T16:00:32Z"
     },
     {
-     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T07:16:32Z"
+     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T14:59:42Z"
     },
     {
-     "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T07:12:22Z"
+     "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+     "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T14:55:25Z"
     },
     {
-     "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-     "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T05:10:30Z"
+     "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+     "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T14:52:51Z"
     },
     {
-     "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T04:38:48Z"
+     "title": "What we know about deadly accident at Russian nuclear centre",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T14:19:25Z"
     },
     {
-     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T04:22:31Z"
-    },
-    {
-     "title": "Number of billionaires hits record high, banking giant says",
-     "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T01:51:56Z"
-    },
-    {
-     "title": "Carney abandons 2030 climate target as his major projects bill advances",
-     "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T01:41:18Z"
-    },
-    {
-     "title": "New York City to ban fast e-bikes after fatal crashes",
-     "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T00:19:25Z"
-    },
-    {
-     "title": "Grace Tame says Murdoch nephew's resignation after rape comments is 'vindication'",
-     "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-03T23:15:32Z"
-    },
-    {
-     "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-     "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-03T22:59:13Z"
+     "title": "Second US judge blocks Trump's plan to build giant arch",
+     "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T14:05:34Z"
     }
    ]
   }
