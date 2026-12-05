@@ -1,6 +1,6 @@
 {
- "version": 244,
- "updated": "2026-12-04T18:55:23Z",
+ "version": 245,
+ "updated": "2026-12-05T01:42:46Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
-     "url": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-     "time": "2026-12-04T18:15:13Z"
+     "title": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
+     "url": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
+     "time": "2026-12-04T23:04:32Z"
     },
     {
-     "title": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
-     "url": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
-     "time": "2026-12-04T17:30:13Z"
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13024.html",
+     "time": "2026-12-04T21:48:07Z"
     },
     {
-     "title": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
-     "time": "2026-12-04T17:27:28Z"
+     "title": "Ulreich rettet die Bayern gegen starke Paderborner",
+     "url": "https://www.sportschau.de/fussball/bundesliga/ulreich-rettet-die-bayern-gegen-starke-paderborner,spielbericht-bayern-muenchen-sc-paderborn-102.html",
+     "time": "2026-12-04T21:48:06Z"
     },
     {
-     "title": "Marktbericht: Anleger wagen sich wieder vor",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-     "time": "2026-12-04T17:18:11Z"
+     "title": "Nach Entführung von Maduro und verheerendem Erdbeben: Ungewisse Zukunft für Venezuela",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1695480.html",
+     "time": "2026-12-04T21:15:30Z"
     },
     {
-     "title": "Ulrich Kühn, Institut für Friedensforschung und Sicherheitspolitik Universität Hamburg, zu Zwischenfall in russischer Atomanlage Sarow",
-     "url": "https://www.tagesschau.de/video/video-1695246.html",
-     "time": "2026-12-04T17:17:33Z"
+     "title": "Laut russischen Angaben fünf Tote bei Vorfall in Atomforschungszentrum",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1695466.html",
+     "time": "2026-12-04T21:07:35Z"
     },
     {
-     "title": "tagesschau in Einfacher Sprache",
-     "url": "https://www.tagesschau.de/tagesschau_in_einfacher_sprache/tse-1540.html",
-     "time": "2026-12-04T16:53:40Z"
+     "title": "Gleichstromleitung \"Ultranet\" bringt Strom aus der rheinischen Braunkohle nach Süddeutschland",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1695468.html",
+     "time": "2026-12-04T21:07:33Z"
     },
     {
-     "title": "Parteitag der Richtungssuche der Grünen in Berlin",
-     "url": "https://www.tagesschau.de/video/video-1695206.html",
-     "time": "2026-12-04T16:29:00Z"
+     "title": "Innenminister beschließen bei Konferenz in Hamburg nationale Strategie für Drohnenabwehr",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1695470.html",
+     "time": "2026-12-04T21:07:32Z"
     },
     {
-     "title": "Von NRW nach Baden-Württemberg: Gleichstromleitung \"Ultranet\" geht in Betrieb",
-     "url": "https://www.tagesschau.de/video/video-1695196.html",
-     "time": "2026-12-04T16:28:54Z"
+     "title": "Trumps früherer Sicherheitsberater Bolton wegen Dokumenten-Affäre zu sechs Monaten Haft verurteilt",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1695472.html",
+     "time": "2026-12-04T21:07:26Z"
     },
     {
-     "title": "Nvidia-Chef Huang sagt im US-Senat wegen mutmaßlicher Spionageaffäre aus",
-     "url": "https://www.tagesschau.de/video/video-1695184.html",
-     "time": "2026-12-04T16:17:22Z"
+     "title": "Deutschland feiert klaren Auftaktsieg gegen Schweden",
+     "url": "https://www.sportschau.de/handball/handball-em-vorrunde-deutschland-schweden,em-schweden-deutschland-102.html",
+     "time": "2026-12-04T20:55:39Z"
     },
     {
-     "title": "Schutz kritischer Infrastruktur: Innenminister beraten über Drohnenabwehr",
-     "url": "https://www.tagesschau.de/video/video-1695178.html",
-     "time": "2026-12-04T16:09:18Z"
+     "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
+     "time": "2026-12-04T20:51:52Z"
     },
     {
-     "title": "General Breuer: \"Gefährlichste Phase in meinen 42 Jahren als Soldat\"",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html",
-     "time": "2026-12-04T16:07:03Z"
+     "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
+     "url": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
+     "time": "2026-12-04T20:31:11Z"
     },
     {
-     "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-     "time": "2026-12-04T16:07:03Z"
+     "title": "tagesschau mit Gebärdensprache",
+     "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12414.html",
+     "time": "2026-12-04T19:57:34Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Neue Spitze fürs WEF – Christine Lagarde wird neue Präsidentin des WEF",
-     "url": "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef",
-     "time": "2026-12-04T18:08:04Z"
+     "title": "«Arena» zur Bundesratswahl – SVP-Dettling droht SP bei wilder Wahl mit Retourkutsche",
+     "url": "https://www.srf.ch/news/schweiz/bundesratswahl/arena-zur-bundesratswahl-svp-dettling-droht-sp-bei-wilder-wahl-mit-retourkutsche",
+     "time": "2026-12-04T22:11:31Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – Israel: Bringen Zelte und Winterausrüstung in den Gazastreifen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israel-bringen-zelte-und-winterausruestung-in-den-gazastreifen",
+     "time": "2026-12-04T21:44:25Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Kreml: Putin nimmt nicht an G20-Gipfel in den USA teil",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-kreml-putin-nimmt-nicht-an-g20-gipfel-in-den-usa-teil",
+     "time": "2026-12-04T21:44:15Z"
+    },
+    {
+     "title": "National League am Freitag – Enges Tatzenderby an Bern – Jokinen-Einstand misslingt",
+     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-freitag-enges-tatzenderby-an-bern-jokinen-einstand-misslingt",
+     "time": "2026-12-04T21:24:19Z"
+    },
+    {
+     "title": "Kryptowährungen – Sicherheitsbedenken erschüttern Kryptomarkt – auch Trump triffts",
+     "url": "https://www.srf.ch/news/wirtschaft/kryptowaehrungen-sicherheitsbedenken-erschuettern-kryptomarkt-auch-trump-triffts",
+     "time": "2026-12-04T20:45:22Z"
     },
     {
      "title": "Handball-EM der Frauen – Trotz vieler Fehler: Den Schweizerinnen glückt der EM-Auftakt",
      "url": "https://www.srf.ch/sport/mehr-sport/handball/handball-em-der-frauen-trotz-vieler-fehler-den-schweizerinnen-glueckt-der-em-auftakt",
-     "time": "2026-12-04T18:04:08Z"
+     "time": "2026-12-04T20:43:57Z"
     },
     {
-     "title": "Warum legen Menschen Feuer? – Wenn der Feuerwehrmann zum Brandstifter wird",
-     "url": "https://www.srf.ch/news/gesellschaft/warum-legen-menschen-feuer-wenn-der-feuerwehrmann-zum-brandstifter-wird",
-     "time": "2026-12-04T18:00:12Z"
+     "title": "Ehemaliger Uefa-Präsident – Platini verklagt Fifa auf 50 Millionen Euro Schadenersatz",
+     "url": "https://www.srf.ch/sport/fussball/fussball-allgemein/ehemaliger-uefa-praesident-platini-verklagt-fifa-auf-50-millionen-euro-schadenersatz",
+     "time": "2026-12-04T20:37:14Z"
     },
     {
-     "title": "Historische Einordnung – «Beim Thema Rechtsextremismus ist die Schweiz der Normalfall»",
-     "url": "https://www.srf.ch/news/schweiz/historische-einordnung-beim-thema-rechtsextremismus-ist-die-schweiz-der-normalfall",
-     "time": "2026-12-04T17:47:08Z"
+     "title": "Kanton Jura – Das Moor von La Gruère kämpft gegen das Austrocknen",
+     "url": "https://www.srf.ch/news/dialog/kanton-jura-das-moor-von-la-gruere-kaempft-gegen-das-austrocknen",
+     "time": "2026-12-04T20:31:19Z"
     },
     {
-     "title": "Davos im Tief – Holden: «Haben immer noch die Möglichkeit, 3 Titel zu gewinnen»",
-     "url": "https://www.srf.ch/sport/eishockey/national-league/davos-im-tief-holden-haben-immer-noch-die-moeglichkeit-3-titel-zu-gewinnen",
-     "time": "2026-12-04T16:54:39Z"
+     "title": "Attentäter von Fort Hood – Oberstes Gericht in den USA weist Stopp von Militärhinrichtung ab",
+     "url": "https://www.srf.ch/news/international/attentaeter-von-fort-hood-oberstes-gericht-in-den-usa-weist-stopp-von-militaerhinrichtung-ab",
+     "time": "2026-12-04T20:29:11Z"
     },
     {
-     "title": "OSZE in der Krise – Wie Putin Europas Sicherheitsordnung zertrümmert",
-     "url": "https://www.srf.ch/news/international/osze-in-der-krise-wie-putin-europas-sicherheitsordnung-zertruemmert",
-     "time": "2026-12-04T16:47:37Z"
+     "title": "Neue Spitze fürs WEF – Christine Lagarde wird neue Präsidentin des WEF",
+     "url": "https://www.srf.ch/news/wirtschaft/neue-spitze-fuers-wef-christine-lagarde-wird-neue-praesidentin-des-wef",
+     "time": "2026-12-04T20:16:50Z"
     },
     {
-     "title": "Verschärfte Visa-Regeln – Wo Gäste aus Russland in der Schweiz übernachten",
-     "url": "https://www.srf.ch/news/schweiz/verschaerfte-visa-regeln-wo-gaeste-aus-russland-in-der-schweiz-uebernachten",
-     "time": "2026-12-04T16:27:34Z"
+     "title": "Tod mit 81 Jahren – Alle kennen seine Hits: Ralph Siegel prägte die Musiklandschaft",
+     "url": "https://www.srf.ch/news/gesellschaft/tod-mit-81-jahren-alle-kennen-seine-hits-ralph-siegel-praegte-die-musiklandschaft",
+     "time": "2026-12-04T20:07:35Z"
     },
     {
-     "title": "Nach EGMR-Urteil – Europarat fordert Schweiz zu mehr Einsatz beim Klimaschutz auf",
-     "url": "https://www.srf.ch/news/schweiz/nach-egmr-urteil-europarat-fordert-schweiz-zu-mehr-einsatz-beim-klimaschutz-auf",
-     "time": "2026-12-04T16:24:56Z"
-    },
-    {
-     "title": "Bundesratswahl – Fleissig und konservativ: Wie Pierre Alain Schnegg politisiert",
-     "url": "https://www.srf.ch/news/schweiz/bundesratswahl-fleissig-und-konservativ-wie-pierre-alain-schnegg-politisiert",
-     "time": "2026-12-04T16:24:42Z"
-    },
-    {
-     "title": "Asylstrategie 2027 – Verfahren, Sicherheit, Integration: Beat Jans legt Asylpaket vor",
-     "url": "https://www.srf.ch/news/schweiz/asylstrategie-2027-verfahren-sicherheit-integration-beat-jans-legt-asylpaket-vor",
-     "time": "2026-12-04T15:56:04Z"
-    },
-    {
-     "title": "Spotify Wrapped 2026 – Was unser Musikgeschmack über die Partnerwahl verrät",
-     "url": "https://www.srf.ch/news/gesellschaft/spotify-wrapped-2026-was-unser-musikgeschmack-ueber-die-partnerwahl-verraet",
-     "time": "2026-12-04T15:54:48Z"
-    },
-    {
-     "title": "Bundesratswahl vom 9. Dezember – Ueli Maurer stellt sich hinter SVP-Bundesratsticket",
-     "url": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-ueli-maurer-stellt-sich-hinter-svp-bundesratsticket",
-     "time": "2026-12-04T15:49:41Z"
+     "title": "Abfahrt in Beaver Creek – Odermatt siegt, Rogentin Dritter: Schweizer Podest-Serie hält an",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/abfahrt-in-beaver-creek-odermatt-siegt-rogentin-dritter-schweizer-podest-serie-haelt-an",
+     "time": "2026-12-04T20:05:33Z"
     }
    ]
   },
@@ -156,6 +156,26 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Trump firma l'ordine, Bernardino National Forest diventa la foresta John Wayne",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/trump-firma-lordine-bernardino-national-forest-diventa-la-foresta-john-wayne_98288a14-6e2d-4f80-a9ce-c95daf802376.html",
+     "time": "2026-12-05T01:22:23Z"
+    },
+    {
+     "title": "Caccia F-16 Usa precipita vicino a Hormuz, pilota salvato da nave-drone americana",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/caccia-f-16-usa-precipita-vicino-a-hormuz-pilota-salvato-da-nave-drone-americana_21a1c084-f5c6-4c56-9316-bce8c6b4528c.html",
+     "time": "2026-12-04T23:09:24Z"
+    },
+    {
+     "title": "Ue, Gb e Nato esortano Mosca ad avviare colloqui sull'Ucraina 'senza indugio'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/ue-gb-e-nato-esortano-mosca-ad-avviare-colloqui-sullucraina-senza-indugio_5b77a9ab-b4b4-4688-b92c-e05f6237cc43.html",
+     "time": "2026-12-04T22:03:54Z"
+    },
+    {
+     "title": "Via libera della Corte Suprema alla fucilazione del killer di Fort Hood",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/via-libera-della-corte-suprema-alla-fucilazione-del-killer-di-fort_cb3f0bad-76ae-483e-8b91-964df659f626.html",
+     "time": "2026-12-04T19:40:06Z"
+    },
     {
      "title": "Ex consigliere alla sicurezza di Trump condannato a 6 mesi di carcere",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/ex-consigliere-alla-sicurezza-di-trump-condannato-a-6-mesi-di-carcere_5d21cb1a-889d-43c2-9dcf-2fde361d7741.html",
@@ -185,26 +205,6 @@
      "title": "Hit parade, Sfera Ebbasta al top. Tra le new entry Vasco, Peter Gabriel e Mace",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/hit-parade-sfera-ebbasta-al-top.-tra-le-new-entry-vasco-peter_babeb6d0-5de8-4122-a5d5-e35328dff451.html",
      "time": "2026-12-04T17:03:53Z"
-    },
-    {
-     "title": "Borsa: Milano chiude debole (-0,4%), pesano Technoprobe e Prysmian",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-milano-chiude-debole-04-pesano-technoprobe-e-prysmian_bcb17084-1e94-436f-8685-be5221a8f1be.html",
-     "time": "2026-12-04T17:02:45Z"
-    },
-    {
-     "title": "Cremlino, 'Putin non andrà al G20 di Miami, ci sarà Lavrov'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/cremlino-putin-non-andra-al-g20-di-miami-ci-sara-lavrov_26dbd2b4-8ff6-4c1d-8d88-19041c4738c3.html",
-     "time": "2026-12-04T17:01:00Z"
-    },
-    {
-     "title": "Borsa: l'Europa chiude a 2 velocità, Parigi -0,22%, Londra +0,46%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/borsa-leuropa-chiude-a-2-velocita-parigi-022-londra-046_26bcfe22-7eb5-49d7-a052-bc00ff07ca91.html",
-     "time": "2026-12-04T16:52:58Z"
-    },
-    {
-     "title": "Colosimo scrive agli inquirenti su caso De Gennaro, chieste le lettere",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/colosimo-scrive-agli-inquirenti-su-caso-de-gennaro-chieste-le-lettere_efa53652-3a83-4106-8d65-790179d0c84e.html",
-     "time": "2026-12-04T16:48:27Z"
     }
    ]
   },
@@ -215,9 +215,54 @@
    "countries": [],
    "items": [
     {
+     "title": "Second US judge blocks Trump's plan to build giant arch",
+     "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-05T01:32:05Z"
+    },
+    {
+     "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-05T01:26:01Z"
+    },
+    {
      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T18:54:42Z"
+     "time": "2026-12-04T22:26:29Z"
+    },
+    {
+     "title": "Trump posthumously pardons jazz legend Billie Holiday",
+     "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T21:55:57Z"
+    },
+    {
+     "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T21:32:30Z"
+    },
+    {
+     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T21:14:42Z"
+    },
+    {
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T21:13:36Z"
+    },
+    {
+     "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+     "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T20:54:46Z"
+    },
+    {
+     "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+     "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T20:03:12Z"
+    },
+    {
+     "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+     "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T19:02:19Z"
     },
     {
      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
@@ -225,54 +270,9 @@
      "time": "2026-12-04T18:34:47Z"
     },
     {
-     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T18:33:59Z"
-    },
-    {
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T18:24:10Z"
-    },
-    {
      "title": "Five killed in explosion at Russian nuclear centre, officials say",
      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-04T18:19:52Z"
-    },
-    {
-     "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-     "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T16:52:39Z"
-    },
-    {
-     "title": "How deadly riots in Indonesia's Papua region unfolded",
-     "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T16:00:32Z"
-    },
-    {
-     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T14:59:42Z"
-    },
-    {
-     "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-     "url": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T14:55:25Z"
-    },
-    {
-     "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-     "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T14:52:51Z"
-    },
-    {
-     "title": "What we know about deadly accident at Russian nuclear centre",
-     "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T14:19:25Z"
-    },
-    {
-     "title": "Second US judge blocks Trump's plan to build giant arch",
-     "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-04T14:05:34Z"
     }
    ]
   }
