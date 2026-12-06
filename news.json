@@ -1,6 +1,6 @@
 {
- "version": 248,
- "updated": "2026-12-06T00:53:12Z",
+ "version": 249,
+ "updated": "2026-12-06T08:44:04Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,6 +15,56 @@
    ],
    "items": [
     {
+     "title": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
+     "url": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+     "time": "2026-12-06T08:38:29Z"
+    },
+    {
+     "title": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\"",
+     "url": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html",
+     "time": "2026-12-06T08:38:09Z"
+    },
+    {
+     "title": "Attentäter Nidal Hasan von Erschießungskommando des US-Militärs hingerichtet worden",
+     "url": "https://www.tagesschau.de/video/video-1696030.html",
+     "time": "2026-12-06T08:22:48Z"
+    },
+    {
+     "title": "Zwei Tage vor Ministerpräsidentenwahl warnt CDU-Bundesspitze Parteikollegen in Sachsen-Anhalt",
+     "url": "https://www.tagesschau.de/video/video-1696028.html",
+     "time": "2026-12-06T08:13:24Z"
+    },
+    {
+     "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+     "time": "2026-12-06T07:17:02Z"
+    },
+    {
+     "title": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
+     "url": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
+     "time": "2026-12-06T07:11:31Z"
+    },
+    {
+     "title": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+     "time": "2026-12-06T03:58:54Z"
+    },
+    {
+     "title": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
+     "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
+     "time": "2026-12-06T03:04:03Z"
+    },
+    {
+     "title": "Wie China den Bau von Rechenzentren vorantreibt",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
+     "time": "2026-12-06T03:03:55Z"
+    },
+    {
+     "title": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
+     "time": "2026-12-06T03:03:40Z"
+    },
+    {
      "title": "Grüne bestätigen Doppelspitze und setzen auf Wachstumskurs",
      "url": "https://www.tagesschau.de/tagesthemen/video-1695974.html",
      "time": "2026-12-05T22:49:02Z"
@@ -23,56 +73,6 @@
      "title": "Sepp Müller ist neuer CDU-Landesvorsitzender in Sachsen-Anhalt",
      "url": "https://www.tagesschau.de/tagesthemen/video-1695972.html",
      "time": "2026-12-05T22:44:52Z"
-    },
-    {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13016.html",
-     "time": "2026-12-05T22:36:38Z"
-    },
-    {
-     "title": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html",
-     "time": "2026-12-05T21:11:37Z"
-    },
-    {
-     "title": "Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
-     "url": "https://www.tagesschau.de/eilmeldung/hinrichtung-militaer-usa-100.html",
-     "time": "2026-12-05T20:06:51Z"
-    },
-    {
-     "title": "Grünen-Vorsitzende Brantner und Banaszak wiedergewählt",
-     "url": "https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html",
-     "time": "2026-12-05T19:36:07Z"
-    },
-    {
-     "title": "Friedls Eigentor der Wendepunkt: Frankfurt schlägt Bremen und schleicht sich oben ran",
-     "url": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-     "time": "2026-12-05T19:32:54Z"
-    },
-    {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82368.html",
-     "time": "2026-12-05T19:18:21Z"
-    },
-    {
-     "title": "US-Kampfflugzeug nahe der Straße von Hormus abgestürzt",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695926.html",
-     "time": "2026-12-05T19:17:02Z"
-    },
-    {
-     "title": "Wirtschaftliche Lage in Venezuela",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695930.html",
-     "time": "2026-12-05T19:16:13Z"
-    },
-    {
-     "title": "Kandischer Premierminister Mark Carney erhält Karlspreis 2027",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695922.html",
-     "time": "2026-12-05T19:14:49Z"
-    },
-    {
-     "title": "Mercedes-Benz-Standorte bleiben erhalten: Beschäftigte arbeiten 2,5 Wochenstunden mehr",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695920.html",
-     "time": "2026-12-05T19:13:51Z"
     }
    ]
   },
@@ -85,9 +85,49 @@
    ],
    "items": [
     {
-     "title": "Playoff-Rückspiel WM-Quali – Brasilien-Traum geplatzt: Campbells Kopfball ins Schweizer Herz",
-     "url": "https://www.srf.ch/sport/fussball/frauen-nationalteam/playoff-rueckspiel-wm-quali-brasilien-traum-geplatzt-campbells-kopfball-ins-schweizer-herz",
-     "time": "2026-12-05T22:12:14Z"
+     "title": "Neuauflage des Show-Dinos – «Wetten, dass..?»: Tom und Bill Kaulitz besser als Gottschalk",
+     "url": "https://www.srf.ch/kultur/film-serien/neuauflage-des-show-dinos-wetten-dass-tom-und-bill-kaulitz-besser-als-gottschalk",
+     "time": "2026-12-06T08:42:55Z"
+    },
+    {
+     "title": "Engagement in Kirche – Freiwilligenarbeit gehört nicht mehr einfach zum guten Ton",
+     "url": "https://www.srf.ch/kultur/gesellschaft-religion/engagement-in-kirche-freiwilligenarbeit-gehoert-nicht-mehr-einfach-zum-guten-ton",
+     "time": "2026-12-06T08:23:32Z"
+    },
+    {
+     "title": "Daten des Weltraumteleskops – «Gaia» zeigt die Milchstrasse, wie sie noch nie zu sehen war",
+     "url": "https://www.srf.ch/news/dialog/daten-des-weltraumteleskops-gaia-zeigt-die-milchstrasse-wie-sie-noch-nie-zu-sehen-war",
+     "time": "2026-12-06T08:05:03Z"
+    },
+    {
+     "title": "Presseschau zur Frauen-Nati – «Ein selbstverschuldetes Fiasko» & Navarro im Zentrum der Kritik",
+     "url": "https://www.srf.ch/sport/fussball/frauen-nationalteam/presseschau-zur-frauen-nati-ein-selbstverschuldetes-fiasko-navarro-im-zentrum-der-kritik",
+     "time": "2026-12-06T07:42:40Z"
+    },
+    {
+     "title": "Lage in Argentinien – Drei Jahre Milei: Weniger Inflation – aber neue Sorgen",
+     "url": "https://www.srf.ch/news/international/lage-in-argentinien-drei-jahre-milei-weniger-inflation-aber-neue-sorgen",
+     "time": "2026-12-06T07:25:43Z"
+    },
+    {
+     "title": "Alltag nach dem Amtseid – Knochenjob Bundesrat: Der Preis des Amts",
+     "url": "https://www.srf.ch/news/schweiz/alltag-nach-dem-amtseid-knochenjob-bundesrat-der-preis-des-amts",
+     "time": "2026-12-06T07:25:03Z"
+    },
+    {
+     "title": "Brauchtum am Samichlaus-Tag – Der Schmutzli – heute mehr Dekoration als Kinderschreck",
+     "url": "https://www.srf.ch/radio-srf-1/brauchtum-am-samichlaus-tag-der-schmutzli-heute-mehr-dekoration-als-kinderschreck",
+     "time": "2026-12-06T06:26:04Z"
+    },
+    {
+     "title": "Bilder der Woche – Surfer auf Asphalt und weitere Hingucker",
+     "url": "https://www.srf.ch/news/gesellschaft/bilder-der-woche-surfer-auf-asphalt-und-weitere-hingucker",
+     "time": "2026-12-06T05:59:50Z"
+    },
+    {
+     "title": "Bundesratswahl vom 9. Dezember – Videos zeigen früheren Streit um SVP-Bundesratskandidat Graber",
+     "url": "https://www.srf.ch/news/schweiz/bundesratswahl-vom-9-dezember-videos-zeigen-frueheren-streit-um-svp-bundesratskandidat-graber",
+     "time": "2026-12-06T01:03:11Z"
     },
     {
      "title": "16. Runde der Super League – Steffen vom Unglücksraben zum Helden: Lugano spielt beim FCZ 1:1",
@@ -103,46 +143,6 @@
      "title": "Attentäter von Fort Hood – Erste Militärhinrichtung in den USA seit 65 Jahren vollzogen",
      "url": "https://www.srf.ch/news/international/attentaeter-von-fort-hood-erste-militaerhinrichtung-in-den-usa-seit-65-jahren-vollzogen",
      "time": "2026-12-05T21:06:53Z"
-    },
-    {
-     "title": "USA unter Trump – «Der Präsident und der Handelsminister profitieren von Nvidia»",
-     "url": "https://www.srf.ch/news/international/usa/usa-unter-trump-der-praesident-und-der-handelsminister-profitieren-von-nvidia",
-     "time": "2026-12-05T20:36:15Z"
-    },
-    {
-     "title": "Jungunternehmer aus Provinz – Dieses Start-up packt die Zahnarztpraxis in den Rollkoffer",
-     "url": "https://www.srf.ch/news/schweiz/jungunternehmer-aus-provinz-dieses-start-up-packt-die-zahnarztpraxis-in-den-rollkoffer",
-     "time": "2026-12-05T19:50:43Z"
-    },
-    {
-     "title": "Unihockey-WM in Tampere – Finnland zeigt der Nati zum WM-Start die Grenzen auf",
-     "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-in-tampere-finnland-zeigt-der-nati-zum-wm-start-die-grenzen-auf",
-     "time": "2026-12-05T19:22:22Z"
-    },
-    {
-     "title": "3:3-Remis in der Super League – Thun und Luzern schenken sich nichts und teilen die Punkte",
-     "url": "https://www.srf.ch/sport/fussball/super-league/3-3-remis-in-der-super-league-thun-und-luzern-schenken-sich-nichts-und-teilen-die-punkte",
-     "time": "2026-12-05T19:08:25Z"
-    },
-    {
-     "title": "Super-G in Beaver Creek – Odermatt verhindert als Zweiter österreichischen Dreifachsieg",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-beaver-creek-odermatt-verhindert-als-zweiter-oesterreichischen-dreifachsieg",
-     "time": "2026-12-05T18:32:37Z"
-    },
-    {
-     "title": "«Wetten, dass …?» – Das sind die Schweizer Wettkandidaten",
-     "url": "https://www.srf.ch/sendungen/unterhaltungssendungen/wetten-dass-das-sind-die-schweizer-wettkandidaten",
-     "time": "2026-12-05T18:05:09Z"
-    },
-    {
-     "title": "Freiburger Brauchtum – Die St‑Nikolaus-Tradition, die von den Jungen getragen wird",
-     "url": "https://www.srf.ch/news/dialog/freiburger-brauchtum-die-st-nikolaus-tradition-die-von-den-jungen-getragen-wird",
-     "time": "2026-12-05T16:39:41Z"
-    },
-    {
-     "title": "Erstmalige Auszahlung – 13. AHV: Was tun mit dem unverhofften Geldsegen?",
-     "url": "https://www.srf.ch/news/schweiz/erstmalige-auszahlung-13-ahv-was-tun-mit-dem-unverhofften-geldsegen",
-     "time": "2026-12-05T15:28:49Z"
     }
    ]
   },
@@ -156,6 +156,26 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Israele, 'abbiamo ucciso il capo militare di Hamas a Gaza'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/israele-abbiamo-ucciso-il-capo-militare-di-hamas-a-gaza_d534e6cb-135e-4499-ba18-ddcb42d1b9c4.html",
+     "time": "2026-12-06T06:26:24Z"
+    },
+    {
+     "title": "Squalo attacca un surfista in Australia, ritrovati resti umani",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/squalo-attacca-un-surfista-in-australia-ritrovati-resti-umani_bb995912-46f7-4541-8a48-e8457d46b7b2.html",
+     "time": "2026-12-06T05:35:45Z"
+    },
+    {
+     "title": "Venezuela: attacco al corteo di Machado, Rodriguez invita alla calma",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/venezuela-attacco-al-corteo-di-machado-rodriguez-invita-alla-calma_f8b0350d-5164-430d-9aad-bbe433cb4a87.html",
+     "time": "2026-12-06T04:46:21Z"
+    },
+    {
+     "title": "Media, missili e droni ucraini su impianto chimico russo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/media-missili-e-droni-ucraini-su-impianto-chimico-russo_30266e29-596b-4d19-88a2-c39046a4892f.html",
+     "time": "2026-12-06T04:06:39Z"
+    },
     {
      "title": "Allerta a Singapore per virus delle zecche in espansione in Asia",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/allerta-a-singapore-per-virus-delle-zecche-in-espansione-in-asia_c8aea369-30d4-4b8c-bd62-bfcb1675b78d.html",
@@ -185,26 +205,6 @@
      "title": "Serie A: Napoli-Lecce 0-1",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/serie-a-napoli-lecce-0-1_f885ac4d-5577-49c0-81ce-c6f2e1fb5424.html",
      "time": "2026-12-05T21:39:47Z"
-    },
-    {
-     "title": "Calcio: Frosinone; rabbia Alvini 'meritavamo la vittoria dopo una grandissima partita'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/calcio-frosinone-rabbia-alvini-meritavamo-la-vittoria-dopo-una-grandissima-partita_2b52178a-e84f-4e7e-a15a-77eccaee8ea5.html",
-     "time": "2026-12-05T20:52:55Z"
-    },
-    {
-     "title": "Il killer di Fort Hood è stato fucilato",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/il-killer-di-fort-hood-e-stato-fucilato_fe688722-a2ca-4be5-8b07-079c028bac53.html",
-     "time": "2026-12-05T19:30:55Z"
-    },
-    {
-     "title": "Serie A: Frosinone-Inter 4-4",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/serie-a-frosinone-inter-4-4_47e281b3-094a-4a71-93f2-583a07641606.html",
-     "time": "2026-12-05T18:59:58Z"
-    },
-    {
-     "title": "Meloni, dipinti come Hannibal Lecter ma milioni di italiani ci chiedono di proseguire",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/meloni-dipinti-come-hannibal-lecter-ma-milioni-di-italiani-ci-chiedono-di-proseguire_4322ef7e-ff4a-403a-b5fc-a1332da9c2a3.html",
-     "time": "2026-12-05T18:44:38Z"
     }
    ]
   },
@@ -215,9 +215,24 @@
    "countries": [],
    "items": [
     {
+     "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-06T08:13:55Z"
+    },
+    {
      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-05T23:09:51Z"
+     "time": "2026-12-06T03:21:21Z"
+    },
+    {
+     "title": "Surfer dies in shark attack in eastern Australia",
+     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-06T03:04:45Z"
+    },
+    {
+     "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+     "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-06T02:39:16Z"
     },
     {
      "title": "US military executes Fort Hood attacker by firing squad",
@@ -240,7 +255,7 @@
      "time": "2026-12-05T19:04:15Z"
     },
     {
-     "title": "Hezbollah says it is launching political movement to defend its existence",
+     "title": "Hezbollah says it is launching political campaign to defend its existence",
      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-05T18:55:01Z"
     },
@@ -258,21 +273,6 @@
      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-05T10:04:08Z"
-    },
-    {
-     "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-     "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-05T08:54:40Z"
-    },
-    {
-     "title": "Meet the face behind a viral AI chatbot",
-     "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-05T06:56:25Z"
-    },
-    {
-     "title": "Highway tunnel fire in China kills 26, state media reports",
-     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-05T06:05:38Z"
     }
    ]
   }
