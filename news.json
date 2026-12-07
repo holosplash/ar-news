@@ -1,6 +1,6 @@
 {
- "version": 251,
- "updated": "2026-12-07T00:04:58Z",
+ "version": 252,
+ "updated": "2026-12-07T07:53:13Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
-     "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
-     "time": "2026-12-06T23:03:13Z"
+     "title": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
+     "url": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
+     "time": "2026-12-07T07:46:13Z"
     },
     {
-     "title": "Schick schießt Gladbach ab",
-     "url": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
-     "time": "2026-12-06T23:01:04Z"
+     "title": "Umfrage: Gesetzlich Versicherte warten 14 Tage auf Facharzttermin",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/umfrage-facharzttermine-wartezeit-krankenversicherungen-100.html",
+     "time": "2026-12-07T07:44:34Z"
     },
     {
-     "title": "Glück und Guirassy: BVB gewinnt Revierderby auf Schalke",
-     "url": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
-     "time": "2026-12-06T23:01:03Z"
+     "title": "Verbotene Stadt, Terrakotta-Krieger, Weihnachtsbaum in Rio de Janeiro",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10612.html",
+     "time": "2026-12-07T07:08:51Z"
     },
     {
-     "title": "Frankfurt schlägt Bremen und schleicht sich oben ran",
-     "url": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
-     "time": "2026-12-06T23:01:02Z"
+     "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
+     "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
+     "time": "2026-12-07T06:42:11Z"
     },
     {
-     "title": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
-     "url": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-     "time": "2026-12-06T23:01:00Z"
+     "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+     "time": "2026-12-07T06:30:44Z"
     },
     {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13022.html",
-     "time": "2026-12-06T22:51:03Z"
+     "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+     "time": "2026-12-07T06:27:47Z"
     },
     {
-     "title": "Schicksal von japanischstämmigen Amerikanern nach dem Angriff auf Pearl Harbor vor 85 Jahren",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1696408.html",
-     "time": "2026-12-06T22:06:27Z"
+     "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
+     "url": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
+     "time": "2026-12-07T06:11:24Z"
     },
     {
-     "title": "Björn Dake, ARD Tel Aviv, über Eisenkots Pläne für eine Minderheitsregierung in Israel",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1696404.html",
-     "time": "2026-12-06T22:03:48Z"
+     "title": "Anina Pommerenke, ARD-aktuell, zur Unwetterkatastrophe in Arkansas",
+     "url": "https://www.tagesschau.de/video/video-1696448.html",
+     "time": "2026-12-07T06:01:56Z"
     },
     {
-     "title": "Tamara Zieschang soll für die CDU in Sachsen-Anhalt für das Amt der Ministerpräsidentin kandidieren",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1696406.html",
-     "time": "2026-12-06T22:03:45Z"
+     "title": "Podcast 15 Minuten: Spritpreisdeckel, EU gegen KI-Nacktbilder, E-Scooter",
+     "url": "https://www.tagesschau.de/multimedia/podcast/15-minuten/15minuten-flixtrain-deutsche-bahn-mercedes-benz-weihnachtsmaerkte-100.html",
+     "time": "2026-12-07T05:44:51Z"
     },
     {
-     "title": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
-     "url": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
-     "time": "2026-12-06T21:43:43Z"
+     "title": "11KM: Jüdisches Leben in Deutschland zwischen Sichtbarkeit und Rückzug",
+     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-juedisches-leben-in-deutschland-100.html",
+     "time": "2026-12-07T05:28:16Z"
     },
     {
-     "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html",
-     "time": "2026-12-06T20:56:00Z"
+     "title": "Warum Unternehmen aus Tarifverträgen aussteigen",
+     "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/tarifbindung-ausstieg-100.html",
+     "time": "2026-12-07T05:27:48Z"
     },
     {
-     "title": "Eisenkot meldet Regierungsbildung in Israel",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
-     "time": "2026-12-06T20:10:48Z"
+     "title": "Urteil im \"White Tiger\"-Prozess erwartet",
+     "url": "https://www.tagesschau.de/inland/regional/hamburg/morgen-urteil-im-white-tiger-prozess-was-dem-22-jaehrigen-droht,white-tiger-128.html",
+     "time": "2026-12-07T05:08:16Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Cool, cooler, Odermatt – «Ich wusste, dass ich es meistens runterbringe»",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/cool-cooler-odermatt-ich-wusste-dass-ich-es-meistens-runterbringe",
-     "time": "2026-12-06T22:11:02Z"
+     "title": "Rückzug von Graber – Politologin: «SVP machte handwerkliche und strategische Fehler»",
+     "url": "https://www.srf.ch/news/schweiz/rueckzug-von-graber-politologin-svp-machte-handwerkliche-und-strategische-fehler",
+     "time": "2026-12-07T07:49:55Z"
     },
     {
-     "title": "Riesenslalom in Beaver Creek – Odermatt schlägt im «Riesen» zurück und holt den 56. Weltcupsieg",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-beaver-creek-odermatt-schlaegt-im-riesen-zurueck-und-holt-den-56-weltcupsieg",
-     "time": "2026-12-06T21:09:46Z"
+     "title": "Raclette-Beilagen – Essiggurken und Silberzwiebeln: Hinweis auf Gläsern irritiert",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/raclette-beilagen-essiggurken-und-silberzwiebeln-hinweis-auf-glaesern-irritiert",
+     "time": "2026-12-07T07:36:19Z"
     },
     {
-     "title": "Handball-EM der Frauen – Norwegen wie erwartet zu stark: Schweizerinnen unterliegen klar",
-     "url": "https://www.srf.ch/sport/mehr-sport/handball/handball-em-der-frauen-norwegen-wie-erwartet-zu-stark-schweizerinnen-unterliegen-klar",
-     "time": "2026-12-06T20:28:32Z"
+     "title": "Firmen-Hotlines – Aufnahme von Kundengesprächen: Das gilt rechtlich",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/firmen-hotlines-aufnahme-von-kundengespraechen-das-gilt-rechtlich",
+     "time": "2026-12-07T07:30:10Z"
     },
     {
-     "title": "Wetter in Versliform – Der Samichlaus zu Besuch auf dem Meteo-Dach",
-     "url": "https://www.srf.ch/meteo/meteo-stories/wetter-in-versliform-der-samichlaus-zu-besuch-auf-dem-meteo-dach",
-     "time": "2026-12-06T19:49:08Z"
+     "title": "News aus den US Sports – Bürki mit St. Louis im Halbfinal – Wizards schlagen den Meister",
+     "url": "https://www.srf.ch/sport/mehr-sport/news-aus-den-us-sports-buerki-mit-st-louis-im-halbfinal-wizards-schlagen-den-meister",
+     "time": "2026-12-07T06:36:27Z"
     },
     {
-     "title": "Israel nach den Wahlen – Thriller um Regierungsbildung in Israel",
-     "url": "https://www.srf.ch/news/international/nahost/israel-nach-den-wahlen-thriller-um-regierungsbildung-in-israel",
-     "time": "2026-12-06T19:27:32Z"
+     "title": "Nach Graber-Rückzug – Zweierticket: Findet die SVP rechtzeitig Ersatz?",
+     "url": "https://www.srf.ch/news/schweiz/nach-graber-rueckzug-zweierticket-findet-die-svp-rechtzeitig-ersatz",
+     "time": "2026-12-07T06:32:53Z"
     },
     {
-     "title": "Parmelin-Nachfolge – Michael Graber zieht Bundesratskandidatur zurück – das Wichtigste",
-     "url": "https://www.srf.ch/news/schweiz/parmelin-nachfolge-michael-graber-zieht-bundesratskandidatur-zurueck-das-wichtigste",
-     "time": "2026-12-06T19:22:20Z"
+     "title": "SVP‑Bundesratsticket – Wählbar oder nicht – das zählt bei der Bundesratswahl",
+     "url": "https://www.srf.ch/news/schweiz/svp-bundesratsticket-waehlbar-oder-nicht-das-zaehlt-bei-der-bundesratswahl",
+     "time": "2026-12-07T06:10:40Z"
     },
     {
-     "title": "Den Bogen überspannt – Aus der Krise könnte eine Chance werden",
-     "url": "https://www.srf.ch/news/schweiz/bundesratswahl/den-bogen-ueberspannt-aus-der-krise-koennte-eine-chance-werden",
-     "time": "2026-12-06T19:12:25Z"
+     "title": "Sturz in Beaver Creek – OP nötig: Miggiano mit Schienbeinkopfbruch",
+     "url": "https://www.srf.ch/sport/ski-alpin/ski-alpin-allgemein/sturz-in-beaver-creek-op-noetig-miggiano-mit-schienbeinkopfbruch",
+     "time": "2026-12-07T05:56:31Z"
     },
     {
-     "title": "Kommende Bundesratswahl – Was bedeutet Grabers Rückzug für die SVP?",
-     "url": "https://www.srf.ch/news/schweiz/kommende-bundesratswahl-was-bedeutet-grabers-rueckzug-fuer-die-svp",
-     "time": "2026-12-06T19:11:11Z"
+     "title": "Weihnachtsgeschäft – 450'000 Pakete pro Tag: Adventsstress bei der Post voll im Gang",
+     "url": "https://www.srf.ch/news/schweiz/weihnachtsgeschaeft-450-000-pakete-pro-tag-adventsstress-bei-der-post-voll-im-gang",
+     "time": "2026-12-07T05:42:42Z"
     },
     {
-     "title": "Kampf gegen Armut – Nobelpreisträger: «Die Welt heute ist so viel besser als 1999»",
-     "url": "https://www.srf.ch/news/wirtschaft/kampf-gegen-armut-nobelpreistraeger-die-welt-heute-ist-so-viel-besser-als-1999",
-     "time": "2026-12-06T18:47:51Z"
+     "title": "Blindenführhunde – Personelle Turbulenzen an der grössten Schweizer Führhundeschule",
+     "url": "https://www.srf.ch/news/schweiz/blindenfuehrhunde-personelle-turbulenzen-an-der-groessten-schweizer-fuehrhundeschule",
+     "time": "2026-12-07T05:13:10Z"
     },
     {
-     "title": "Auslosung EM-Qualifikation – Krachernationen umgangen: Schweiz trifft auf Dänen und Schotten",
-     "url": "https://www.srf.ch/sport/fussball/em-qualifikation/auslosung-em-qualifikation-krachernationen-umgangen-schweiz-trifft-auf-daenen-und-schotten",
-     "time": "2026-12-06T18:02:00Z"
+     "title": "Nationalrat vor Monsterdebatte – Bilaterale III: Das Wichtigste zum Vertragspaket Schweiz–EU",
+     "url": "https://www.srf.ch/news/schweiz/nationalrat-vor-monsterdebatte-bilaterale-iii-das-wichtigste-zum-vertragspaket-schweiz-eu",
+     "time": "2026-12-07T05:11:09Z"
     },
     {
-     "title": "16. Runde in der Super League – Celar rettet Basel mit Penalty in letzter Minute ein Remis",
-     "url": "https://www.srf.ch/sport/fussball/super-league/16-runde-in-der-super-league-celar-rettet-basel-mit-penalty-in-letzter-minute-ein-remis",
-     "time": "2026-12-06T17:28:02Z"
+     "title": "Krieg in der Ukraine – Russland-Reise von Ex-Nationalratspräsident abgesagt",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-reise-von-ex-nationalratspraesident-abgesagt",
+     "time": "2026-12-07T05:08:39Z"
     },
     {
-     "title": "3:1-Sieg gegen GC – St. Gallen behält im Duell der Cup-Verlierer die Oberhand",
-     "url": "https://www.srf.ch/sport/fussball/super-league/3-1-sieg-gegen-gc-st-gallen-behaelt-im-duell-der-cup-verlierer-die-oberhand",
-     "time": "2026-12-06T17:25:26Z"
+     "title": "Krieg im Nahen Osten – Israel meldet Tötung des Hamas-Militärchefs in Gaza",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israel-meldet-toetung-des-hamas-militaerchefs-in-gaza",
+     "time": "2026-12-07T05:08:22Z"
     }
    ]
   },
@@ -156,6 +156,31 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Lo spread tra Btp e Bund apre in calo a 99 punti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/lo-spread-tra-btp-e-bund-apre-in-calo-a-99-punti_4ffde837-d805-4ba8-b50e-6f27ff8bde8e.html",
+     "time": "2026-12-07T07:41:35Z"
+    },
+    {
+     "title": "Borsa: l'Asia chiude in rosso, timori per l'intelligenza artificiale",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/borsa-lasia-chiude-in-rosso-timori-per-lintelligenza-artificiale_744b0d6e-ce21-48a6-bad8-17a6b2fe6dfb.html",
+     "time": "2026-12-07T07:19:52Z"
+    },
+    {
+     "title": "Il prezzo del gas apre in rialzo a 80,92 euro al megawattora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/il-prezzo-del-gas-apre-in-rialzo-a-8092-euro-al-megawattora_faa29b73-7238-487e-bc05-d091a15b0398.html",
+     "time": "2026-12-07T07:14:45Z"
+    },
+    {
+     "title": "'Usa indagano su Alice Huang, possibili violazioni da agente straniero'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/usa-indagano-su-alice-huang-possibili-violazioni-da-agente-straniero_151cd784-3491-4fce-bca0-62c830414aca.html",
+     "time": "2026-12-07T00:59:34Z"
+    },
+    {
+     "title": "Borsa: Tokyo, apertura in rialzo (+1,04%)",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/07/borsa-tokyo-apertura-in-rialzo-104_76850245-99ed-4a8e-b0e4-33b8206db8d3.html",
+     "time": "2026-12-07T00:28:42Z"
+    },
     {
      "title": "Usa, F-16 precipitato a Hormuz è stato colpito da fuoco amico",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/usa-f-16-precipitato-a-hormuz-e-stato-colpito-da-fuoco-amico_565b08df-884c-4df2-8c89-fbc2d740a0a7.html",
@@ -180,31 +205,6 @@
      "title": "Tajani, mi auguro che Le Pen abbandoni posizioni anti-Ue se dovesse governare",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/tajani-mi-auguro-che-le-pen-abbandoni-posizioni-anti-ue-se-dovesse-governare_b5a27288-4881-4f78-bac7-a906d49b3530.html",
      "time": "2026-12-06T18:49:17Z"
-    },
-    {
-     "title": "Salvini ad Atreju, 'serve una santa alleanza contro il fanatismo islamico'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/salvini-ad-atreju-serve-una-santa-alleanza-contro-il-fanatismo-islamico_f2e4509b-2215-4ffb-a01d-72cfa5ca8f54.html",
-     "time": "2026-12-06T18:48:10Z"
-    },
-    {
-     "title": "Le Pen assicura, 'incontrerò Zelensky'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/le-pen-assicura-incontrero-zelensky_355a0f4e-f957-4738-a383-723771eec7ae.html",
-     "time": "2026-12-06T17:57:24Z"
-    },
-    {
-     "title": "Il Volo omaggia Kimi Antonelli sulle note di 'Nessun dorma'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/il-volo-omaggia-kimi-antonelli-sulle-note-di-nessun-dorma_04275791-2849-469c-9cb7-c07fcf90f4fb.html",
-     "time": "2026-12-06T16:39:14Z"
-    },
-    {
-     "title": "Trump, i tassi sono troppo alti, ci serve un taglio drastico",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/trump-i-tassi-sono-troppo-alti-ci-serve-un-taglio-drastico_89b280f7-e2e4-4565-aef0-cfaa078a7e7b.html",
-     "time": "2026-12-06T15:40:16Z"
-    },
-    {
-     "title": "Zelensky, 'gli Usa non mi hanno invitato al G20, è un errore'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/zelensky-gli-usa-non-mi-hanno-invitato-al-g20-e-un-errore_30bfa14b-03f2-4026-b467-a72ee82dedf1.html",
-     "time": "2026-12-06T14:58:29Z"
     }
    ]
   },
@@ -215,9 +215,49 @@
    "countries": [],
    "items": [
     {
-     "title": "Eisenkot says he's ready to form Israeli government",
+     "title": "Zelensky warns UK that Russia 'hates you'",
+     "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-07T07:41:57Z"
+    },
+    {
+     "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-07T07:39:15Z"
+    },
+    {
+     "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+     "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-07T04:25:00Z"
+    },
+    {
+     "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T22:43:46Z"
+     "time": "2026-12-07T01:32:32Z"
+    },
+    {
+     "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+     "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-07T01:20:04Z"
+    },
+    {
+     "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-07T00:45:21Z"
+    },
+    {
+     "title": "India wants to be a chip powerhouse. What's standing in its way?",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-07T00:28:13Z"
+    },
+    {
+     "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+     "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-07T00:05:38Z"
+    },
+    {
+     "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+     "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-06T22:51:59Z"
     },
     {
      "title": "Runner hurt in Colombia crash improving, say team",
@@ -233,46 +273,6 @@
      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-06T18:02:44Z"
-    },
-    {
-     "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T17:18:09Z"
-    },
-    {
-     "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-     "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T17:18:08Z"
-    },
-    {
-     "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-     "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T16:45:42Z"
-    },
-    {
-     "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-     "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T16:45:33Z"
-    },
-    {
-     "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-     "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T14:08:35Z"
-    },
-    {
-     "title": "Surfer dies in shark attack in eastern Australia",
-     "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T13:24:41Z"
-    },
-    {
-     "title": "One year on from Bondi Beach shooting, Australia remembers",
-     "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T13:04:25Z"
-    },
-    {
-     "title": "Hamas military chief killed in overnight Gaza strike",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-06T12:17:02Z"
     }
    ]
   }
