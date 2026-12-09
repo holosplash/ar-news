@@ -1,6 +1,6 @@
 {
- "version": 255,
- "updated": "2026-12-08T19:43:33Z",
+ "version": 256,
+ "updated": "2026-12-09T04:40:52Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
-     "time": "2026-12-08T19:41:21Z"
+     "title": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
+     "time": "2026-12-09T04:26:13Z"
     },
     {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82514.html",
-     "time": "2026-12-08T19:38:11Z"
+     "title": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
+     "time": "2026-12-09T04:22:34Z"
     },
     {
-     "title": "Nachfolger des Hubble-Teleskops: Nancy Grace Roman-Weltraumteleskop liefert neue Einblicke",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697894.html",
-     "time": "2026-12-08T19:20:20Z"
+     "title": "Israel im Umbruch: Netanjahu droht Machtverlust",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-netanjahu-machtverlust-100.html",
+     "time": "2026-12-09T04:02:54Z"
     },
     {
-     "title": "Fraktionsspitzen von CDU und SPD kündigen Verschiebung der Abstimmung über die Rentenreform an",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697890.html",
-     "time": "2026-12-08T19:17:39Z"
+     "title": "Angriff der Huthi-Miliz auf Riad: Kingdom-Tower-Wolkenkratzer getroffen",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html",
+     "time": "2026-12-09T03:38:24Z"
     },
     {
-     "title": "Reaktionen der Bundespolitik auf die Ministerpräsidentenwahl in Sachsen-Anhalt",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697892.html",
-     "time": "2026-12-08T19:16:40Z"
+     "title": "Champions League: FC Bayern mit Abwehr-Debakel gegen Slavia Prag",
+     "url": "https://www.sportschau.de/fussball/championsleague/abwehr-debakel-des-fc-bayern-gegen-slavia-prag,spielbericht-bayern-muenchen-slavia-prag-100.html",
+     "time": "2026-12-08T23:03:50Z"
     },
     {
-     "title": "Ulrich Siegmund im zweiten Wahlgang zum Ministerpräsidenten gewählt",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697886.html",
-     "time": "2026-12-08T19:12:42Z"
+     "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html",
+     "time": "2026-12-08T23:00:15Z"
     },
     {
-     "title": "Mögliche rechtliche Folgen der AfD-Landesregierung in Sachsen-Anhalt",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697888.html",
-     "time": "2026-12-08T19:12:40Z"
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13030.html",
+     "time": "2026-12-08T22:43:55Z"
     },
     {
-     "title": "Siegmunds Kabinett: HDJ-Brüder übernehmen Staatskanzlei",
-     "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/afd-landesregierung-ministerpraesident-minister,siegmunds-kabinett-akt-100.html",
-     "time": "2026-12-08T19:12:19Z"
+     "title": "Bundespolitische Reaktionen auf die Lage nach der Wahl in Sachsen-Anhalt",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1697998.html",
+     "time": "2026-12-08T22:31:54Z"
     },
     {
-     "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
-     "time": "2026-12-08T18:42:12Z"
+     "title": "Stimmung in Sachsen-Anhalt nach der Wahl des neuen Ministerpräsidenten",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1697986.html",
+     "time": "2026-12-08T22:24:22Z"
     },
     {
-     "title": "Handball: Deutschland kocht auch die Slowakei ab",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kocht-auch-die-slowakei-ab,spielbericht-slowakei-deutschland-100.html",
-     "time": "2026-12-08T18:32:04Z"
+     "title": "Ron Dekel, Jüdische Studierendenunion Deutschland, zum Protest gegen die Wahl von Siegmund",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1697984.html",
+     "time": "2026-12-08T22:21:49Z"
     },
     {
-     "title": "\"Zäsur für die politische Kultur der Bundesrepublik\"",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-102.html",
-     "time": "2026-12-08T18:14:05Z"
+     "title": "Siegmund zum Ministerpräsidenten in Sachsen-Anhalt gewählt: Diskussion über das Abstimmverhalten",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1697982.html",
+     "time": "2026-12-08T22:19:05Z"
     },
     {
-     "title": "Kommentar zum ersten AfD-Ministerpräsidenten: Eine Katastrophe",
-     "url": "https://www.tagesschau.de/kommentar/afd-regierung-sachsen-anhalt-100.html",
-     "time": "2026-12-08T17:48:46Z"
+     "title": "Ulrich Siegmund, AfD, zu seiner Vereidigung als Ministerpräsident von Sachsen-Anhalt",
+     "url": "https://www.tagesschau.de/video/video-1697994.html",
+     "time": "2026-12-08T22:08:42Z"
     }
    ]
   },
@@ -85,9 +85,34 @@
    ],
    "items": [
     {
-     "title": "Krieg im Nahen Osten – Massiver Widerstand der Hisbollah im Libanon",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-massiver-widerstand-der-hisbollah-im-libanon",
-     "time": "2026-12-08T19:23:02Z"
+     "title": "Nachfolge von Guy Parmelin – So läuft die Bundesratswahl ab",
+     "url": "https://www.srf.ch/news/schweiz/bundesratswahl/nachfolge-von-guy-parmelin-so-laeuft-die-bundesratswahl-ab",
+     "time": "2026-12-09T04:32:45Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – «Kingdom Tower» in Riad bei Huthi-Angriff beschädigt",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-kingdom-tower-in-riad-bei-huthi-angriff-beschaedigt",
+     "time": "2026-12-09T02:17:54Z"
+    },
+    {
+     "title": "Brand in St. Gallen – Mehrere Verletzte bei Wohnungsbrand im Linsebühl",
+     "url": "https://www.srf.ch/news/schweiz/brand-in-st-gallen-mehrere-verletzte-bei-wohnungsbrand-im-linsebuehl",
+     "time": "2026-12-09T01:25:28Z"
+    },
+    {
+     "title": "Champions League, 6. Spieltag – Jurasek-Show: Bayern blamieren sich auch zu Hause gegen Prag",
+     "url": "https://www.srf.ch/sport/fussball/champions-league/champions-league-6-spieltag-jurasek-show-bayern-blamieren-sich-auch-zu-hause-gegen-prag",
+     "time": "2026-12-08T21:54:16Z"
+    },
+    {
+     "title": "Schülerproteste in Frankreich – Frankreich: Zeit, den Erfolg anzuerkennen",
+     "url": "https://www.srf.ch/news/international/schuelerproteste-in-frankreich-frankreich-zeit-den-erfolg-anzuerkennen",
+     "time": "2026-12-08T20:19:13Z"
+    },
+    {
+     "title": "Für die Klimaziele – Frankreich will acht weitere Atomkraftwerke bauen",
+     "url": "https://www.srf.ch/news/international/fuer-die-klimaziele-frankreich-will-acht-weitere-atomkraftwerke-bauen",
+     "time": "2026-12-08T20:08:10Z"
     },
     {
      "title": "Neue Asylstrategie – Asylchef setzt auf Abschreckung und rasche Rückführungen",
@@ -110,39 +135,14 @@
      "time": "2026-12-08T19:04:00Z"
     },
     {
-     "title": "Bundesratsersatzwahl – Mitte und FDP akzeptieren Ticket – scharfe Kritik von der SP",
-     "url": "https://www.srf.ch/news/schweiz/bundesratsersatzwahl-mitte-und-fdp-akzeptieren-ticket-scharfe-kritik-von-der-sp",
+     "title": "Skicross-Trainer der Schweiz – Abplanalp: Kann's mit Vonn, aber nicht mit Pistenfahrzeugen",
+     "url": "https://www.srf.ch/sport/mehr-sport/ski-freestyle/skicross-trainer-der-schweiz-abplanalp-kann-s-mit-vonn-aber-nicht-mit-pistenfahrzeugen",
+     "time": "2026-12-08T18:57:25Z"
+    },
+    {
+     "title": "Bundesratsersatzwahl – Politprominenz im Bellevue +++ Mitte und FDP akzeptieren Ticket",
+     "url": "https://www.srf.ch/news/schweiz/bundesratsersatzwahl-politprominenz-im-bellevue-mitte-und-fdp-akzeptieren-ticket",
      "time": "2026-12-08T18:50:21Z"
-    },
-    {
-     "title": "Regierung in Sachsen-Anhalt – Merz: Parteiausschluss von CDU-Politiker in AfD-Regierung",
-     "url": "https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-merz-parteiausschluss-von-cdu-politiker-in-afd-regierung",
-     "time": "2026-12-08T18:20:40Z"
-    },
-    {
-     "title": "Handball-EM der Frauen – Niederlage gegen Rumänien: Turnier für die Schweizerinnen vorbei",
-     "url": "https://www.srf.ch/sport/mehr-sport/handball/handball-em-der-frauen-niederlage-gegen-rumaenien-turnier-fuer-die-schweizerinnen-vorbei",
-     "time": "2026-12-08T18:06:23Z"
-    },
-    {
-     "title": "Von Interlaken nach Homs – Aus der Schweiz nach Syrien – ohne Weg zurück",
-     "url": "https://www.srf.ch/news/international/von-interlaken-nach-homs-aus-der-schweiz-nach-syrien-ohne-weg-zurueck",
-     "time": "2026-12-08T18:00:21Z"
-    },
-    {
-     "title": "Erster AfD-Ministerpräsident – Politologe: «Das ist traurig und dramatisch für diese Republik»",
-     "url": "https://www.srf.ch/news/international/erster-afd-ministerpraesident-politologe-das-ist-traurig-und-dramatisch-fuer-diese-republik",
-     "time": "2026-12-08T17:54:29Z"
-    },
-    {
-     "title": "Stimmen aus der Community – «dialog»-Community lehnt höhere Mehrwertsteuer für Armee ab",
-     "url": "https://www.srf.ch/news/dialog/stimmen-aus-der-community-dialog-community-lehnt-hoehere-mehrwertsteuer-fuer-armee-ab",
-     "time": "2026-12-08T17:48:34Z"
-    },
-    {
-     "title": "Vorbereitungen unterbrochen – Säntisbahn steht wegen Sicherheitsabklärungen still",
-     "url": "https://www.srf.ch/news/schweiz/vorbereitungen-unterbrochen-saentisbahn-steht-wegen-sicherheitsabklaerungen-still",
-     "time": "2026-12-08T17:39:14Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
+     "title": "Sinner, Sal Da Vinci, Franco Baresi: Google riavvolge il nastro del 2026",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/sinner-sal-da-vinci-franco-baresi-google-riavvolge-il-nastro-del-2026_c7e5bda2-4786-47f9-a70a-fe56194be73d.html",
+     "time": "2026-12-09T04:01:28Z"
+    },
+    {
+     "title": "Cnbc, 'assistente Trump ha scritto al board della Fed per chiedere taglio tassi'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/cnbc-assistente-trump-ha-scritto-al-board-della-fed-per-chiedere-taglio_24fa481f-6c58-4412-bb15-d1d6648250b7.html",
+     "time": "2026-12-09T03:35:39Z"
+    },
+    {
+     "title": "Tokyo sfida Mosca, missili nell'Hokkaido per la difesa",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/tokyo-sfida-mosca-missili-nellhokkaido-per-la-difesa_ec588549-170d-4043-9319-2520820e8db2.html",
+     "time": "2026-12-09T03:02:34Z"
+    },
+    {
+     "title": "Attacco Houthi su Riad, danneggiata torre e 13 feriti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/attacco-houthi-su-riad-danneggiata-torre-e-13-feriti_43df3c12-fdfe-47c9-ab27-7fb623c92b42.html",
+     "time": "2026-12-09T02:05:24Z"
+    },
+    {
+     "title": "Usa all'Onu, 'nuovo segretario generale dovrebbe dimenticare clima e genere'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/usa-allonu-nuovo-segretario-generale-dovrebbe-dimenticare-clima-e-genere_2d5cc1ea-6f38-4ac3-9a8f-1e34e904f7f7.html",
+     "time": "2026-12-09T00:54:06Z"
+    },
+    {
+     "title": "Trump al board della Fed, 'Usa dovrebbero avere i tassi più bassi al mondo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/trump-al-board-della-fed-usa-dovrebbero-avere-i-tassi-piu-bassi_064a31e7-c112-4c3a-be0c-a614859093ce.html",
+     "time": "2026-12-09T00:41:50Z"
+    },
+    {
+     "title": "Wp, 'Cia sta condividendo informazioni intelligence con colossi IA Usa'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/wp-cia-sta-condividendo-informazioni-intelligence-con-colossi-ia-usa_fadd9da9-ea88-415a-8cfb-e8ccaca8f23a.html",
+     "time": "2026-12-09T00:30:00Z"
+    },
+    {
+     "title": "Cile, allarme degli astronomi per il progetto SpaceX da un milione di satelliti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/09/cile-allarme-degli-astronomi-per-il-progetto-spacex-da-un-milione-di-satelliti_27d30276-58dd-4ffe-99a7-277b88ca06de.html",
+     "time": "2026-12-08T23:47:10Z"
+    },
+    {
+     "title": "Violenti scontri tra sostenitori Hezbollah e esercito nel cuore di Beirut",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/violenti-scontri-tra-sostenitori-hezbollah-e-esercito-nel-cuore-di-beirut_eb3843ec-176f-41bb-b418-2161e3abd5d1.html",
+     "time": "2026-12-08T20:30:40Z"
+    },
+    {
      "title": "La7 si riserva di tutelare i propri diritti, Enrico Mentana è ancora dipendente",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/la7-si-riserva-di-tutelare-i-propri-diritti-enrico-mentana-e-ancora-dipendente_e5d5032e-d00b-428e-8ab8-339b1ba94a33.html",
      "time": "2026-12-08T18:41:23Z"
-    },
-    {
-     "title": "FdI, 'per sbloccare il condono stop ai vincoli successivi al 2003'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/fdi-per-sbloccare-il-condono-stop-ai-vincoli-successivi-al-2003_5141aa32-192f-4cff-b69a-c730e31c81ab.html",
-     "time": "2026-12-08T18:40:47Z"
-    },
-    {
-     "title": "Bozza condono, arriva l'autocertificazione della sanatoria",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/bozza-condono-arriva-lautocertificazione-della-sanatoria_ea3bdced-22ae-438d-832c-7f709e1bd698.html",
-     "time": "2026-12-08T18:20:54Z"
-    },
-    {
-     "title": "Eisenkot, accordo con ultraortodossi porterà a una legge che rafforza l'Idf",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/eisenkot-accordo-con-ultraortodossi-portera-a-una-legge-che-rafforza-lidf_86862464-fffd-476d-a6cd-e360357f8860.html",
-     "time": "2026-12-08T17:47:49Z"
-    },
-    {
-     "title": "È morto a 69 anni Frank Miller, disegnatore Usa che rivoluzionò Batman e Daredevil",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/e-morto-a-69-anni-frank-miller-disegnatore-usa-che-rivoluziono-batman-e-daredevil_3fa9b186-7923-4a7e-b24d-95c4a7c28b70.html",
-     "time": "2026-12-08T17:30:56Z"
-    },
-    {
-     "title": "Fazzolari, il decreto per l'invio degli aiuti all'Ucraina sarà rinnovato",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/fazzolari-il-decreto-per-linvio-degli-aiuti-allucraina-sara-rinnovato_f7c57ee1-70ff-48ca-a21f-5c131e81ee42.html",
-     "time": "2026-12-08T17:28:48Z"
-    },
-    {
-     "title": "'Non solo Alice Huang, diversi manager di Megaspeed in contatto con agenzia 007 Cina'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/non-solo-alice-huang-diversi-manager-di-megaspeed-in-contatto-con-agenzia_a17e3af3-8a3f-4260-b160-560b9559a65b.html",
-     "time": "2026-12-08T17:23:56Z"
-    },
-    {
-     "title": "La Francia tenta di sedare la protesta degli studenti con un piano da 500 mln di euro",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/la-francia-tenta-di-sedare-la-protesta-degli-studenti-con-un-piano-da-500-mln_6b5070f2-2a4b-4b02-a5f1-5988e9fdd8ff.html",
-     "time": "2026-12-08T17:22:25Z"
-    },
-    {
-     "title": "Sopravvissuta a Olocausto Knobloch, 'fare di più, la minaccia è alle nostre porte'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/sopravvissuta-a-olocausto-knobloch-fare-di-piu-la-minaccia-e-alle-nostre-porte_97e7eba0-309f-4da0-88b4-52eab085bb88.html",
-     "time": "2026-12-08T17:19:50Z"
-    },
-    {
-     "title": "Presidente tedesco Steinmeier a Siegmund, 'mi aspetto che rispetti Costituzione'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/08/presidente-tedesco-steinmeier-a-siegmund-mi-aspetto-che-rispetti-costituzione_9a2c739a-e513-4a12-a0a0-c530ab2dfa1e.html",
-     "time": "2026-12-08T17:18:51Z"
     }
    ]
   },
@@ -217,7 +217,12 @@
     {
      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-08T19:31:06Z"
+     "time": "2026-12-09T02:54:35Z"
+    },
+    {
+     "title": "What we know about New York subway killing of chef Liang Jie Cai",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-08T23:10:52Z"
     },
     {
      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
@@ -268,11 +273,6 @@
      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-08T11:35:44Z"
-    },
-    {
-     "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-     "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-08T10:17:17Z"
     }
    ]
   }
