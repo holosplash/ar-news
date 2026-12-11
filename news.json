@@ -1,6 +1,6 @@
 {
- "version": 258,
- "updated": "2026-12-10T08:11:26Z",
+ "version": 259,
+ "updated": "2026-12-11T01:54:54Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Sicherheitslücken - Passdaten von Spitzenpolitikern offengelegt",
-     "url": "https://www.tagesschau.de/investigativ/br-recherche/einreise-sicherheitsluecken-100.html",
-     "time": "2026-12-10T08:00:26Z"
+     "title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
+     "time": "2026-12-11T00:12:56Z"
     },
     {
-     "title": "Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer",
-     "url": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html",
-     "time": "2026-12-10T07:04:36Z"
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13028.html",
+     "time": "2026-12-10T21:52:59Z"
     },
     {
-     "title": "11KM: Milch auf Kosten aller? Wie Molkereien das Grundwasser anzapfen",
-     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-molkereien-grundwasser-100.html",
-     "time": "2026-12-10T07:04:27Z"
+     "title": "Erste Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1699304.html",
+     "time": "2026-12-10T21:33:06Z"
     },
     {
-     "title": "Nach Leitzinserhöhung - Trump schimpft über US-Notenbank",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html",
-     "time": "2026-12-10T06:36:19Z"
+     "title": "Moritz Rödle, ARD Berlin, über mögliche Kandidaten für einen neuen SPD-Parteivorsitz",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1699302.html",
+     "time": "2026-12-10T21:30:27Z"
     },
     {
-     "title": "Marktbericht: Leichte Missstimmung nach Fed-Zinsentscheid",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-nvidia-100.html",
-     "time": "2026-12-10T06:29:24Z"
+     "title": "Die Meinung von Björn Dake, BR, zum Regierungswechsel in Israel",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1699298.html",
+     "time": "2026-12-10T21:28:12Z"
     },
     {
-     "title": "Frankreich: Folklore unter Verdacht",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-folklore-veranstaltung-debatte-100.html",
-     "time": "2026-12-10T06:06:29Z"
+     "title": "Pia Steckelbach, ARD Tel Aviv, über den Regierungswechsel in Israel",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1699296.html",
+     "time": "2026-12-10T21:25:56Z"
     },
     {
-     "title": "Podcast 15 Minuten: Widerspruchsregelung bei Organspende, Rückkehr nach Syrien?",
-     "url": "https://www.tagesschau.de/multimedia/podcast/15-minuten/15minuten-widerspruchsloesung-organspende-rueckkehr-syrien-weihnachtsbaeume-100.html",
-     "time": "2026-12-10T05:37:22Z"
+     "title": "Gadi Eisenkot ist neuer Premierminister von Israel und löst Netanjahu ab",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1699294.html",
+     "time": "2026-12-10T21:23:11Z"
     },
     {
-     "title": "Wasser in Molkereien - Hoher Verbrauch, wenig Transparenz",
-     "url": "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
-     "time": "2026-12-10T05:00:59Z"
+     "title": "Erste MPK mit AfD-Beteiligung: Die Länder üben den neuen Spagat",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
+     "time": "2026-12-10T20:54:11Z"
     },
     {
-     "title": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
-     "time": "2026-12-10T04:33:21Z"
+     "title": "Von der Leyen will 2029 als EU-Kommissionspräsidentin aufhören",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-kommission-von-der-leyen-amtszeit-100.html",
+     "time": "2026-12-10T20:43:01Z"
     },
     {
-     "title": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
-     "time": "2026-12-10T04:22:19Z"
+     "title": "SC Freiburg ringt Panathinaikos Athen nieder",
+     "url": "https://www.sportschau.de/regional/swr/swr-in-nur-vier-minuten-sc-freiburg-ringt-panathinaikos-athen-nieder-100.html",
+     "time": "2026-12-10T19:39:00Z"
     },
     {
-     "title": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
-     "time": "2026-12-10T04:05:59Z"
+     "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html",
+     "time": "2026-12-10T19:37:24Z"
     },
     {
-     "title": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html",
-     "time": "2026-12-10T03:05:10Z"
+     "title": "Hoffenheim überrollt den RSC Anderlecht",
+     "url": "https://www.sportschau.de/regional/swr/swr-dreierpack-asllani-hoffenheim-ueberrollt-den-rsc-anderlecht-100.html",
+     "time": "2026-12-10T19:36:38Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Einer von drei Debütanten – In der Nati stellt sich Berns Graf vorerst hinten an",
-     "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/einer-von-drei-debuetanten-in-der-nati-stellt-sich-berns-graf-vorerst-hinten-an",
-     "time": "2026-12-10T07:33:38Z"
+     "title": "Krieg im Nahen Osten – Glückwünsche für Israels neuen Premierminister Gadi Eisenkot",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-glueckwuensche-fuer-israels-neuen-premierminister-gadi-eisenkot",
+     "time": "2026-12-11T01:31:31Z"
     },
     {
-     "title": "Letzte Ruhe – Nach einem Todesfall: Wer bestimmt, wie ich beerdigt werde?",
-     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/rechtsfragen/letzte-ruhe-nach-einem-todesfall-wer-bestimmt-wie-ich-beerdigt-werde",
-     "time": "2026-12-10T07:31:13Z"
+     "title": "Wegen Schuldenbergs – SVP Aargau fordert Nationalrat Alois Huber zum Rücktritt auf",
+     "url": "https://www.srf.ch/news/schweiz/wegen-schuldenbergs-svp-aargau-fordert-nationalrat-alois-huber-zum-ruecktritt-auf",
+     "time": "2026-12-10T23:32:15Z"
     },
     {
-     "title": "Neue Labels – Wie sich Verlage gegen die Flut an KI-«Schrottbüchern» wehren",
-     "url": "https://www.srf.ch/kultur/literatur/neue-labels-wie-sich-verlage-gegen-die-flut-an-ki-schrottbuechern-wehren",
-     "time": "2026-12-10T07:23:47Z"
+     "title": "Kulturnews in Kurzform – «American Pie»-Sänger Don McLean gestorben",
+     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-american-pie-saenger-don-mclean-gestorben",
+     "time": "2026-12-10T22:29:18Z"
     },
     {
-     "title": "Wintersession des Parlaments – Die Ruhe nach dem Bundesratswahl-Sturm – das Programm von heute",
-     "url": "https://www.srf.ch/news/schweiz/wintersession-des-parlaments-die-ruhe-nach-dem-bundesratswahl-sturm-das-programm-von-heute",
-     "time": "2026-12-10T07:13:16Z"
+     "title": "Europa League: Round-up – Jashari führt Milan mit Tor und Vorlage zum Sieg gegen Sunderland",
+     "url": "https://www.srf.ch/sport/fussball/europa-league/europa-league-round-up-jashari-fuehrt-milan-mit-tor-und-vorlage-zum-sieg-gegen-sunderland",
+     "time": "2026-12-10T22:06:51Z"
     },
     {
-     "title": "Nach Feuer-Katastrophe – So hat sich der Brandschutz nach Crans-Montana verändert",
-     "url": "https://www.srf.ch/news/schweiz/nach-feuer-katastrophe-so-hat-sich-der-brandschutz-nach-crans-montana-veraendert",
-     "time": "2026-12-10T07:12:56Z"
+     "title": "5. Runde der Conference League – Reichmuths Doppelpack reicht nicht – Thun unterliegt auch Gent",
+     "url": "https://www.srf.ch/sport/fussball/conference-league/5-runde-der-conference-league-reichmuths-doppelpack-reicht-nicht-thun-unterliegt-auch-gent",
+     "time": "2026-12-10T22:01:19Z"
     },
     {
-     "title": "Schweizer brillieren in NHL – Hischier glänzt bei nächstem Kantersieg mit Hattrick",
-     "url": "https://www.srf.ch/sport/eishockey/nhl/schweizer-brillieren-in-nhl-hischier-glaenzt-bei-naechstem-kantersieg-mit-hattrick",
-     "time": "2026-12-10T06:31:44Z"
+     "title": "Euro Hockey Tour in Zürich – Nati belohnt sich für starken Auftritt mit Sieg gegen Schweden",
+     "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/euro-hockey-tour-in-zuerich-nati-belohnt-sich-fuer-starken-auftritt-mit-sieg-gegen-schweden",
+     "time": "2026-12-10T21:21:03Z"
     },
     {
-     "title": "Regierung in Israel – Übernimmt Eisenkot heute die Macht?",
-     "url": "https://www.srf.ch/news/international/nahost/regierung-in-israel-uebernimmt-eisenkot-heute-die-macht",
-     "time": "2026-12-10T06:30:23Z"
+     "title": "Keine dritte Amtszeit – Von der Leyen will 2029 als EU-Kommissionschefin aufhören",
+     "url": "https://www.srf.ch/news/international/keine-dritte-amtszeit-von-der-leyen-will-2029-als-eu-kommissionschefin-aufhoeren",
+     "time": "2026-12-10T20:53:08Z"
     },
     {
-     "title": "Nach Bundesratswahl – Das Bundesratsticket: Kein gutes System – aber das beste?",
-     "url": "https://www.srf.ch/news/schweiz/bundesratswahl/nach-bundesratswahl-das-bundesratsticket-kein-gutes-system-aber-das-beste",
-     "time": "2026-12-10T06:15:40Z"
+     "title": "Titelkampf in Genf – Weiteres Remis reicht: Sindarov erstmals Schach-Weltmeister",
+     "url": "https://www.srf.ch/sport/mehr-sport/titelkampf-in-genf-weiteres-remis-reicht-sindarov-erstmals-schach-weltmeister",
+     "time": "2026-12-10T20:38:34Z"
     },
     {
-     "title": "Mehr Importe nötig – Tannensterben in der Schweiz – Folgen der Sommerhitze",
-     "url": "https://www.srf.ch/news/dialog/mehr-importe-noetig-tannensterben-in-der-schweiz-folgen-der-sommerhitze",
-     "time": "2026-12-10T04:50:08Z"
+     "title": "Regierung Eisenkot – Netanjahu ist weg – die grossen Gewinner sind die Ultraorthodoxen",
+     "url": "https://www.srf.ch/news/international/regierung-eisenkot-netanjahu-ist-weg-die-grossen-gewinner-sind-die-ultraorthodoxen",
+     "time": "2026-12-10T20:26:14Z"
     },
     {
-     "title": "Krieg im Nahen Osten – Israels Ultraorthodoxe wollen Eisenkots Koalition beitreten",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israels-ultraorthodoxe-wollen-eisenkots-koalition-beitreten",
-     "time": "2026-12-10T04:40:38Z"
+     "title": "Conference League: 5. Runde – Trotz Traumstart: Lugano lässt in Kopenhagen Punkte liegen",
+     "url": "https://www.srf.ch/sport/fussball/conference-league/conference-league-5-runde-trotz-traumstart-lugano-laesst-in-kopenhagen-punkte-liegen",
+     "time": "2026-12-10T19:59:41Z"
     },
     {
-     "title": "Krieg in der Ukraine – Moskau meldet angebliche russische Erfolge – Kiew spottet",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-moskau-meldet-angebliche-russische-erfolge-kiew-spottet",
-     "time": "2026-12-10T04:38:03Z"
+     "title": "Unihockey-WM in Tampere – Steiner schiesst die Schweiz in den Halbfinal",
+     "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-in-tampere-steiner-schiesst-die-schweiz-in-den-halbfinal",
+     "time": "2026-12-10T19:29:29Z"
     },
     {
-     "title": "Departementsverteilung – Welches Departement bekommt Marco Chiesa? Eine Auslegeordnung",
-     "url": "https://www.srf.ch/news/schweiz/departementsverteilung-welches-departement-bekommt-marco-chiesa-eine-auslegeordnung",
-     "time": "2026-12-10T04:35:40Z"
+     "title": "Materialschlacht der Skistars – «Marco Odermatt hat etwa 40 Paar Ski dabei»",
+     "url": "https://www.srf.ch/radio-srf-3/materialschlacht-der-skistars-marco-odermatt-hat-etwa-40-paar-ski-dabei",
+     "time": "2026-12-10T19:04:56Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Figlie abusate e segregate in casa a Trieste, padre irreperibile",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/figlie-abusate-e-segregate-in-casa-a-trieste-padre-irreperibile_f70b533c-7d77-4dd1-94ff-3f2b3a69b55b.html",
-     "time": "2026-12-10T08:02:54Z"
+     "title": "Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu-macellaio-di-gaza_062032e2-a32e-4a74-b640-629423aab0a7.html",
+     "time": "2026-12-11T01:29:26Z"
     },
     {
-     "title": "Pechino critica la legge Usa che vieta le auto cinesi, 'è protezionistica'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/pechino-critica-la-legge-usa-che-vieta-le-auto-cinesi-e-protezionistica_9a6115ae-034b-485e-bd8b-d41133f42348.html",
-     "time": "2026-12-10T08:02:08Z"
+     "title": "Brasile, Lula riceve il diploma presidenziale per la quarta volta e annuncia riforme",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/brasile-lula-riceve-il-diploma-presidenziale-per-la-quarta-volta-e-annuncia-riforme_53fd029e-dc29-401e-8065-9f49bd6a30bc.html",
+     "time": "2026-12-11T01:04:09Z"
     },
     {
-     "title": "Borsa: Asia positiva dopo la Fed, l'Europa è attesa debole",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/borsa-asia-positiva-dopo-la-fed-leuropa-e-attesa-debole_f8197af9-842b-4846-8806-8808cda2fc79.html",
-     "time": "2026-12-10T07:41:40Z"
+     "title": "Zelensky, 'durante la guerra non sono stato un buon padre perché non avevo tempo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/zelensky-durante-la-guerra-non-sono-stato-un-buon-padre-perche-non_7378e18c-0257-48ec-a82b-fa4d9d0e2f6c.html",
+     "time": "2026-12-11T00:23:20Z"
     },
     {
-     "title": "Lo spread tra Btp e Bund in avvio sale a 100 punti base",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/lo-spread-tra-btp-e-bund-in-avvio-sale-a-100-punti-base_792bc31c-5c45-4082-bfe8-edbe942d5752.html",
-     "time": "2026-12-10T07:33:37Z"
+     "title": "L'Unicef celebra 80 anni di attività dalla parte dei bambini",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/11/lunicef-celebra-80-anni-di-attivita-dalla-parte-dei-bambini_ea448484-b738-4557-a9ed-3a34583083bc.html",
+     "time": "2026-12-11T00:02:13Z"
     },
     {
-     "title": "Il prezzo del gas viaggia in rialzo a 76,6 euro al megawattora",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/il-prezzo-del-gas-viaggia-in-rialzo-a-766-euro-al-megawattora_431b42f1-f620-4391-a556-f0ecb2d1eff3.html",
-     "time": "2026-12-10T07:06:01Z"
+     "title": "Trump si è congratulato al telefono con Eisenkot",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/trump-si-e-congratulato-al-telefono-con-eisenkot_bb415828-f79b-41f4-9cd3-cab7053fc37f.html",
+     "time": "2026-12-10T22:45:20Z"
     },
     {
-     "title": "Bus di linea si ribalta sull'autostrada A2, un ferito grave",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/bus-di-linea-si-ribalta-sullautostrada-a2-un-ferito-grave_83828629-8039-42c6-94a6-b0b0971ae47d.html",
-     "time": "2026-12-10T06:11:48Z"
+     "title": "Europa League: Amorim, stiamo migliorando e arrivano anche risultati",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/europa-league-amorim-stiamo-migliorando-e-arrivano-anche-risultati_8c652e80-12d7-4920-b4a0-ab3e2959a764.html",
+     "time": "2026-12-10T22:45:03Z"
     },
     {
-     "title": "Crolla muro su una tenda a Gaza, morto un bambino",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/crolla-muro-su-una-tenda-a-gaza-morto-un-bambino_8d1d7fd3-8656-4fec-bba0-ae5696df9d5f.html",
-     "time": "2026-12-10T05:39:35Z"
+     "title": "Europa League: Milan-Sunderland 3-0",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/europa-league-milan-sunderland-3-0_5e309593-8068-4831-9ba5-d430d9ef2fb7.html",
+     "time": "2026-12-10T21:56:08Z"
     },
     {
-     "title": "Honda: Shikama nuovo presidente, sfida è il rilancio post-elettrico",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/honda-shikama-nuovo-presidente-sfida-e-il-rilancio-post-elettrico_d5b3b18b-a36f-4e91-953b-ecf94a390e5c.html",
-     "time": "2026-12-10T02:21:57Z"
+     "title": "Zelensky, 'i russi hanno colpito Kiev e Dnipro con missili balistici'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/zelensky-i-russi-hanno-colpito-kiev-e-dnipro-con-missili-balistici_08251df0-055e-4388-b191-bd7bef617a5e.html",
+     "time": "2026-12-10T21:27:01Z"
     },
     {
-     "title": "Accordo tra Parlamento Europeo e Consiglio Ue, ok all'euro digitale",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/accordo-tra-parlamento-europeo-e-consiglio-ue-ok-alleuro-digitale_78f9b521-524b-4c43-a6b9-104b4639cdfe.html",
-     "time": "2026-12-10T02:07:18Z"
+     "title": "Costa, 'non vedo l'ora di incontrare Eisenkot per discutere di sicurezza regionale'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/costa-non-vedo-lora-di-incontrare-eisenkot-per-discutere-di-sicurezza-regionale_7460f5b6-7e29-4e16-ad2f-3d8322be9373.html",
+     "time": "2026-12-10T21:21:20Z"
     },
     {
-     "title": "Giappone, piano per 350.000 robot con AI entro il 2030",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/giappone-piano-per-350.000-robot-con-ai-entro-il-2030_16db2a2f-0360-4557-8a6b-8e76d31cc003.html",
-     "time": "2026-12-10T01:32:49Z"
+     "title": "Von der Leyen si congratula con Eisenkot, 'ora rilanciare relazioni tra Ue e Israele'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/10/von-der-leyen-si-congratula-con-eisenkot-ora-rilanciare-relazioni-tra_d7cd0a42-e037-46d3-a476-075bf98880c2.html",
+     "time": "2026-12-10T21:20:05Z"
     }
    ]
   },
@@ -215,64 +215,64 @@
    "countries": [],
    "items": [
     {
-     "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+     "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-11T00:11:25Z"
+    },
+    {
+     "title": "Looking back at the career of American Pie singer Don McLean",
+     "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T22:16:10Z"
+    },
+    {
+     "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+     "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T21:05:53Z"
+    },
+    {
+     "title": "Gunmen kill teacher and abduct students in Nigeria school raid",
      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-10T07:27:46Z"
+     "time": "2026-12-10T20:21:05Z"
     },
     {
-     "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-     "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-10T05:49:20Z"
+     "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T19:28:58Z"
     },
     {
-     "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-10T03:59:52Z"
+     "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+     "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T19:23:11Z"
     },
     {
-     "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-10T03:04:24Z"
+     "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T18:01:01Z"
     },
     {
-     "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-10T00:30:51Z"
+     "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+     "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T17:31:39Z"
     },
     {
-     "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-     "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-10T00:28:17Z"
-    },
-    {
-     "title": "Why this super El Niño is raising new questions about our changing climate",
-     "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-10T00:27:23Z"
+     "title": "How much crime is there on the New York City subway?",
+     "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T16:46:44Z"
     },
     {
      "title": "What can Germany's far-right AfD do with its new power in east?",
      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-10T00:26:50Z"
+     "time": "2026-12-10T16:12:12Z"
     },
     {
-     "title": "Has Australia's under-16s social media ban worked, one year on?",
-     "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-09T23:09:13Z"
+     "title": "ChatGPT spots man is having stroke in chat about tech support",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T16:09:02Z"
     },
     {
-     "title": "Can $34,000 buy you a decent job in China? This family thought so",
-     "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-09T23:05:22Z"
-    },
-    {
-     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-09T21:02:37Z"
-    },
-    {
-     "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-     "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-09T19:29:10Z"
+     "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+     "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-10T15:21:37Z"
     }
    ]
   }
