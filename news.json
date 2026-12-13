@@ -1,6 +1,6 @@
 {
- "version": 262,
- "updated": "2026-12-13T01:28:12Z",
+ "version": 263,
+ "updated": "2026-12-13T14:57:12Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
-     "time": "2026-12-13T00:47:44Z"
+     "title": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html",
+     "time": "2026-12-13T14:50:43Z"
     },
     {
-     "title": "Debatte über neue SPD-Führung: Heil, Jung oder Lauterbach als Co von Schwesig?",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
-     "time": "2026-12-12T22:44:44Z"
+     "title": "Bobpilot Friedrich macht Sieg-Hattrick in Innsbruck perfekt",
+     "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+     "time": "2026-12-13T14:37:22Z"
     },
     {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13038.html",
-     "time": "2026-12-12T21:20:34Z"
+     "title": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
+     "time": "2026-12-13T14:06:26Z"
     },
     {
-     "title": "Verheerende Explosionsserie in einer Sprengstofffabrik in Serbien",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1700314.html",
-     "time": "2026-12-12T21:03:55Z"
+     "title": "Israels Regierung plant Untersuchung des 7. Oktobers",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
+     "time": "2026-12-13T13:43:08Z"
     },
     {
-     "title": "Bei bundesweiten Kundgebungen setzen Zehntausende ein Zeichen gegen die AfD",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1700316.html",
-     "time": "2026-12-12T21:03:54Z"
+     "title": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html",
+     "time": "2026-12-13T13:33:45Z"
     },
     {
-     "title": "Moritz Rödle, ARD Berlin, zur Diskussion über die Besetzung der Doppelspitze bei der SPD",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1700318.html",
-     "time": "2026-12-12T21:03:53Z"
+     "title": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
+     "time": "2026-12-13T13:19:14Z"
     },
     {
-     "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
-     "time": "2026-12-12T20:35:34Z"
+     "title": "Anja Bauer, NDR, mit Informationen zum Ausmaß über das Busunglück auf der A24",
+     "url": "https://www.tagesschau.de/video/video-1700466.html",
+     "time": "2026-12-13T13:13:21Z"
     },
     {
-     "title": "Mehrere Fluggesellschaften werden Ziel von Cybervorfällen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700288.html",
-     "time": "2026-12-12T19:36:53Z"
+     "title": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/sammelklagen-100.html",
+     "time": "2026-12-13T13:08:20Z"
     },
     {
-     "title": "Katalanischer Separatistenführer Puigdemont aus belgischem Exil nach Spanien zurückgekehrt,",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700286.html",
-     "time": "2026-12-12T19:36:12Z"
+     "title": "Leipzig: Fahrgäste rund eine Stunde in Riesenrad-Gondeln gefangen",
+     "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/news-defekt-streit-verletzte,riesenrad-stillstand-100.html",
+     "time": "2026-12-13T11:13:38Z"
     },
     {
-     "title": "Putin soll laut Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt haben",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700284.html",
-     "time": "2026-12-12T19:34:51Z"
+     "title": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
+     "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
+     "time": "2026-12-13T10:50:07Z"
     },
     {
-     "title": "tagesschau mit Gebärdensprache",
-     "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12428.html",
-     "time": "2026-12-12T19:31:51Z"
+     "title": "In Serbien beginnt dreitägige Staatstrauer nach Explosion in Sprengstofffabrik",
+     "url": "https://www.tagesschau.de/video/video-1700438.html",
+     "time": "2026-12-13T10:45:11Z"
     },
     {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82566.html",
-     "time": "2026-12-12T19:28:34Z"
+     "title": "Heizen für viele Haushalte deutlich teurer als 2025",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
+     "time": "2026-12-13T10:36:14Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "– Meillard muss nur Pinheiro Braathen den Vortritt lassen",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-val-d-isere-meillard-muss-nur-pinheiro-braathen-den-vortritt-lassen",
-     "time": "2026-12-12T22:19:01Z"
+     "title": "Unterwegs mit Berufshirten – «Wenn ich bei den Schafen bin, bin ich zufrieden»",
+     "url": "https://www.srf.ch/news/schweiz/unterwegs-mit-berufshirten-wenn-ich-bei-den-schafen-bin-bin-ich-zufrieden",
+     "time": "2026-12-13T14:52:35Z"
     },
     {
-     "title": "5:1-Heimsieg gegen Lausanne – Dreierpack: Essende schiesst YB an die Tabellenspitze",
-     "url": "https://www.srf.ch/sport/fussball/super-league/5-1-heimsieg-gegen-lausanne-dreierpack-essende-schiesst-yb-an-die-tabellenspitze",
-     "time": "2026-12-12T21:27:02Z"
+     "title": "Kunsttempel – In Abu Dhabi eröffnet ein neues Guggenheim-Museum",
+     "url": "https://www.srf.ch/kultur/kunst/kunsttempel-in-abu-dhabi-eroeffnet-ein-neues-guggenheim-museum",
+     "time": "2026-12-13T14:44:57Z"
     },
     {
-     "title": "2:7-Pleite im WM-Halbfinal – Schweden zu stark – Schweiz nur im kleinen Final",
-     "url": "https://www.srf.ch/sport/mehr-sport/unihockey/2-7-pleite-im-wm-halbfinal-schweden-zu-stark-schweiz-nur-im-kleinen-final",
-     "time": "2026-12-12T20:39:42Z"
+     "title": "Bob: Weltcup in Innsbruck – Rang 3: Vogt macht das Malheur vom Vortag vergessen",
+     "url": "https://www.srf.ch/sport/mehr-sport/bob/bob-weltcup-in-innsbruck-rang-3-vogt-macht-das-malheur-vom-vortag-vergessen",
+     "time": "2026-12-13T14:43:49Z"
     },
     {
-     "title": "Krieg in der Ukraine – US-Präsident Trump zuversichtlich für ein Kriegsende",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-us-praesident-trump-zuversichtlich-fuer-ein-kriegsende",
-     "time": "2026-12-12T20:13:22Z"
+     "title": "Biathlon: Weltcup in Savoyen – 2. Karriere-Podestplatz: Baserga brilliert als Dritte",
+     "url": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-weltcup-in-savoyen-2-karriere-podestplatz-baserga-brilliert-als-dritte",
+     "time": "2026-12-13T14:32:06Z"
     },
     {
-     "title": "Krieg im Nahen Osten – Demonstrationen für und gegen die neue Regierung in Israel",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-demonstrationen-fuer-und-gegen-die-neue-regierung-in-israel",
-     "time": "2026-12-12T20:05:21Z"
+     "title": "Langlauf: Heim-Weltcup Davos – Weber schrammt am Podest vorbei – Cyr nutzt Novum zur Premiere",
+     "url": "https://www.srf.ch/sport/mehr-sport/langlauf/langlauf-heim-weltcup-davos-weber-schrammt-am-podest-vorbei-cyr-nutzt-novum-zur-premiere",
+     "time": "2026-12-13T14:31:25Z"
     },
     {
-     "title": "2. Abfahrt in Beaver Creek – Hütter gewinnt, Suter (6.) überzeugt – Schockmoment um Mollin",
-     "url": "https://www.srf.ch/sport/ski-alpin/2-abfahrt-in-beaver-creek-huetter-gewinnt-suter-6-ueberzeugt-schockmoment-um-mollin",
-     "time": "2026-12-12T20:03:56Z"
+     "title": "Mecklenburg-Vorpommern – Tote und mehrere Verletzte bei Unfall mit Reisebus",
+     "url": "https://www.srf.ch/news/international/mecklenburg-vorpommern-tote-und-mehrere-verletzte-bei-unfall-mit-reisebus",
+     "time": "2026-12-13T14:06:10Z"
     },
     {
-     "title": "Druck aus den USA – Medikamentenpreis-Dilemma: Die Diskussion geht erst richtig los",
-     "url": "https://www.srf.ch/news/schweiz/druck-aus-den-usa-medikamentenpreis-dilemma-die-diskussion-geht-erst-richtig-los",
-     "time": "2026-12-12T19:45:58Z"
+     "title": "Unihockey-WM in Tampere – 4:6 gegen Finnland: Schweizer verpassen Bronze",
+     "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-in-tampere-4-6-gegen-finnland-schweizer-verpassen-bronze",
+     "time": "2026-12-13T14:03:29Z"
     },
     {
-     "title": "Euro Hockey Tour in Zürich – Schweiz für Leistungssteigerung nicht belohnt",
-     "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/euro-hockey-tour-in-zuerich-schweiz-fuer-leistungssteigerung-nicht-belohnt",
-     "time": "2026-12-12T19:29:36Z"
+     "title": "Hamas-Massaker – Israel will Verantwortung für 7. Oktober klären – darum geht es",
+     "url": "https://www.srf.ch/news/international/nahost/hamas-massaker-israel-will-verantwortung-fuer-7-oktober-klaeren-darum-geht-es",
+     "time": "2026-12-13T13:45:35Z"
     },
     {
-     "title": "Regierung in Sachsen-Anhalt – Zehntausende protestieren in deutschen Städten gegen die AfD",
-     "url": "https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-zehntausende-protestieren-in-deutschen-staedten-gegen-die-afd",
-     "time": "2026-12-12T19:20:09Z"
+     "title": "Premiere für den Pontifex – «Mit Freude»: Papst kündigt Ernennung von sieben Kardinälen an",
+     "url": "https://www.srf.ch/news/international/premiere-fuer-den-pontifex-mit-freude-papst-kuendigt-ernennung-von-sieben-kardinaelen-an",
+     "time": "2026-12-13T13:27:51Z"
     },
     {
-     "title": "Serbien – Explosion in Sprengstofffabrik bei Belgrad – über 1600 Verletzte",
-     "url": "https://www.srf.ch/news/international/serbien-explosion-in-sprengstofffabrik-bei-belgrad-ueber-1600-verletzte",
-     "time": "2026-12-12T19:12:24Z"
+     "title": "Slalom in Val d'Isère – Pinheiro Braathen doppelt bei Drama um Meillard nach",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/slalom-in-val-d-isere-pinheiro-braathen-doppelt-bei-drama-um-meillard-nach",
+     "time": "2026-12-13T13:24:07Z"
     },
     {
-     "title": "Überalterung – Erwerbstätige und Senioren – Schieflage in kleinen Kantonen",
-     "url": "https://www.srf.ch/news/schweiz/ueberalterung-erwerbstaetige-und-senioren-schieflage-in-kleinen-kantonen",
-     "time": "2026-12-12T17:51:57Z"
+     "title": "Krieg in der Ukraine – Selenski mahnt, «nicht zu vergessen», dass Russland Aggressor ist",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-mahnt-nicht-zu-vergessen-dass-russland-aggressor-ist",
+     "time": "2026-12-13T13:18:31Z"
     },
     {
-     "title": "Budgetdebatte im Parlament – Zürcher Schulen sollen Klimaanlagen erhalten",
-     "url": "https://www.srf.ch/news/schweiz/budgetdebatte-im-parlament-zuercher-schulen-sollen-klimaanlagen-erhalten",
-     "time": "2026-12-12T17:14:12Z"
+     "title": "Explosion in Munitionsfabrik – Serbien trauert um Opfer, Hunderte obdachlos – eine Übersicht",
+     "url": "https://www.srf.ch/news/international/explosion-in-munitionsfabrik-serbien-trauert-um-opfer-hunderte-obdachlos-eine-uebersicht",
+     "time": "2026-12-13T13:17:29Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Corteo della destra a Tel Aviv, trenta manifestanti arrestati",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/corteo-della-destra-a-tel-aviv-trenta-manifestanti-arrestati_91ccce51-e80a-4c9d-a9ae-f6410bca996a.html",
-     "time": "2026-12-13T00:50:40Z"
+     "title": "Countdown per la rottamazione di multe e tasse comunali, alla cassa per l'Imu",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_df4aef78-5c16-4b16-a0f8-64885bc77395.html",
+     "time": "2026-12-13T14:55:23Z"
     },
     {
-     "title": "Trump firma la legge contro lo shutdowm governativo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/trump-firma-la-legge-contro-lo-shutdowm-governativo_2db4b8a2-83ee-469f-b92f-b95bd5b2fcc4.html",
-     "time": "2026-12-12T22:07:10Z"
+     "title": "Von der Leyen a Eisenkot, 'pronti al reset delle relazioni Ue-Israele'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_3a52bbcb-cb84-47c6-8039-fb4aee6ece35.html",
+     "time": "2026-12-13T14:32:50Z"
     },
     {
-     "title": "Media, 'Putin assente al G20 di Miami per i timori di un incontro con Zelensky'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/media-putin-assente-al-g20-di-miami-per-i-timori-di-un-incontro-con-zelensky_dbe0b922-467d-4505-85f6-19b35cdb1236.html",
-     "time": "2026-12-12T21:58:26Z"
+     "title": "Lapid, ristabiliamo la nostra presenza diplomatica in Spagna e Irlanda",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/lapid-ristabiliamo-la-nostra-presenza-diplomatica-in-spagna-e-irlanda_86f5b1ea-59f3-4f8e-a6ec-37d4510c994f.html",
+     "time": "2026-12-13T12:00:52Z"
     },
     {
-     "title": "Díaz-Canel Bermúdez, 'la massima priorità di Cuba oggi è la difesa'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/diaz-canel-bermudez-la-massima-priorita-di-cuba-oggi-e-la-difesa_0bf3c81e-f3b9-4df2-95ab-f45e10b2a732.html",
-     "time": "2026-12-12T20:44:11Z"
+     "title": "Il Papa, nel concistoro del 22 febbraio nominerò 7 nuovi cardinali",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_00b379d9-aeaa-4abd-8602-c60eb6a3fa73.html",
+     "time": "2026-12-13T12:00:36Z"
     },
     {
-     "title": "Si ferma tavolo del centrosinistra su nodo Kiev. Pd, impossibile andare avanti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/si-ferma-tavolo-del-centrosinistra-su-nodo-kiev.-pd-impossibile-andare-avanti_4d19fce9-a3f5-4ae1-be61-571d67151e4f.html",
-     "time": "2026-12-12T19:13:51Z"
+     "title": "16enne ucciso a Milano, David Gatti deve restare in carcere",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/16enne-ucciso-a-milano-david-gatti-deve-restare-in-carcere_e79c3584-5256-4066-b3e9-993806d71dca.html",
+     "time": "2026-12-13T11:57:28Z"
     },
     {
-     "title": "Due raduni organizzati a Tel Aviv, uno a favore di Eisenkot, l'altro per Netanyahu",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/due-raduni-organizzati-a-tel-aviv-uno-a-favore-di-eisenkot-laltro-per_8c5d8b0f-24c2-4c4a-b51a-fa5f3555c70f.html",
-     "time": "2026-12-12T18:51:47Z"
+     "title": "Lapid definisce 'tragedia umana' la sorte dei palestinesi di Gaza",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/lapid-definisce-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_01c6e514-bf75-46a0-a447-0927745cfc62.html",
+     "time": "2026-12-13T11:52:48Z"
     },
     {
-     "title": "Trump, 'vedrò Meloni al G20 in un bilaterale'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/trump-vedro-meloni-al-g20-in-un-bilaterale_4f299012-fa29-46f7-95f7-f989f75c82bd.html",
-     "time": "2026-12-12T18:21:07Z"
+     "title": "Maccio Capatonda, \"io il primo a usare i trailer, ma ora torno all'umano\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/maccio-capatonda-io-il-primo-a-usare-i-trailer-ma-ora-torno-allumano_4b9099dd-e545-4af2-a80e-81620ccaf66c.html",
+     "time": "2026-12-13T11:32:44Z"
     },
     {
-     "title": "Frank Matano, intelligenza artificiale? Non ne ho paura, sono apocalottimista",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/frank-matano-intelligenza-artificiale-non-ne-ho-paura-sono-apocalottimista_feda62dd-2e98-429a-ad39-2d9b301765c5.html",
-     "time": "2026-12-12T17:37:24Z"
+     "title": "Eisenkot, domani il governo approverà la commissione d'inchiesta sul 7 ottobre",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/eisenkot-domani-il-governo-approvera-la-commissione-dinchiesta-sul-7-ottobre_e39c23e2-5ff0-4327-a4a4-0baf4a1c1fae.html",
+     "time": "2026-12-13T10:51:52Z"
     },
     {
-     "title": "Colloquio telefonico tra il Papa e la presidente del Messico",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/colloquio-telefonico-tra-il-papa-e-la-presidente-del-messico_0ccd620b-c9e1-4b46-91bb-3111eaf75083.html",
-     "time": "2026-12-12T17:22:08Z"
+     "title": "Sale a 13 il bilancio dei morti in Serbia, 2 corpi recuperati a Baric",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/sale-a-13-il-bilancio-dei-morti-in-serbia-2-corpi-recuperati-a-baric_7b26a4d1-b03c-4795-b241-7973580707ce.html",
+     "time": "2026-12-13T10:50:12Z"
     },
     {
-     "title": "Supermercati Gs, sciopero a Natale il 23 dicembre. Azienda chiude anche il 24",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/12/supermercati-gs-sciopero-a-natale-il-23-dicembre.-azienda-chiude-anche-il-24_004dd076-9bbf-4b9b-94f2-cf8b7eae2da8.html",
-     "time": "2026-12-12T16:54:08Z"
+     "title": "Zelensky, Putin impedisce la pace, leader al G20 non dimentichino ovvia verità",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_c8d37645-5653-415d-b31d-f88a069ed23c.html",
+     "time": "2026-12-13T10:48:22Z"
     }
    ]
   },
@@ -215,9 +215,44 @@
    "countries": [],
    "items": [
     {
+     "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+     "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T11:33:40Z"
+    },
+    {
+     "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T10:38:08Z"
+    },
+    {
+     "title": "What we know about the deadly Serbia factory blast",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T06:34:05Z"
+    },
+    {
+     "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+     "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T04:13:21Z"
+    },
+    {
+     "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T03:36:30Z"
+    },
+    {
+     "title": "Escaped tiger recaptured alive in India after a week on loose",
+     "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T02:25:54Z"
+    },
+    {
      "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-13T00:33:20Z"
+    },
+    {
+     "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+     "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T00:27:57Z"
     },
     {
      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
@@ -225,54 +260,19 @@
      "time": "2026-12-13T00:13:23Z"
     },
     {
+     "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+     "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T00:02:27Z"
+    },
+    {
      "title": "500 applications and no luck: A top student's battle to find a job in China",
      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-12T22:59:55Z"
     },
     {
-     "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T21:08:28Z"
-    },
-    {
      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-12T19:36:43Z"
-    },
-    {
-     "title": "Belgium's prime minister resigns after failed budget negotiations",
-     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T19:03:04Z"
-    },
-    {
-     "title": "Senate passes funding bill to avert US government shutdown",
-     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T18:35:31Z"
-    },
-    {
-     "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
-     "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T17:59:21Z"
-    },
-    {
-     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T14:21:38Z"
-    },
-    {
-     "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
-     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T13:56:31Z"
-    },
-    {
-     "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T12:44:39Z"
-    },
-    {
-     "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-     "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T11:33:13Z"
     }
    ]
   }
