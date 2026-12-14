@@ -1,6 +1,6 @@
 {
- "version": 263,
- "updated": "2026-12-13T14:57:12Z",
+ "version": 264,
+ "updated": "2026-12-14T05:33:38Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "McAdenville: Eine ganze Stadt leuchtet für Weihnachten",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-weihnachten-christmas-town-100.html",
-     "time": "2026-12-13T14:50:43Z"
+     "title": "Erwartungen an den G20-Gipfel unter US-Führung",
+     "url": "https://www.tagesschau.de/video/video-1700724.html",
+     "time": "2026-12-14T04:52:32Z"
     },
     {
-     "title": "Bobpilot Friedrich macht Sieg-Hattrick in Innsbruck perfekt",
-     "url": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-     "time": "2026-12-13T14:37:22Z"
+     "title": "G20 in Miami - Trumps etwas anderer Gipfel",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
+     "time": "2026-12-14T04:28:04Z"
     },
     {
-     "title": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html",
-     "time": "2026-12-13T14:06:26Z"
+     "title": "Erdbeben in China - Mindestens 39 Tote im Nordwesten des Landes",
+     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html",
+     "time": "2026-12-14T03:12:46Z"
     },
     {
-     "title": "Israels Regierung plant Untersuchung des 7. Oktobers",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html",
-     "time": "2026-12-13T13:43:08Z"
+     "title": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
+     "time": "2026-12-14T02:25:18Z"
     },
     {
-     "title": "Wegen AfD-Ministerpräsident Siegmund: Zukunft von MPK-Ost unklar",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-ost-siegmund-streit-100.html",
-     "time": "2026-12-13T13:33:45Z"
+     "title": "Ringen um SPD-Vorsitz - Arbeitnehmerflügel will Heil als Co-Parteichef",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
+     "time": "2026-12-14T02:08:56Z"
     },
     {
-     "title": "G20-Gipfel: Viele Schwerpunkte - aber der Ukraine-Krieg fehlt offiziell",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html",
-     "time": "2026-12-13T13:19:14Z"
+     "title": "Ausschreitungen im Libanon: Eine erbitterte Machtprobe",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-machtkampf-ausschreitungen-100.html",
+     "time": "2026-12-14T01:11:40Z"
     },
     {
-     "title": "Anja Bauer, NDR, mit Informationen zum Ausmaß über das Busunglück auf der A24",
-     "url": "https://www.tagesschau.de/video/video-1700466.html",
-     "time": "2026-12-13T13:13:21Z"
+     "title": "EU-Außenministertreffen planen neues Sanktionspaket",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+     "time": "2026-12-14T00:14:17Z"
     },
     {
-     "title": "Sammelklagen als Geschäftsmodell: Wenn Mandate zur Ware werden",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/sammelklagen-100.html",
-     "time": "2026-12-13T13:08:20Z"
+     "title": "Freiburg siegt im Südwest-Duell bei Mainz",
+     "url": "https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html",
+     "time": "2026-12-13T23:00:19Z"
     },
     {
-     "title": "Leipzig: Fahrgäste rund eine Stunde in Riesenrad-Gondeln gefangen",
-     "url": "https://www.mdr.de/nachrichten/sachsen/leipzig/leipzig-leipzig-land/news-defekt-streit-verletzte,riesenrad-stillstand-100.html",
-     "time": "2026-12-13T11:13:38Z"
+     "title": "Hoffenheims Hlozek bestraft verunsicherte Bayern",
+     "url": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html",
+     "time": "2026-12-13T23:00:18Z"
     },
     {
-     "title": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
-     "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
-     "time": "2026-12-13T10:50:07Z"
+     "title": "Leverkusen präsentiert sich in Bremen als echter Titelkandidat",
+     "url": "https://www.sportschau.de/fussball/bundesliga/leverkusen-praesentiert-sich-als-echter-titelkandidat,spielbericht-bremen-bayer-100.html",
+     "time": "2026-12-13T23:00:04Z"
     },
     {
-     "title": "In Serbien beginnt dreitägige Staatstrauer nach Explosion in Sprengstofffabrik",
-     "url": "https://www.tagesschau.de/video/video-1700438.html",
-     "time": "2026-12-13T10:45:11Z"
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13032.html",
+     "time": "2026-12-13T22:32:44Z"
     },
     {
-     "title": "Heizen für viele Haushalte deutlich teurer als 2025",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
-     "time": "2026-12-13T10:36:14Z"
+     "title": "Nach Explosions-Serie: Wie Serbien versucht, die Katastrophe zu bewältigen",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1700696.html",
+     "time": "2026-12-13T22:23:41Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Unterwegs mit Berufshirten – «Wenn ich bei den Schafen bin, bin ich zufrieden»",
-     "url": "https://www.srf.ch/news/schweiz/unterwegs-mit-berufshirten-wenn-ich-bei-den-schafen-bin-bin-ich-zufrieden",
-     "time": "2026-12-13T14:52:35Z"
+     "title": "Flexibles Arbeiten – Arbeiten, wann es passt?",
+     "url": "https://www.srf.ch/news/wirtschaft/flexibles-arbeiten-arbeiten-wann-es-passt",
+     "time": "2026-12-14T05:16:18Z"
     },
     {
-     "title": "Kunsttempel – In Abu Dhabi eröffnet ein neues Guggenheim-Museum",
-     "url": "https://www.srf.ch/kultur/kunst/kunsttempel-in-abu-dhabi-eroeffnet-ein-neues-guggenheim-museum",
-     "time": "2026-12-13T14:44:57Z"
-    },
-    {
-     "title": "Bob: Weltcup in Innsbruck – Rang 3: Vogt macht das Malheur vom Vortag vergessen",
-     "url": "https://www.srf.ch/sport/mehr-sport/bob/bob-weltcup-in-innsbruck-rang-3-vogt-macht-das-malheur-vom-vortag-vergessen",
-     "time": "2026-12-13T14:43:49Z"
-    },
-    {
-     "title": "Biathlon: Weltcup in Savoyen – 2. Karriere-Podestplatz: Baserga brilliert als Dritte",
-     "url": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-weltcup-in-savoyen-2-karriere-podestplatz-baserga-brilliert-als-dritte",
-     "time": "2026-12-13T14:32:06Z"
-    },
-    {
-     "title": "Langlauf: Heim-Weltcup Davos – Weber schrammt am Podest vorbei – Cyr nutzt Novum zur Premiere",
-     "url": "https://www.srf.ch/sport/mehr-sport/langlauf/langlauf-heim-weltcup-davos-weber-schrammt-am-podest-vorbei-cyr-nutzt-novum-zur-premiere",
-     "time": "2026-12-13T14:31:25Z"
-    },
-    {
-     "title": "Mecklenburg-Vorpommern – Tote und mehrere Verletzte bei Unfall mit Reisebus",
-     "url": "https://www.srf.ch/news/international/mecklenburg-vorpommern-tote-und-mehrere-verletzte-bei-unfall-mit-reisebus",
-     "time": "2026-12-13T14:06:10Z"
-    },
-    {
-     "title": "Unihockey-WM in Tampere – 4:6 gegen Finnland: Schweizer verpassen Bronze",
-     "url": "https://www.srf.ch/sport/mehr-sport/unihockey/unihockey-wm-in-tampere-4-6-gegen-finnland-schweizer-verpassen-bronze",
-     "time": "2026-12-13T14:03:29Z"
-    },
-    {
-     "title": "Hamas-Massaker – Israel will Verantwortung für 7. Oktober klären – darum geht es",
-     "url": "https://www.srf.ch/news/international/nahost/hamas-massaker-israel-will-verantwortung-fuer-7-oktober-klaeren-darum-geht-es",
-     "time": "2026-12-13T13:45:35Z"
-    },
-    {
-     "title": "Premiere für den Pontifex – «Mit Freude»: Papst kündigt Ernennung von sieben Kardinälen an",
-     "url": "https://www.srf.ch/news/international/premiere-fuer-den-pontifex-mit-freude-papst-kuendigt-ernennung-von-sieben-kardinaelen-an",
-     "time": "2026-12-13T13:27:51Z"
-    },
-    {
-     "title": "Slalom in Val d'Isère – Pinheiro Braathen doppelt bei Drama um Meillard nach",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/slalom-in-val-d-isere-pinheiro-braathen-doppelt-bei-drama-um-meillard-nach",
-     "time": "2026-12-13T13:24:07Z"
+     "title": "Krieg im Nahen Osten – Eisenkot soll Trump noch im Dezember treffen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-eisenkot-soll-trump-noch-im-dezember-treffen-1",
+     "time": "2026-12-14T05:00:51Z"
     },
     {
      "title": "Krieg in der Ukraine – Selenski mahnt, «nicht zu vergessen», dass Russland Aggressor ist",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-mahnt-nicht-zu-vergessen-dass-russland-aggressor-ist",
-     "time": "2026-12-13T13:18:31Z"
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-mahnt-nicht-zu-vergessen-dass-russland-aggressor-ist-1",
+     "time": "2026-12-14T05:00:40Z"
+    },
+    {
+     "title": "Folgen des Hitzesommers – Trockenheit trifft Christbaum-Nachwuchs hart",
+     "url": "https://www.srf.ch/news/schweiz/folgen-des-hitzesommers-trockenheit-trifft-christbaum-nachwuchs-hart",
+     "time": "2026-12-14T04:57:38Z"
+    },
+    {
+     "title": "Polizeieinsatz in Adelboden BE – Tödliche Schüsse in Adelboden: Fünf Polizisten vor Gericht",
+     "url": "https://www.srf.ch/news/schweiz/polizeieinsatz-in-adelboden-be-toedliche-schuesse-in-adelboden-fuenf-polizisten-vor-gericht",
+     "time": "2026-12-14T04:50:33Z"
+    },
+    {
+     "title": "Erdbeben der Stärke 5.8 – Mindestens 39 Tote bei Erdbeben im Nordwesten Chinas",
+     "url": "https://www.srf.ch/news/international/erdbeben-der-staerke-5-8-mindestens-39-tote-bei-erdbeben-im-nordwesten-chinas",
+     "time": "2026-12-14T04:21:42Z"
+    },
+    {
+     "title": "Jahrestag des Anschlags – Australien gedenkt der Opfer von Bondi Beach",
+     "url": "https://www.srf.ch/news/international/jahrestag-des-anschlags-australien-gedenkt-der-opfer-von-bondi-beach",
+     "time": "2026-12-14T03:44:03Z"
+    },
+    {
+     "title": "Super-G in Beaver Creek – Doppelsieg für Italien – Grob rast zu bestem Weltcup-Ergebnis",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/super-g-in-beaver-creek-doppelsieg-fuer-italien-grob-rast-zu-bestem-weltcup-ergebnis",
+     "time": "2026-12-13T22:11:39Z"
+    },
+    {
+     "title": "Wahlen in Frankreich 2027 – Lisnards Aufstieg macht Mitte-rechts nervös",
+     "url": "https://www.srf.ch/news/international/wahlen-in-frankreich-2027-lisnards-aufstieg-macht-mitte-rechts-nervoes",
+     "time": "2026-12-13T19:47:26Z"
     },
     {
      "title": "Explosion in Munitionsfabrik – Serbien trauert um Opfer, Hunderte obdachlos – eine Übersicht",
      "url": "https://www.srf.ch/news/international/explosion-in-munitionsfabrik-serbien-trauert-um-opfer-hunderte-obdachlos-eine-uebersicht",
-     "time": "2026-12-13T13:17:29Z"
+     "time": "2026-12-13T19:47:09Z"
+    },
+    {
+     "title": "Explosion in Serbien – Ermittlungen mit Interessenskonflikt",
+     "url": "https://www.srf.ch/news/international/explosion-in-serbien-ermittlungen-mit-interessenskonflikt",
+     "time": "2026-12-13T19:46:47Z"
+    },
+    {
+     "title": "Historische Parallelen – Was uns der Niedergang der Maya über die Klimakrise lehrt",
+     "url": "https://www.srf.ch/news/dialog/historische-parallelen-was-uns-der-niedergang-der-maya-ueber-die-klimakrise-lehrt",
+     "time": "2026-12-13T18:48:54Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Countdown per la rottamazione di multe e tasse comunali, alla cassa per l'Imu",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/count-down-per-la-rottamazione-di-multe-e-tasse-comunali-alla-cassa-per_df4aef78-5c16-4b16-a0f8-64885bc77395.html",
-     "time": "2026-12-13T14:55:23Z"
+     "title": "G20: Albanese, 'serve una soluzione alla pirateria informatica'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/g20-albanese-serve-una-soluzione-alla-pirateria-informatica_c205380f-63a6-40cf-a5c4-7e939c09bd03.html",
+     "time": "2026-12-14T05:30:56Z"
     },
     {
-     "title": "Von der Leyen a Eisenkot, 'pronti al reset delle relazioni Ue-Israele'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/von-der-leyen-a-eisenkot-pronti-al-reset-delle-relazioni-ue-israele_3a52bbcb-cb84-47c6-8039-fb4aee6ece35.html",
-     "time": "2026-12-13T14:32:50Z"
+     "title": "Esplosione in una miniera di carbone in India, due morti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/esplosione-in-una-miniera-di-carbone-in-india-due-morti_19186d9b-cda2-4916-83af-9593a22fcf3f.html",
+     "time": "2026-12-14T04:40:17Z"
     },
     {
-     "title": "Lapid, ristabiliamo la nostra presenza diplomatica in Spagna e Irlanda",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/lapid-ristabiliamo-la-nostra-presenza-diplomatica-in-spagna-e-irlanda_86f5b1ea-59f3-4f8e-a6ec-37d4510c994f.html",
-     "time": "2026-12-13T12:00:52Z"
+     "title": "Otto stati condannano gli attacchi aerei israeliani su Gaza",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/otto-stati-condannano-gli-attacchi-aerei-israeliani-su-gaza_3e5f30e8-9c45-431b-a893-55303de88adf.html",
+     "time": "2026-12-14T04:28:10Z"
     },
     {
-     "title": "Il Papa, nel concistoro del 22 febbraio nominerò 7 nuovi cardinali",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_00b379d9-aeaa-4abd-8602-c60eb6a3fa73.html",
-     "time": "2026-12-13T12:00:36Z"
+     "title": "Attacco con droni in Kuwait, in azione sistemi di difesa",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/attacco-con-droni-in-kuwait-in-azione-sistemi-di-difesa_bb8df297-c1e6-4e3c-89c6-7369fb393eea.html",
+     "time": "2026-12-14T04:22:54Z"
     },
     {
-     "title": "16enne ucciso a Milano, David Gatti deve restare in carcere",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/16enne-ucciso-a-milano-david-gatti-deve-restare-in-carcere_e79c3584-5256-4066-b3e9-993806d71dca.html",
-     "time": "2026-12-13T11:57:28Z"
+     "title": "Amodei, 'il rischio di estinzione dovuto all'IA è molto inferiore al 10%'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/amodei-il-rischio-di-estinzione-dovuto-allia-e-molto-inferiore-al-10_1330b1a3-709c-4e1f-8dd8-512103d81288.html",
+     "time": "2026-12-14T03:40:03Z"
     },
     {
-     "title": "Lapid definisce 'tragedia umana' la sorte dei palestinesi di Gaza",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/lapid-definisce-tragedia-umana-la-sorte-dei-palestinesi-di-gaza_01c6e514-bf75-46a0-a447-0927745cfc62.html",
-     "time": "2026-12-13T11:52:48Z"
+     "title": "Amodei, 'Anthropic non sa bene cosa accade nei suoi modelli, IA imprevedibile'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/amodei-anthropic-non-sa-bene-cosa-accade-nei-suoi-modelli-ia-imprevedibile_ce7ef272-5dc3-4b78-adc9-5b20af43543e.html",
+     "time": "2026-12-14T03:29:52Z"
     },
     {
-     "title": "Maccio Capatonda, \"io il primo a usare i trailer, ma ora torno all'umano\"",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/maccio-capatonda-io-il-primo-a-usare-i-trailer-ma-ora-torno-allumano_4b9099dd-e545-4af2-a80e-81620ccaf66c.html",
-     "time": "2026-12-13T11:32:44Z"
+     "title": "Meloni arrivata a Miami con Giorgetti per il G20",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/meloni-arrivata-a-miami-con-giorgetti-per-il-g20_a175d395-d2e0-4ac9-841b-8550cc6d06c4.html",
+     "time": "2026-12-14T03:14:07Z"
     },
     {
-     "title": "Eisenkot, domani il governo approverà la commissione d'inchiesta sul 7 ottobre",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/eisenkot-domani-il-governo-approvera-la-commissione-dinchiesta-sul-7-ottobre_e39c23e2-5ff0-4327-a4a4-0baf4a1c1fae.html",
-     "time": "2026-12-13T10:51:52Z"
+     "title": "Terremoto in Cina, il bilancio sale a 39 morti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/terremoto-in-cina-il-bilancio-sale-a-39-morti_35036d74-40e8-4633-b348-d43492acbcd1.html",
+     "time": "2026-12-14T03:01:09Z"
     },
     {
-     "title": "Sale a 13 il bilancio dei morti in Serbia, 2 corpi recuperati a Baric",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/sale-a-13-il-bilancio-dei-morti-in-serbia-2-corpi-recuperati-a-baric_7b26a4d1-b03c-4795-b241-7973580707ce.html",
-     "time": "2026-12-13T10:50:12Z"
+     "title": "Xi, 'la Cina vede l'Ue come un partner e non è fonte dei suoi problemi' (2)",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/xi-la-cina-vede-lue-come-un-partner-e-non-e-fonte-dei-suoi-problemi_46ed786b-128c-450d-b6a0-954e92caef56.html",
+     "time": "2026-12-14T02:18:52Z"
     },
     {
-     "title": "Zelensky, Putin impedisce la pace, leader al G20 non dimentichino ovvia verità",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/13/zelensky-putin-impedisce-la-pace-leader-al-g20-non-dimentichino-ovvia-verita_c8d37645-5653-415d-b31d-f88a069ed23c.html",
-     "time": "2026-12-13T10:48:22Z"
+     "title": "++ Xi, 'la Cina vede l'Ue come un partner e non è fonte dei suoi problemi' ++",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/14/xi-la-cina-vede-lue-come-un-partner-e-non-e-fonte-dei-suoi-problemi_96861052-b1a5-4b03-be48-1a03fc72432f.html",
+     "time": "2026-12-14T02:01:47Z"
     }
    ]
   },
@@ -214,6 +214,51 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "Burnham will call out Putin if he joins G20 via video",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-14T01:18:38Z"
+    },
+    {
+     "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+     "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-14T01:08:02Z"
+    },
+    {
+     "title": "Should India's bank customers be worried about their money?",
+     "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T23:34:11Z"
+    },
+    {
+     "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T20:59:41Z"
+    },
+    {
+     "title": "Journey drummer Deen Castronovo dies aged 62",
+     "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T20:10:42Z"
+    },
+    {
+     "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T19:22:18Z"
+    },
+    {
+     "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+     "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T19:02:42Z"
+    },
+    {
+     "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T18:45:13Z"
+    },
+    {
+     "title": "TV actor Lee Majors dies aged 87",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-13T16:43:12Z"
+    },
     {
      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
@@ -225,54 +270,9 @@
      "time": "2026-12-13T10:38:08Z"
     },
     {
-     "title": "What we know about the deadly Serbia factory blast",
-     "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-13T06:34:05Z"
-    },
-    {
      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-13T04:13:21Z"
-    },
-    {
-     "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-13T03:36:30Z"
-    },
-    {
-     "title": "Escaped tiger recaptured alive in India after a week on loose",
-     "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-13T02:25:54Z"
-    },
-    {
-     "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-     "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-13T00:33:20Z"
-    },
-    {
-     "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-     "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-13T00:27:57Z"
-    },
-    {
-     "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-     "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-13T00:13:23Z"
-    },
-    {
-     "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
-     "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-13T00:02:27Z"
-    },
-    {
-     "title": "500 applications and no luck: A top student's battle to find a job in China",
-     "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T22:59:55Z"
-    },
-    {
-     "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
-     "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-12T19:36:43Z"
     }
    ]
   }
