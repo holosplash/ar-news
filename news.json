@@ -1,6 +1,6 @@
 {
- "version": 266,
- "updated": "2026-12-15T16:58:42Z",
+ "version": 267,
+ "updated": "2026-12-16T07:57:45Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
-     "url": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
-     "time": "2026-12-15T16:32:44Z"
-    },
-    {
-     "title": "AfD gesichert rechtsextremistisch? Verfassungsschutz legt neue Belege vor",
-     "url": "https://www.tagesschau.de/inland/afd-einstufung-104.html",
-     "time": "2026-12-15T16:29:54Z"
-    },
-    {
      "title": "Räumung in Rigaer Straße 94 - Festnahmen und Verletzte",
      "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html",
-     "time": "2026-12-15T16:09:42Z"
+     "time": "2026-12-16T07:49:30Z"
     },
     {
-     "title": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
-     "time": "2026-12-15T16:06:33Z"
+     "title": "Dressur, Springreiten und Hockey droht Olympia-Aus",
+     "url": "https://www.sportschau.de/olympia/dressur-springreiten-und-hockey-droht-olympia-aus,pferdesport-olympia-2032-100.html",
+     "time": "2026-12-16T07:44:58Z"
     },
     {
-     "title": "Warum Tiere im Livestream Millionen von Menschen faszinieren",
-     "url": "https://www.tagesschau.de/kultur/faszination-tiervideos-100.html",
-     "time": "2026-12-15T15:23:18Z"
+     "title": "Sparen fürs Alter: Das bietet der ETF-Markt",
+     "url": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
+     "time": "2026-12-16T07:31:18Z"
     },
     {
-     "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html",
-     "time": "2026-12-15T15:19:12Z"
+     "title": "Raketenbeschuss durch Russland: Angriffe auf Kiew mit mehreren Toten",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+     "time": "2026-12-16T07:28:26Z"
     },
     {
-     "title": "Gas ersetzt Kohlekraft in Frankfurt - warum es deswegen Streit gibt",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html",
-     "time": "2026-12-15T15:19:00Z"
+     "title": "SPD sucht nach zweitem Kandidaten für Parteivorsitz",
+     "url": "https://www.tagesschau.de/video/video-1702062.html",
+     "time": "2026-12-16T07:15:48Z"
     },
     {
-     "title": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
-     "time": "2026-12-15T15:18:13Z"
+     "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
+     "url": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html",
+     "time": "2026-12-16T06:59:37Z"
     },
     {
-     "title": "Streit um Corona-Masken: Bundesgerichtshof hebt Urteile gegen den Bund auf",
-     "url": "https://www.tagesschau.de/video/video-1701596.html",
-     "time": "2026-12-15T14:40:15Z"
+     "title": "Die Lehren aus dem G20-Gipfel",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
+     "time": "2026-12-16T06:42:07Z"
     },
     {
-     "title": "Markus Preiß, ARD Berlin zzt. Miami, mit Informationen vom G20-Gipfel",
-     "url": "https://www.tagesschau.de/video/video-1701588.html",
-     "time": "2026-12-15T14:27:08Z"
+     "title": "Marktbericht: DAX schwächer erwartet",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
+     "time": "2026-12-16T06:37:45Z"
     },
     {
-     "title": "Manuel Mehlhorn, MDR, mit Informationen zur ersten Regierungssitzung in Sachsen-Anhalt",
-     "url": "https://www.tagesschau.de/video/video-1701586.html",
-     "time": "2026-12-15T14:23:18Z"
+     "title": "Kommentar zum G20-Gipfel: Wenig Substanz, aber trotzdem nützlich",
+     "url": "https://www.tagesschau.de/kommentar/g-20-miami-100.html",
+     "time": "2026-12-16T06:01:06Z"
     },
     {
-     "title": "Demo von VW-Mitarbeitern in Zwickau",
-     "url": "https://www.tagesschau.de/inland/regional/sachsen/news-demo-proteste-volkswagen,vw-tarifverhandlungen-108.html",
-     "time": "2026-12-15T14:16:11Z"
+     "title": "11KM-Podcast: Skrupellose Apotheker und gestreckte Krebsmedikamente",
+     "url": "https://www.tagesschau.de/podcast-11km-apotheker-krebsmedikamente-skandal-100.html",
+     "time": "2026-12-16T05:38:01Z"
+    },
+    {
+     "title": "SPD-Präsidium berät über Co-Vorsitzenden - wer ist im Rennen?",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-146.html",
+     "time": "2026-12-16T05:35:16Z"
+    },
+    {
+     "title": "Arztbesuche bald teurer? / Das plant die AfD in Sachsen-Anhalt / Digitaler Führerschein startet",
+     "url": "https://www.tagesschau.de/multimedia/podcast/15-minuten/audio-reformvorschlag-werden-arztbesuche-bald-teurer-100.html",
+     "time": "2026-12-16T05:01:36Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Einbürgerungsinitiative – Initiative fordert einheitliche Kriterien für die Einbürgerung",
-     "url": "https://www.srf.ch/news/schweiz/einbuergerungsinitiative-initiative-fordert-einheitliche-kriterien-fuer-die-einbuergerung",
-     "time": "2026-12-15T16:54:17Z"
+     "title": "Gerhard Pfister im Porträt – «Was in der EU der Gerichtshof ist, ist in der Schweiz das Volk»",
+     "url": "https://www.srf.ch/news/schweiz/gerhard-pfister-im-portraet-was-in-der-eu-der-gerichtshof-ist-ist-in-der-schweiz-das-volk",
+     "time": "2026-12-16T07:57:08Z"
     },
     {
-     "title": "Hände weg vom Steuer – EU gibt grünes Licht für assistiertes Fahren von Tesla",
-     "url": "https://www.srf.ch/news/wirtschaft/haende-weg-vom-steuer-eu-gibt-gruenes-licht-fuer-assistiertes-fahren-von-tesla",
-     "time": "2026-12-15T16:45:40Z"
+     "title": "Schweiz-EU – FDP-Nationalrätin: «Der Status quo ist keine Option»",
+     "url": "https://www.srf.ch/news/schweiz/schweiz-eu-fdp-nationalraetin-der-status-quo-ist-keine-option",
+     "time": "2026-12-16T07:57:04Z"
     },
     {
-     "title": "Für Brisbane 2032 – Pferdesport auf Olympia-Streichliste",
-     "url": "https://www.srf.ch/sport/mehr-sport/fuer-brisbane-2032-pferdesport-auf-olympia-streichliste",
-     "time": "2026-12-15T16:43:28Z"
+     "title": "Mit Vorstossflut – Parlament verschärft Asylkurs",
+     "url": "https://www.srf.ch/news/schweiz/mit-vorstossflut-parlament-verschaerft-asylkurs",
+     "time": "2026-12-16T07:41:01Z"
     },
     {
-     "title": "«Switzerland 2038» – Schweizer Olympiakandidatur geht in den «gezielten Dialog»",
-     "url": "https://www.srf.ch/sport/mehr-sport/switzerland-2038-schweizer-olympiakandidatur-geht-in-den-gezielten-dialog",
-     "time": "2026-12-15T16:09:16Z"
+     "title": "Denner in Rheinfelden AG – Quartierladen läuft zu gut – deshalb schliesst er im Januar",
+     "url": "https://www.srf.ch/news/schweiz/denner-in-rheinfelden-ag-quartierladen-laeuft-zu-gut-deshalb-schliesst-er-im-januar",
+     "time": "2026-12-16T07:11:18Z"
     },
     {
-     "title": "Optikerbranche gefordert – Gleitsichtbrillen aus China: Günstig und überraschend gut",
-     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/tests/gesundheit/optikerbranche-gefordert-gleitsichtbrillen-aus-china-guenstig-und-ueberraschend-gut",
-     "time": "2026-12-15T15:47:02Z"
+     "title": "Erfolglose NHL-Schweizer – Predators-Klatsche bei Niederreiter-Debüt – Devils-Serie gerissen",
+     "url": "https://www.srf.ch/sport/eishockey/nhl/erfolglose-nhl-schweizer-predators-klatsche-bei-niederreiter-debuet-devils-serie-gerissen",
+     "time": "2026-12-16T06:43:42Z"
     },
     {
-     "title": "Krieg im Nahen Osten – Israels neue Regierung und EU hoffen auf einen Neuanfang",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israels-neue-regierung-und-eu-hoffen-auf-einen-neuanfang",
-     "time": "2026-12-15T15:36:23Z"
+     "title": "Kuriose Fracht – Deutscher Tourist mit fast 1000 Ameisennestern im Gepäck gestoppt",
+     "url": "https://www.srf.ch/news/international/kuriose-fracht-deutscher-tourist-mit-fast-1000-ameisennestern-im-gepaeck-gestoppt",
+     "time": "2026-12-16T06:04:08Z"
     },
     {
-     "title": "Jahresrückblick 2026 – Die wildesten, lautesten und überraschendsten Klassik-Momente",
-     "url": "https://www.srf.ch/kultur/musik/jahresrueckblick-2026-die-wildesten-lautesten-und-ueberraschendsten-klassik-momente",
-     "time": "2026-12-15T15:32:03Z"
+     "title": "Heizkosten in der Schweiz – Heizen im Winter: Preisschock trifft Haushalte unterschiedlich",
+     "url": "https://www.srf.ch/news/wirtschaft/heizkosten-in-der-schweiz-heizen-im-winter-preisschock-trifft-haushalte-unterschiedlich",
+     "time": "2026-12-16T04:55:00Z"
     },
     {
-     "title": "Kulturnews in Kurzform – «Meistgetöteter Mann Hollywoods»: Stuntman Al Leong ist gestorben",
-     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-meistgetoeteter-mann-hollywoods-stuntman-al-leong-ist-gestorben",
-     "time": "2026-12-15T15:28:26Z"
+     "title": "Kochen für die Mächtigen – Staatschefs bekocht: Chefkoch des Bellevue Palace nimmt den Hut",
+     "url": "https://www.srf.ch/news/gesellschaft/kochen-fuer-die-maechtigen-staatschefs-bekocht-chefkoch-des-bellevue-palace-nimmt-den-hut",
+     "time": "2026-12-16T04:53:38Z"
     },
     {
-     "title": "Studie der KOF – Stellenabbau durch KI: Darum ist die Schweiz früh betroffen",
-     "url": "https://www.srf.ch/news/wirtschaft/studie-der-kof-stellenabbau-durch-ki-darum-ist-die-schweiz-frueh-betroffen",
-     "time": "2026-12-15T15:21:44Z"
+     "title": "Psychische Erkrankungen – Studie belegt Nutzen von Therapien mit psychedelischen Substanzen",
+     "url": "https://www.srf.ch/news/dialog/psychische-erkrankungen-studie-belegt-nutzen-von-therapien-mit-psychedelischen-substanzen",
+     "time": "2026-12-16T04:53:09Z"
     },
     {
-     "title": "– Regierungschef Siegmund kündigt Kurswechsel und Sparmassnahmen an",
-     "url": "https://www.srf.ch/news/international/regierung-in-sachsen-anhalt-regierungschef-siegmund-kuendigt-kurswechsel-und-sparmassnahmen-an",
-     "time": "2026-12-15T15:20:27Z"
+     "title": "Rechtshilfe für Straftäter – Beratung für Strafgefangene vor dem Aus",
+     "url": "https://www.srf.ch/news/schweiz/rechtshilfe-fuer-straftaeter-beratung-fuer-strafgefangene-vor-dem-aus",
+     "time": "2026-12-16T04:52:28Z"
     },
     {
-     "title": "Erste Regierungserklärung – AfD-Ministerpräsident kündigt Kurswechsel und Sparmassnahmen an",
-     "url": "https://www.srf.ch/news/international/erste-regierungserklaerung-afd-ministerpraesident-kuendigt-kurswechsel-und-sparmassnahmen-an",
-     "time": "2026-12-15T15:18:16Z"
+     "title": "Testament von US-Investor – «Wenn schon Milliardär, dann wenigstens so wie Warren Buffett»",
+     "url": "https://www.srf.ch/news/international/testament-von-us-investor-wenn-schon-milliardaer-dann-wenigstens-so-wie-warren-buffett",
+     "time": "2026-12-16T04:50:58Z"
     },
     {
-     "title": "F-35-Deal mit der Türkei – «Trump hat sich nun mehr oder weniger öffentlich festgelegt»",
-     "url": "https://www.srf.ch/news/international/f-35-deal-mit-der-tuerkei-trump-hat-sich-nun-mehr-oder-weniger-oeffentlich-festgelegt",
-     "time": "2026-12-15T15:10:36Z"
+     "title": "Vorstoss im Parlament – Sollen Rechenzentren in den Berggebieten gebaut werden?",
+     "url": "https://www.srf.ch/news/schweiz/vorstoss-im-parlament-sollen-rechenzentren-in-den-berggebieten-gebaut-werden",
+     "time": "2026-12-16T04:49:55Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Borsa: l'Europa chiude in calo, tra timori per l'Ia e banche centrali",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/borsa-leuropa-chiude-in-calo-tra-timori-per-lia-e-banche-centrali_0afda1b1-63ef-4e0c-8f1f-11f67a352337.html",
-     "time": "2026-12-15T16:56:02Z"
+     "title": "Il gas parte debole a 71,2 euro al Megawattora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/il-gas-parte-debole-a-712-euro-al-megawattora_d0407303-bc96-45e6-8b0e-83f96e968ced.html",
+     "time": "2026-12-16T07:46:11Z"
     },
     {
-     "title": "Cremlino, 'esclusione squadre sportive russe da gare nella Ue è discriminazione'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/cremlino-esclusione-squadre-sportive-russe-da-gare-nella-ue-e-discriminazione_40ba6750-bcba-4327-8ef7-8dc3996b8006.html",
-     "time": "2026-12-15T16:55:42Z"
+     "title": "Lo spread tra Btp e Bund apre stabile a 101 punti base",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/lo-spread-tra-btp-e-bund-apre-stabile-a-101-punti-base_0f4bee66-c9f7-4e49-bbcb-7bd9fba65dce.html",
+     "time": "2026-12-16T07:39:52Z"
     },
     {
-     "title": "L'influencer rapinata in casa a Milano, 'un far west'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/linfluencer-rapinata-in-casa-a-milano-un-far-west_a7ce3fa7-9716-47fd-b9fa-69908358f473.html",
-     "time": "2026-12-15T16:54:45Z"
+     "title": "Tsmc costruirà in Texas un maxi impianto per i microchip da 22,6 miliardi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/tsmc-costruira-in-texas-un-maxi-impianto-per-i-microchip-da-226-miliardi_dfa2fba8-dc98-4d56-897b-1ad9c7a5b897.html",
+     "time": "2026-12-16T01:09:59Z"
     },
     {
-     "title": "Kallas, 'elezioni e riforme peseranno sui futuri aiuti Ue all'Anp'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/kallas-elezioni-e-riforme-peseranno-sui-futuri-aiuti-ue-allanp_4f2c4f80-1b85-4be8-a4a5-bfaed96f984d.html",
-     "time": "2026-12-15T16:54:20Z"
+     "title": "Nyt, 'Jensen Huang ha avuto relazioni con più donne straniere'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/nyt-jensen-huang-ha-avuto-relazioni-con-piu-donne-straniere_61c57010-c024-480d-b0d6-ddf2de1c1c5d.html",
+     "time": "2026-12-16T01:01:55Z"
     },
     {
-     "title": "Appalti, indagati per corruzione due assessori Friuli Venezia Giulia",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/appalti-indagati-per-corruzione-due-assessori-friuli-venezia-giulia_f7a9350d-bac8-446e-b89d-dcef5e3be662.html",
-     "time": "2026-12-15T16:52:01Z"
+     "title": "Borsa: Tokyo, apertura in ribasso (-1,35%)",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/borsa-tokyo-apertura-in-ribasso-135_4469c04a-74c7-44df-84c5-01de9f35924d.html",
+     "time": "2026-12-16T00:17:58Z"
     },
     {
-     "title": "Fs chiuderà il 2026 con un rosso di circa 350 milioni",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/fs-chiudera-il-2026-con-un-rosso-di-circa-350-milioni_c3514cb3-34ff-400e-9698-63f7a85f4f36.html",
-     "time": "2026-12-15T16:48:52Z"
+     "title": "Fmi approva terza revisione del finanziamento da 20 miliardi all'Argentina",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/fmi-approva-terza-revisione-del-finanziamento-da-20-miliardi-allargentina_4bbc0cbe-9a61-4279-a083-1e86ce850339.html",
+     "time": "2026-12-16T00:15:56Z"
     },
     {
-     "title": "Garlasco, indagato il perito De Stefano dell'appello bis su Stasi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/garlasco-indagato-il-perito-de-stefano-dellappello-bis-su-stasi_66bc9732-f410-42d1-b50a-348a809969f4.html",
-     "time": "2026-12-15T16:46:44Z"
+     "title": "Calcio, concluso il passaggio del Cagliari alla cordata americana",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/calcio-concluso-il-passaggio-del-cagliari-alla-cordata-americana_a0bf56c2-7f3d-4338-93f2-bdd2165cd059.html",
+     "time": "2026-12-16T00:03:05Z"
     },
     {
-     "title": "Borsa: Milano chiude in calo dell'1,16%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/borsa-milano-chiude-in-calo-dell116_8ee621d0-b40b-4c71-992e-0a785cb3ed08.html",
-     "time": "2026-12-15T16:40:05Z"
+     "title": "Haiti, tre soldati salvadoregni uccisi negli scontri con le gang",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/haiti-tre-soldati-salvadoregni-uccisi-negli-scontri-con-le-gang_7a5475c0-2d38-41d2-827b-bf203624ce74.html",
+     "time": "2026-12-15T23:24:29Z"
     },
     {
-     "title": "Sedicenne ucciso, resta in carcere anche Genny",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/sedicenne-ucciso-resta-in-carcere-anche-genny_33b89715-f62f-453c-ab87-e3dac9c50334.html",
-     "time": "2026-12-15T16:27:46Z"
+     "title": "Il governo Lula spiega perché non riconosce la dichiarazione finale del G20",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/il-governo-lula-spiega-perche-non-riconosce-la-dichiarazione-finale-del-g20_ef72a678-cca0-4b20-86a6-3e375026a6b5.html",
+     "time": "2026-12-15T23:12:29Z"
     },
     {
-     "title": "Maggioranza punta a chiudere sabato in commissione, domenica manovra in Aula",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/15/maggioranza-punta-a-chiudere-sabato-in-commissione-domenica-manovra-in-aula_9bf27fb1-6389-4624-8bac-2da6df39c9b1.html",
-     "time": "2026-12-15T14:57:03Z"
+     "title": "Trump, 'Putin vuole un accordo, Zelensky no perché l'Europa gli dà soldi'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/trump-putin-vuole-un-accordo-zelensky-no-perche-leuropa-gli-da-soldi_9324353d-d4d8-4525-8762-6032cc6871b4.html",
+     "time": "2026-12-15T23:05:06Z"
     }
    ]
   },
@@ -215,64 +215,64 @@
    "countries": [],
    "items": [
     {
+     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T05:53:15Z"
+    },
+    {
+     "title": "Doomsday for Doomsday: Critics pan Marvel's Avengers reunion",
+     "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T04:54:22Z"
+    },
+    {
+     "title": "G20 exposes rifts between Trump and allies on Russia",
+     "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T01:44:27Z"
+    },
+    {
+     "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+     "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T00:25:42Z"
+    },
+    {
+     "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+     "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T00:23:55Z"
+    },
+    {
      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T15:28:02Z"
+     "time": "2026-12-15T21:32:38Z"
     },
     {
-     "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-     "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T15:06:25Z"
+     "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+     "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-15T19:32:53Z"
     },
     {
-     "title": "Tesla's self-driving system approved for whole of EU",
-     "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T14:06:38Z"
+     "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+     "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-15T18:22:58Z"
     },
     {
-     "title": "Three people injured after planes clip tails at JFK airport in New York",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T12:51:18Z"
+     "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+     "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-15T18:02:43Z"
     },
     {
-     "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-     "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T11:32:52Z"
+     "title": "UN decries Haiti raids that killed nearly 300 people",
+     "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-15T17:32:27Z"
     },
     {
-     "title": "Top court asks for Air India crash report to be submitted confidentially",
-     "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T11:29:12Z"
+     "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-15T17:02:38Z"
     },
     {
-     "title": "Venezuela pardons more than 1,000 people detained over political protests",
-     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T11:21:45Z"
-    },
-    {
-     "title": "South Africa's poet laureate Wally Serote dies aged 82",
-     "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T11:19:06Z"
-    },
-    {
-     "title": "Massive search operation after mine explosion in West Bengal",
-     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T11:15:07Z"
-    },
-    {
-     "title": "US star Dionne Warwick, 86, announces retirement from performing",
-     "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T11:08:09Z"
-    },
-    {
-     "title": "Oklahoma town reels after police force quits following violent traffic stop",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T11:00:17Z"
-    },
-    {
-     "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-15T10:24:52Z"
+     "title": "Belgium confirms raids on houses linked to DR Congo president",
+     "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-15T16:49:17Z"
     }
    ]
   }
