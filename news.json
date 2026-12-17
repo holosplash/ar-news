@@ -1,6 +1,6 @@
 {
- "version": 268,
- "updated": "2026-12-16T18:50:33Z",
+ "version": 269,
+ "updated": "2026-12-17T00:51:59Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
-     "time": "2026-12-16T18:37:22Z"
+     "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+     "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
+     "time": "2026-12-17T00:40:22Z"
     },
     {
-     "title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
-     "url": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
-     "time": "2026-12-16T17:43:45Z"
+     "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+     "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
+     "time": "2026-12-17T00:12:23Z"
     },
     {
-     "title": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
-     "time": "2026-12-16T17:25:32Z"
+     "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
+     "time": "2026-12-16T23:29:23Z"
     },
     {
-     "title": "Marktbericht: Wo bleibt die Weihnachtsrally?",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-     "time": "2026-12-16T17:15:11Z"
+     "title": "FC Bayern feiert Gala gegen Barcelona",
+     "url": "https://www.sportschau.de/regional/br/br-buehl-doppelpack-fc-bayern-frauen-feiern-gala-gegen-barcelona-102.html",
+     "time": "2026-12-16T23:17:20Z"
+    },
+    {
+     "title": "UN-Soldaten bei israelischem Beschuss getötet",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+     "time": "2026-12-16T23:08:28Z"
+    },
+    {
+     "title": "Medienrechtler Hubertus Gersdorf, Uni Leipzig, zur geplanten Kündigung der Medienstaatsverträge in Sachsen-Anhalt",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1702674.html",
+     "time": "2026-12-16T22:02:18Z"
+    },
+    {
+     "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+     "time": "2026-12-16T21:37:14Z"
+    },
+    {
+     "title": "AfD und BSW wollen raus - Landtag in Sachsen-Anhalt fordert Kündigung der Medienstaatsverträge",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1702672.html",
+     "time": "2026-12-16T21:36:57Z"
+    },
+    {
+     "title": "Politikwissenschaftler Wolfgang Schröder, Uni Kassel, zur voraussichtlichen neuen SPD-Doppelspitze",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1702668.html",
+     "time": "2026-12-16T21:33:37Z"
+    },
+    {
+     "title": "Schwesig will Heil - SPD kürt Kandidaten für Parteivorsitz",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1702666.html",
+     "time": "2026-12-16T21:30:54Z"
     },
     {
      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-     "time": "2026-12-16T16:38:53Z"
+     "time": "2026-12-16T20:32:23Z"
     },
     {
-     "title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
-     "time": "2026-12-16T16:31:34Z"
-    },
-    {
-     "title": "G20-Abschlusserklärung ohne Aussagen zu Klimaschutz und Ukraine-Krieg",
-     "url": "https://www.tagesschau.de/video/video-1702442.html",
-     "time": "2026-12-16T16:22:37Z"
-    },
-    {
-     "title": "Hubertus Heil soll SPD Co-Vorsitzender werden - Moritz Rödle, ARD Berlin",
-     "url": "https://www.tagesschau.de/video/video-1702436.html",
-     "time": "2026-12-16T16:18:51Z"
-    },
-    {
-     "title": "Landtag in Sachsen-Anhalt votiert für Kündigung von Rundfunkverträgen",
-     "url": "https://www.tagesschau.de/video/video-1702434.html",
-     "time": "2026-12-16T16:17:15Z"
-    },
-    {
-     "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-     "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
-     "time": "2026-12-16T16:07:31Z"
-    },
-    {
-     "title": "Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
-     "time": "2026-12-16T16:04:23Z"
-    },
-    {
-     "title": "EU und Indien unterzeichnen Handelsabkommen",
-     "url": "https://www.tagesschau.de/video/video-1702416.html",
-     "time": "2026-12-16T15:35:37Z"
+     "title": "Handball-EM: Deutschland schlägt Niederlande und holt Gruppensieg",
+     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html",
+     "time": "2026-12-16T20:04:30Z"
     }
    ]
   },
@@ -85,8 +85,53 @@
    ],
    "items": [
     {
-     "title": "Digitaler Euro – Europas Weg zu mehr Eigenständigkeit",
-     "url": "https://www.srf.ch/news/wirtschaft/digitaler-euro-europas-weg-zu-mehr-eigenstaendigkeit",
+     "title": "National League am Mitwoch – Langnauer Festspiele in Davos – ZSC verliert erneut",
+     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mitwoch-langnauer-festspiele-in-davos-zsc-verliert-erneut",
+     "time": "2026-12-16T23:34:54Z"
+    },
+    {
+     "title": "Women's Champions League – Servette Chênois unterliegt Paris und scheidet aus",
+     "url": "https://www.srf.ch/sport/fussball/frauen-fussball/women-s-champions-league-servette-chenois-unterliegt-paris-und-scheidet-aus",
+     "time": "2026-12-16T21:55:56Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Russland und Ukraine tauschen über 1000 Gefangene aus",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-und-ukraine-tauschen-ueber-1000-gefangene-aus",
+     "time": "2026-12-16T21:54:58Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – Israels Armee beschiesst UNO-Stützpunkt auf den Golanhöhen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israels-armee-beschiesst-uno-stuetzpunkt-auf-den-golanhoehen",
+     "time": "2026-12-16T21:54:40Z"
+    },
+    {
+     "title": "UNO-Generalsekretär – Guterres zum Abschied: «Mangel an Führungsstärke» in der Welt",
+     "url": "https://www.srf.ch/news/international/uno-generalsekretaer-guterres-zum-abschied-mangel-an-fuehrungsstaerke-in-der-welt",
+     "time": "2026-12-16T21:25:05Z"
+    },
+    {
+     "title": "Hacker-Angriffe – Cyber-Chef des Bundes warnt vor automatisierten KI-Attacken",
+     "url": "https://www.srf.ch/news/wirtschaft/hacker-angriffe-cyber-chef-des-bundes-warnt-vor-automatisierten-ki-attacken",
+     "time": "2026-12-16T20:25:22Z"
+    },
+    {
+     "title": "Teures Weihnachtsgeschenk – Kontrollschild «ZH 7» geht an «Trufflepizza» für 502'000 Franken",
+     "url": "https://www.srf.ch/news/schweiz/teures-weihnachtsgeschenk-kontrollschild-zh-7-geht-an-trufflepizza-fuer-502-000-franken",
+     "time": "2026-12-16T20:03:13Z"
+    },
+    {
+     "title": "Sanierungsplan vor Gericht – Für das Spital Wetzikon geht es jetzt um alles",
+     "url": "https://www.srf.ch/news/schweiz/sanierungsplan-vor-gericht-fuer-das-spital-wetzikon-geht-es-jetzt-um-alles",
+     "time": "2026-12-16T19:54:33Z"
+    },
+    {
+     "title": "Gegen Hass und Desinformation – Wie die Internet-Initiative die Tech-Plattformen anpacken will",
+     "url": "https://www.srf.ch/news/schweiz/gegen-hass-und-desinformation-wie-die-internet-initiative-die-tech-plattformen-anpacken-will",
+     "time": "2026-12-16T19:39:45Z"
+    },
+    {
+     "title": "Digitaler Euro – Macht das neue Zahlungsmittel Europa unabhängiger von den USA?",
+     "url": "https://www.srf.ch/news/wirtschaft/digitaler-euro-macht-das-neue-zahlungsmittel-europa-unabhaengiger-von-den-usa",
      "time": "2026-12-16T18:47:17Z"
     },
     {
@@ -98,51 +143,6 @@
      "title": "Untersuchungsbericht – Wie der Bundesrat im Zollstreit den Lead an die Wirtschaft verlor",
      "url": "https://www.srf.ch/news/wirtschaft/untersuchungsbericht-wie-der-bundesrat-im-zollstreit-den-lead-an-die-wirtschaft-verlor",
      "time": "2026-12-16T18:13:25Z"
-    },
-    {
-     "title": "2:0-Sieg vs. Mamelodi Sundowns – PSG verteidigt Titel im Intercontinental Cup",
-     "url": "https://www.srf.ch/sport/fussball/internationale-ligen/2-0-sieg-vs-mamelodi-sundowns-psg-verteidigt-titel-im-intercontinental-cup",
-     "time": "2026-12-16T18:09:41Z"
-    },
-    {
-     "title": "Angehörige von Süchtigen – «Ich fragte mich oft: ‹Warum tue ich mir das an?›»",
-     "url": "https://www.srf.ch/kultur/gesellschaft-religion/angehoerige-von-suechtigen-ich-fragte-mich-oft-warum-tue-ich-mir-das-an",
-     "time": "2026-12-16T17:51:00Z"
-    },
-    {
-     "title": "EU-Debatte im Nationalrat – Trotz Redemarathon keine Erfolge für die SVP",
-     "url": "https://www.srf.ch/news/schweiz/eu-debatte-im-nationalrat-trotz-redemarathon-keine-erfolge-fuer-die-svp",
-     "time": "2026-12-16T17:48:55Z"
-    },
-    {
-     "title": "Gerichtsprozess Lenzburg AG – Fall «Presidente»: Drogenboss zu 12 Jahren Haft verurteilt",
-     "url": "https://www.srf.ch/news/schweiz/gerichtsprozess-lenzburg-ag-fall-presidente-drogenboss-zu-12-jahren-haft-verurteilt",
-     "time": "2026-12-16T17:14:11Z"
-    },
-    {
-     "title": "Wohl weiterhin 48 Teams – Alle sechs Gastgeber bei der WM 2030 dabei",
-     "url": "https://www.srf.ch/sport/fussball/fussball-allgemein/wohl-weiterhin-48-teams-alle-sechs-gastgeber-bei-der-wm-2030-dabei",
-     "time": "2026-12-16T17:12:07Z"
-    },
-    {
-     "title": "Grossbritannien – Wie soll sich die BBC in Zukunft finanzieren?",
-     "url": "https://www.srf.ch/news/international/grossbritannien-wie-soll-sich-die-bbc-in-zukunft-finanzieren",
-     "time": "2026-12-16T17:04:41Z"
-    },
-    {
-     "title": "Sanierungsplan vor Gericht – Für das Spital Wetzikon geht es jetzt um alles",
-     "url": "https://www.srf.ch/news/schweiz/sanierungsplan-vor-gericht-fuer-das-spital-wetzikon-geht-es-jetzt-um-alles",
-     "time": "2026-12-16T17:02:30Z"
-    },
-    {
-     "title": "Folge der Energiewende – Eine Mega-Batterie bei Chur stabilisiert ab März das Stromnetz",
-     "url": "https://www.srf.ch/news/dialog/folge-der-energiewende-eine-mega-batterie-bei-chur-stabilisiert-ab-maerz-das-stromnetz",
-     "time": "2026-12-16T16:53:22Z"
-    },
-    {
-     "title": "Hochansteckende Krankheit – Masern-Alarm in Basel: Spitalbesucher gesucht",
-     "url": "https://www.srf.ch/news/schweiz/hochansteckende-krankheit-masern-alarm-in-basel-spitalbesucher-gesucht",
-     "time": "2026-12-16T16:43:41Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Maraio, 130 anni di storia di Avanti! per riscoprire la grammatica della politica",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/maraio-130-anni-di-storia-di-avanti-per-riscoprire-la-grammatica-della-politica_2f275c06-aeda-4ffb-95c3-5a5601867f22.html",
-     "time": "2026-12-16T18:07:38Z"
+     "title": "Borsa: Tokyo, apertura in rialzo (+0,81%)",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_0ae60f35-1604-4e9e-840a-33cd5459305d.html",
+     "time": "2026-12-17T00:21:13Z"
     },
     {
-     "title": "Garofano, 'io e miei collaboratori abbiamo sempre lavorato onestamente'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/garofano-io-e-miei-collaboratori-abbiamo-sempre-lavorato-onestamente_7667e759-e44e-499d-851c-98e71a4d47d4.html",
-     "time": "2026-12-16T18:00:29Z"
+     "title": "L'addio di Sanchez al Consiglio europeo, applausi e foto ricordo per il leader",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/laddio-di-sanchez-al-consiglio-europeo-applausi-e-foto-ricordo-per-il-leader_b9569347-832c-484c-8bbf-934ee95a44a8.html",
+     "time": "2026-12-17T00:15:19Z"
     },
     {
-     "title": "Il prezzo del gas scende a 67,74 euro, ai minimi da agosto scorso",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/il-prezzo-del-gas-scende-a-6774-euro-ai-minimi-da-agosto-scorso_c24cdc7a-fe12-4186-905a-07ecfcc153c0.html",
-     "time": "2026-12-16T17:34:59Z"
+     "title": "Trump: 'Giorno bellissimo per Russia e Ucraina con lo scambio di prigionieri'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri_360c9ed3-6cbb-409a-8f5e-0a2ff626dcc4.html",
+     "time": "2026-12-17T00:12:32Z"
     },
     {
-     "title": "'Zelensky interverrà di persona in tarda serata al Vertice Ue a Bruxelles'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/zelensky-interverra-di-persona-in-tarda-serata-al-vertice-ue-a-bruxelles_12e7e607-374e-4898-ada5-63bcd404a831.html",
-     "time": "2026-12-16T17:31:30Z"
+     "title": "Zelensky: 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_bf89c2d8-6c96-40e1-a820-91298814bcba.html",
+     "time": "2026-12-16T23:53:50Z"
     },
     {
-     "title": "'Diffamarono Silvio Berlusconi', condannata la Rai e Sigfrido Ranucci",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/diffamarono-silvio-berlusconi-condannata-la-rai-e-sigfrido-ranucci_ba8eddd8-2d23-4364-a1bc-410f75decf57.html",
-     "time": "2026-12-16T17:23:57Z"
+     "title": "Costa, 'al G20 nessuno ha difeso la Russia, nessuno'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/costa-al-g20-nessuno-ha-difeso-la-russia-nessuno_4fb119d4-3f1a-4887-8fb6-0b66832c54a3.html",
+     "time": "2026-12-16T23:11:09Z"
     },
     {
-     "title": "Il 15% di Armani a L'Oreal, Essilux ed eredi, 'in linea con visione del fondatore'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_bb77ca22-8a54-4f31-987e-98be65e86835.html",
-     "time": "2026-12-16T17:11:14Z"
+     "title": "Von der Leyen, 'tregua natalizia a Kiev sia l'inizio di pace duratura'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/von-der-leyen-tregua-natalizia-a-kiev-sia-linizio-di-pace-duratura_56ccdf3e-0b8c-4fb8-8db0-748d5fc7da6c.html",
+     "time": "2026-12-16T23:04:48Z"
     },
     {
-     "title": "Lo spread tra Btp e Bund chiude in rialzo a 013 punti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/lo-spread-tra-btp-e-bund-chiude-in-rialzo-a-013-punti_b3ede8f7-a8a8-46e8-adb8-ac64b9720aa8.html",
-     "time": "2026-12-16T17:09:59Z"
+     "title": "Zelensky, 'con i leader Ue coordinati i prossimi passi, restiamo uniti'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/zelensky-con-i-leader-ue-coordinati-i-prossimi-passi-restiamo-uniti_8aa4f68c-8206-44e0-bce5-92d16a0b4e7b.html",
+     "time": "2026-12-16T23:03:57Z"
     },
     {
-     "title": "Borsa: l'Europa chiude in calo tra banche centrali e timori per l'Ia",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/borsa-leuropa-chiude-in-calo-tra-banche-centrali-e-timori-per-lia_1de0df3c-5e04-402a-bf86-cf127b51b5af.html",
-     "time": "2026-12-16T16:54:14Z"
+     "title": "Vertice Ue, 'stretta sui visti ai russi e stop all'ingresso dei combattenti'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/vertice-ue-stretta-sui-visti-ai-russi-e-stop-allingresso-dei-combattenti_3b803e4b-49f9-47e0-b88b-9512aaae0b63.html",
+     "time": "2026-12-16T22:27:41Z"
     },
     {
-     "title": "Borsa: Milano chiude in calo dello 0,87%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/borsa-milano-chiude-in-calo-dello-087_d8e8fbb3-d6fc-46c6-89bf-bd72e1e99651.html",
-     "time": "2026-12-16T16:42:42Z"
+     "title": "Costa, 'l'Ue sarà al fianco dell'Ucraina per tutto il tempo necessario'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/costa-lue-sara-al-fianco-dellucraina-per-tutto-il-tempo-necessario_1dc6ec0a-b6f0-4e2f-98e8-eea4a8cf2d2d.html",
+     "time": "2026-12-16T22:25:10Z"
     },
     {
-     "title": "Herzog al Papa, 'condanno atti di violenza contro luoghi cristiani in Terra Santa'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/herzog-al-papa-condanno-atti-di-violenza-contro-luoghi-cristiani-in-terra-santa_8a4d7ac6-30cf-4827-a5a7-08655008b7ad.html",
-     "time": "2026-12-16T16:41:40Z"
+     "title": "I leader Ue nominano de Cos prossimo presidente della Bce",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/i-leader-ue-nominano-de-cos-prossimo-presidente-della-bce_7060fd79-3ea3-48e8-b846-7b6b0d4572cf.html",
+     "time": "2026-12-16T21:55:13Z"
     }
    ]
   },
@@ -215,14 +215,44 @@
    "countries": [],
    "items": [
     {
+     "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+     "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T00:30:57Z"
+    },
+    {
+     "title": "Latvian security guard jailed for spying for Russia",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T22:15:30Z"
+    },
+    {
+     "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T21:50:42Z"
+    },
+    {
+     "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+     "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T21:30:21Z"
+    },
+    {
+     "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+     "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T21:19:43Z"
+    },
+    {
+     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T20:46:34Z"
+    },
+    {
+     "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+     "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-16T19:26:16Z"
+    },
+    {
      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-16T18:10:29Z"
-    },
-    {
-     "title": "Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T18:08:21Z"
     },
     {
      "title": "Florida couple charged after pet raccoon kills baby at nursery",
@@ -235,11 +265,6 @@
      "time": "2026-12-16T17:45:34Z"
     },
     {
-     "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-     "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T16:54:50Z"
-    },
-    {
      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-16T16:02:12Z"
@@ -248,31 +273,6 @@
      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-16T15:46:04Z"
-    },
-    {
-     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T14:22:58Z"
-    },
-    {
-     "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-     "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T14:21:56Z"
-    },
-    {
-     "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-     "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T13:27:46Z"
-    },
-    {
-     "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-     "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T11:44:47Z"
-    },
-    {
-     "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T10:02:36Z"
     }
    ]
   }
