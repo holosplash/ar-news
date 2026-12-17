@@ -1,6 +1,6 @@
 {
- "version": 269,
- "updated": "2026-12-17T00:51:59Z",
+ "version": 270,
+ "updated": "2026-12-17T07:04:51Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
+     "title": "Installation \"Diagnosis\", Schlangenmensch, Banksy \"The Office Party\"",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10632.html",
+     "time": "2026-12-17T06:59:36Z"
+    },
+    {
+     "title": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+     "time": "2026-12-17T06:47:59Z"
+    },
+    {
+     "title": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html",
+     "time": "2026-12-17T06:41:35Z"
+    },
+    {
+     "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+     "time": "2026-12-17T06:39:32Z"
+    },
+    {
+     "title": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
+     "time": "2026-12-17T05:58:00Z"
+    },
+    {
+     "title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+     "url": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+     "time": "2026-12-17T05:35:21Z"
+    },
+    {
+     "title": "Missbrauch von Kassenleistungen: Teure Geschenke",
+     "url": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
+     "time": "2026-12-17T05:00:47Z"
+    },
+    {
+     "title": "Hells Angels und Neonazis: Verfassungsschutz warnt vor Bedrohungspotenzial",
+     "url": "https://www.tagesschau.de/investigativ/monitor/organisierte-kriminalitaet-hells-angels-neonazis-100.html",
+     "time": "2026-12-17T05:00:38Z"
+    },
+    {
+     "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
+     "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
+     "time": "2026-12-17T05:00:28Z"
+    },
+    {
+     "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
+     "time": "2026-12-17T04:41:32Z"
+    },
+    {
+     "title": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
+     "time": "2026-12-17T04:05:54Z"
+    },
+    {
      "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
      "url": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
      "time": "2026-12-17T00:40:22Z"
-    },
-    {
-     "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
-     "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html",
-     "time": "2026-12-17T00:12:23Z"
-    },
-    {
-     "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
-     "time": "2026-12-16T23:29:23Z"
-    },
-    {
-     "title": "FC Bayern feiert Gala gegen Barcelona",
-     "url": "https://www.sportschau.de/regional/br/br-buehl-doppelpack-fc-bayern-frauen-feiern-gala-gegen-barcelona-102.html",
-     "time": "2026-12-16T23:17:20Z"
-    },
-    {
-     "title": "UN-Soldaten bei israelischem Beschuss getötet",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
-     "time": "2026-12-16T23:08:28Z"
-    },
-    {
-     "title": "Medienrechtler Hubertus Gersdorf, Uni Leipzig, zur geplanten Kündigung der Medienstaatsverträge in Sachsen-Anhalt",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1702674.html",
-     "time": "2026-12-16T22:02:18Z"
-    },
-    {
-     "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
-     "time": "2026-12-16T21:37:14Z"
-    },
-    {
-     "title": "AfD und BSW wollen raus - Landtag in Sachsen-Anhalt fordert Kündigung der Medienstaatsverträge",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1702672.html",
-     "time": "2026-12-16T21:36:57Z"
-    },
-    {
-     "title": "Politikwissenschaftler Wolfgang Schröder, Uni Kassel, zur voraussichtlichen neuen SPD-Doppelspitze",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1702668.html",
-     "time": "2026-12-16T21:33:37Z"
-    },
-    {
-     "title": "Schwesig will Heil - SPD kürt Kandidaten für Parteivorsitz",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1702666.html",
-     "time": "2026-12-16T21:30:54Z"
-    },
-    {
-     "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-     "time": "2026-12-16T20:32:23Z"
-    },
-    {
-     "title": "Handball-EM: Deutschland schlägt Niederlande und holt Gruppensieg",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html",
-     "time": "2026-12-16T20:04:30Z"
     }
    ]
   },
@@ -85,8 +85,53 @@
    ],
    "items": [
     {
-     "title": "National League am Mitwoch – Langnauer Festspiele in Davos – ZSC verliert erneut",
-     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mitwoch-langnauer-festspiele-in-davos-zsc-verliert-erneut",
+     "title": "US-Skikonzern auf Talfahrt – Zieht ehemaliger Disney-Chef Schweizer Skigebieten den Stecker?",
+     "url": "https://www.srf.ch/news/wirtschaft/us-skikonzern-auf-talfahrt-zieht-ehemaliger-disney-chef-schweizer-skigebieten-den-stecker",
+     "time": "2026-12-17T06:58:39Z"
+    },
+    {
+     "title": "Epstein-Files – Warum Trumps Veto gegen das Epstein-Gesetz politisch brisant ist",
+     "url": "https://www.srf.ch/news/international/usa/epstein-files-warum-trumps-veto-gegen-das-epstein-gesetz-politisch-brisant-ist",
+     "time": "2026-12-17T06:57:11Z"
+    },
+    {
+     "title": "Wenn Kinder Angehörige pflegen – «Mein Ziel ist, dass es andere Young Carers besser haben als ich»",
+     "url": "https://www.srf.ch/sendungen/unterhaltungssendungen/wenn-kinder-angehoerige-pflegen-mein-ziel-ist-dass-es-andere-young-carers-besser-haben-als-ich",
+     "time": "2026-12-17T05:57:27Z"
+    },
+    {
+     "title": "Europäische Zentralbank – Spanier Hernández de Cos wird neuer EZB-Präsident",
+     "url": "https://www.srf.ch/news/wirtschaft/europaeische-zentralbank-spanier-hernandez-de-cos-wird-neuer-ezb-praesident",
+     "time": "2026-12-17T05:47:26Z"
+    },
+    {
+     "title": "Epstein-Files – Trump legt Veto gegen Gesetz zur Epstein-Aufarbeitung ein",
+     "url": "https://www.srf.ch/news/international/epstein-files-trump-legt-veto-gegen-gesetz-zur-epstein-aufarbeitung-ein",
+     "time": "2026-12-17T05:38:47Z"
+    },
+    {
+     "title": "Kosten beim Eigenheim – Vorsicht beim Hauskauf: Die Tücken der Grundstückgewinnsteuer",
+     "url": "https://www.srf.ch/news/schweiz/kosten-beim-eigenheim-vorsicht-beim-hauskauf-die-tuecken-der-grundstueckgewinnsteuer",
+     "time": "2026-12-17T05:24:18Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Selenski: Trump steht auf Russlands Seite",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-trump-steht-auf-russlands-seite",
+     "time": "2026-12-17T04:55:52Z"
+    },
+    {
+     "title": "Nachfolge von António Guterres – Die UNO droht führungslos ins neue Jahr zu taumeln",
+     "url": "https://www.srf.ch/news/international/nachfolge-von-antonio-guterres-die-uno-droht-fuehrungslos-ins-neue-jahr-zu-taumeln",
+     "time": "2026-12-17T04:53:59Z"
+    },
+    {
+     "title": "Schottland – Was die Energiewende für die Arbeiter von Aberdeen bedeutet",
+     "url": "https://www.srf.ch/news/international/schottland-was-die-energiewende-fuer-die-arbeiter-von-aberdeen-bedeutet",
+     "time": "2026-12-17T01:16:20Z"
+    },
+    {
+     "title": "National League am Mittwoch – Langnauer Festspiele in Davos – ZSC verliert erneut",
+     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-langnauer-festspiele-in-davos-zsc-verliert-erneut",
      "time": "2026-12-16T23:34:54Z"
     },
     {
@@ -95,54 +140,9 @@
      "time": "2026-12-16T21:55:56Z"
     },
     {
-     "title": "Krieg in der Ukraine – Russland und Ukraine tauschen über 1000 Gefangene aus",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russland-und-ukraine-tauschen-ueber-1000-gefangene-aus",
-     "time": "2026-12-16T21:54:58Z"
-    },
-    {
      "title": "Krieg im Nahen Osten – Israels Armee beschiesst UNO-Stützpunkt auf den Golanhöhen",
      "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israels-armee-beschiesst-uno-stuetzpunkt-auf-den-golanhoehen",
      "time": "2026-12-16T21:54:40Z"
-    },
-    {
-     "title": "UNO-Generalsekretär – Guterres zum Abschied: «Mangel an Führungsstärke» in der Welt",
-     "url": "https://www.srf.ch/news/international/uno-generalsekretaer-guterres-zum-abschied-mangel-an-fuehrungsstaerke-in-der-welt",
-     "time": "2026-12-16T21:25:05Z"
-    },
-    {
-     "title": "Hacker-Angriffe – Cyber-Chef des Bundes warnt vor automatisierten KI-Attacken",
-     "url": "https://www.srf.ch/news/wirtschaft/hacker-angriffe-cyber-chef-des-bundes-warnt-vor-automatisierten-ki-attacken",
-     "time": "2026-12-16T20:25:22Z"
-    },
-    {
-     "title": "Teures Weihnachtsgeschenk – Kontrollschild «ZH 7» geht an «Trufflepizza» für 502'000 Franken",
-     "url": "https://www.srf.ch/news/schweiz/teures-weihnachtsgeschenk-kontrollschild-zh-7-geht-an-trufflepizza-fuer-502-000-franken",
-     "time": "2026-12-16T20:03:13Z"
-    },
-    {
-     "title": "Sanierungsplan vor Gericht – Für das Spital Wetzikon geht es jetzt um alles",
-     "url": "https://www.srf.ch/news/schweiz/sanierungsplan-vor-gericht-fuer-das-spital-wetzikon-geht-es-jetzt-um-alles",
-     "time": "2026-12-16T19:54:33Z"
-    },
-    {
-     "title": "Gegen Hass und Desinformation – Wie die Internet-Initiative die Tech-Plattformen anpacken will",
-     "url": "https://www.srf.ch/news/schweiz/gegen-hass-und-desinformation-wie-die-internet-initiative-die-tech-plattformen-anpacken-will",
-     "time": "2026-12-16T19:39:45Z"
-    },
-    {
-     "title": "Digitaler Euro – Macht das neue Zahlungsmittel Europa unabhängiger von den USA?",
-     "url": "https://www.srf.ch/news/wirtschaft/digitaler-euro-macht-das-neue-zahlungsmittel-europa-unabhaengiger-von-den-usa",
-     "time": "2026-12-16T18:47:17Z"
-    },
-    {
-     "title": "Nationalrat vs. Ständerat – Bilaterale III: Der Kampf ums Ständemehr spitzt sich zu",
-     "url": "https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu",
-     "time": "2026-12-16T18:25:01Z"
-    },
-    {
-     "title": "Untersuchungsbericht – Wie der Bundesrat im Zollstreit den Lead an die Wirtschaft verlor",
-     "url": "https://www.srf.ch/news/wirtschaft/untersuchungsbericht-wie-der-bundesrat-im-zollstreit-den-lead-an-die-wirtschaft-verlor",
-     "time": "2026-12-16T18:13:25Z"
     }
    ]
   },
@@ -156,6 +156,11 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Trump pone il veto alla legge per la trasparenza nel caso Epstein",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein_14b574ff-eda9-4f6f-80af-4c0006d3cfd8.html",
+     "time": "2026-12-17T05:46:49Z"
+    },
     {
      "title": "Borsa: Tokyo, apertura in rialzo (+0,81%)",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/borsa-tokyo-apertura-in-rialzo-081_0ae60f35-1604-4e9e-840a-33cd5459305d.html",
@@ -200,11 +205,6 @@
      "title": "Costa, 'l'Ue sarà al fianco dell'Ucraina per tutto il tempo necessario'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/costa-lue-sara-al-fianco-dellucraina-per-tutto-il-tempo-necessario_1dc6ec0a-b6f0-4e2f-98e8-eea4a8cf2d2d.html",
      "time": "2026-12-16T22:25:10Z"
-    },
-    {
-     "title": "I leader Ue nominano de Cos prossimo presidente della Bce",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/16/i-leader-ue-nominano-de-cos-prossimo-presidente-della-bce_7060fd79-3ea3-48e8-b846-7b6b0d4572cf.html",
-     "time": "2026-12-16T21:55:13Z"
     }
    ]
   },
@@ -214,6 +214,41 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "Trump vetoes Epstein files bill minutes before deadline",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T06:10:50Z"
+    },
+    {
+     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T04:43:02Z"
+    },
+    {
+     "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+     "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T02:00:49Z"
+    },
+    {
+     "title": "Two catchy songs, one familiar tune and a $10m dispute",
+     "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T01:51:07Z"
+    },
+    {
+     "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+     "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T01:42:43Z"
+    },
+    {
+     "title": "Young Africans hired to play video games for Chinese players",
+     "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T01:28:36Z"
+    },
+    {
+     "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+     "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T00:59:09Z"
+    },
     {
      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
@@ -238,41 +273,6 @@
      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-16T21:19:43Z"
-    },
-    {
-     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T20:46:34Z"
-    },
-    {
-     "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-     "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T19:26:16Z"
-    },
-    {
-     "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-     "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T18:10:29Z"
-    },
-    {
-     "title": "Florida couple charged after pet raccoon kills baby at nursery",
-     "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T17:46:06Z"
-    },
-    {
-     "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-     "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T17:45:34Z"
-    },
-    {
-     "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-     "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T16:02:12Z"
-    },
-    {
-     "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-     "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-16T15:46:04Z"
     }
    ]
   }
