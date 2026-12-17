@@ -1,6 +1,6 @@
 {
- "version": 272,
- "updated": "2026-12-17T19:14:55Z",
+ "version": 273,
+ "updated": "2026-12-17T23:00:34Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,6 +15,56 @@
    ],
    "items": [
     {
+     "title": "Conference League: Freiburg schlägt Kauno Zalgiris nach Torwart-Schock",
+     "url": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html",
+     "time": "2026-12-17T22:36:08Z"
+    },
+    {
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13054.html",
+     "time": "2026-12-17T21:52:41Z"
+    },
+    {
+     "title": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
+     "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
+     "time": "2026-12-17T21:27:17Z"
+    },
+    {
+     "title": "Mecklenburg-Vorpommern: Untersuchungsausschuss gegen AfD",
+     "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/koalition-in-mv-beschliesst-untersuchungs-ausschuss-gegen-die-afd,untersuchungsausschuss-126.html",
+     "time": "2026-12-17T19:55:59Z"
+    },
+    {
+     "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
+     "url": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
+     "time": "2026-12-17T19:22:08Z"
+    },
+    {
+     "title": "Ex-Verkehrminister Scheuer wegen Falschaussage verurteilt",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703266.html",
+     "time": "2026-12-17T19:19:43Z"
+    },
+    {
+     "title": "Bundestag stärkt Schutz von Mietern",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703264.html",
+     "time": "2026-12-17T19:19:09Z"
+    },
+    {
+     "title": "EZB erhöht Leitzins auf 2,75 Prozent",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703270.html",
+     "time": "2026-12-17T19:18:40Z"
+    },
+    {
+     "title": "Vorschlag für die neue SPD-Doppelspitze steht: Schwesig und Heil treten zusammen an",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703268.html",
+     "time": "2026-12-17T19:18:35Z"
+    },
+    {
+     "title": "tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82714.html",
+     "time": "2026-12-17T19:17:44Z"
+    },
+    {
      "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
      "time": "2026-12-17T18:31:39Z"
@@ -23,56 +73,6 @@
      "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
      "time": "2026-12-17T18:30:17Z"
-    },
-    {
-     "title": "Hopp gibt Anteile an der TSG Hoffenheim zurück",
-     "url": "https://www.sportschau.de/regional/swr/swr-dietmar-hopp-gibt-seine-anteile-an-der-tsg-hoffenheim-zurueck-100.html",
-     "time": "2026-12-17T17:57:21Z"
-    },
-    {
-     "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
-     "url": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
-     "time": "2026-12-17T17:52:20Z"
-    },
-    {
-     "title": "Waffenlager in Garage: Haft für mutmaßlichen Reichsbürger",
-     "url": "https://www.tagesschau.de/inland/regional/hessen/hr-marburg-haftstrafe-fuer-reichsbuerger-wegen-illegaler-waffen-100.html",
-     "time": "2026-12-17T17:48:07Z"
-    },
-    {
-     "title": "Marktbericht: DAX auf Erholungskurs",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-     "time": "2026-12-17T17:11:04Z"
-    },
-    {
-     "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
-     "time": "2026-12-17T16:56:20Z"
-    },
-    {
-     "title": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-     "url": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
-     "time": "2026-12-17T16:34:16Z"
-    },
-    {
-     "title": "\"Krachende Niederlage\", Sandra Ratzow, ARD Washington, zur möglichen Überstimmung von Trumps Veto im Fall Epstein",
-     "url": "https://www.tagesschau.de/video/video-1703086.html",
-     "time": "2026-12-17T16:17:57Z"
-    },
-    {
-     "title": "Schwesig und Heil treten bei Wahl für SPD-Parteispitze an",
-     "url": "https://www.tagesschau.de/video/video-1703076.html",
-     "time": "2026-12-17T16:14:58Z"
-    },
-    {
-     "title": "EU-Strafzahlungen für TikTok",
-     "url": "https://www.tagesschau.de/video/video-1703080.html",
-     "time": "2026-12-17T16:14:54Z"
-    },
-    {
-     "title": "Havelland-Kliniken: Zwölf Jahre Haft für Kinderarzt wegen Missbrauchs",
-     "url": "https://www.tagesschau.de/inland/regional/brandenburg/kinderarzt-missbrauchsprozess-urteil-100.html",
-     "time": "2026-12-17T16:02:57Z"
     }
    ]
   },
@@ -85,9 +85,34 @@
    ],
    "items": [
     {
-     "title": "USA – US-Kongress überstimmt Trumps Veto bei Epstein-Gesetz",
-     "url": "https://www.srf.ch/news/international/usa-us-kongress-ueberstimmt-trumps-veto-bei-epstein-gesetz",
-     "time": "2026-12-17T19:11:56Z"
+     "title": "Conference League – Auch dank Goalie-Flop: Lugano siegt und steht im Achtelfinal",
+     "url": "https://www.srf.ch/sport/fussball/conference-league/conference-league-auch-dank-goalie-flop-lugano-siegt-und-steht-im-achtelfinal",
+     "time": "2026-12-17T22:49:14Z"
+    },
+    {
+     "title": "5. Niederlage im 6. Spiel – 1:4 in Sofia: Thuns Europacup-Reise endet bei ZSKA",
+     "url": "https://www.srf.ch/sport/fussball/conference-league/5-niederlage-im-6-spiel-1-4-in-sofia-thuns-europacup-reise-endet-bei-zska",
+     "time": "2026-12-17T22:13:32Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – Nepal verlangt Aufklärung zum Tod von UNO-Friedenssoldaten",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-nepal-verlangt-aufklaerung-zum-tod-von-uno-friedenssoldaten",
+     "time": "2026-12-17T21:48:10Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Mindestens acht Tote bei russischen Angriffen",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-mindestens-acht-tote-bei-russischen-angriffen",
+     "time": "2026-12-17T21:47:53Z"
+    },
+    {
+     "title": "Niederlage für Trump – US-Kongress überstimmt Präsidenten-Veto bei Epstein-Gesetz",
+     "url": "https://www.srf.ch/news/international/niederlage-fuer-trump-us-kongress-ueberstimmt-praesidenten-veto-bei-epstein-gesetz",
+     "time": "2026-12-17T20:05:03Z"
+    },
+    {
+     "title": "Anhörung zur Nvidia-Affäre – Trumps Handelsminister gerät unter Druck",
+     "url": "https://www.srf.ch/news/international/anhoerung-zur-nvidia-affaere-trumps-handelsminister-geraet-unter-druck",
+     "time": "2026-12-17T20:04:17Z"
     },
     {
      "title": "«Hope for Britain» – Neuanfang für Grossbritannien: Was taugt Burnhams 10-Jahres-Plan?",
@@ -98,11 +123,6 @@
      "title": "Barrierefreie Abstimmungen – Abstimmungsschablone für Blinde wird 2027 schweizweit eingeführt",
      "url": "https://www.srf.ch/news/schweiz/barrierefreie-abstimmungen-abstimmungsschablone-fuer-blinde-wird-2027-schweizweit-eingefuehrt",
      "time": "2026-12-17T18:28:19Z"
-    },
-    {
-     "title": "Junge Speed-Hoffnungsträgerin – Grob: «Wie ein Wechsel in eine andere Liga»",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/junge-speed-hoffnungstraegerin-grob-wie-ein-wechsel-in-eine-andere-liga",
-     "time": "2026-12-17T17:44:02Z"
     },
     {
      "title": "Italiens Megafabrik am Ende – Taranto atmet auf – doch ohne die Stahlfabrik fehlt die Arbeit",
@@ -123,26 +143,6 @@
      "title": "Keine Nachzählung in Freiburg – Vereidigung der Freiburger Regierung steht nichts mehr im Weg",
      "url": "https://www.srf.ch/news/schweiz/keine-nachzaehlung-in-freiburg-vereidigung-der-freiburger-regierung-steht-nichts-mehr-im-weg",
      "time": "2026-12-17T16:48:20Z"
-    },
-    {
-     "title": "Machtkampf auf den Philippinen – Vizepräsidentin Sara Duterte des Amtes enthoben",
-     "url": "https://www.srf.ch/news/international/machtkampf-auf-den-philippinen-vizepraesidentin-sara-duterte-des-amtes-enthoben",
-     "time": "2026-12-17T16:45:52Z"
-    },
-    {
-     "title": "Tötungsdelikt – Frau stirbt nach Schüssen in Walterswil SO – Mann festgenommen",
-     "url": "https://www.srf.ch/news/schweiz/toetungsdelikt-frau-stirbt-nach-schuessen-in-walterswil-so-mann-festgenommen",
-     "time": "2026-12-17T16:43:52Z"
-    },
-    {
-     "title": "Gefälschte Banksy-Streetart – Banksy-Fälschungen: Warum der Betrug so gut funktioniert",
-     "url": "https://www.srf.ch/kultur/kunst/gefaelschte-banksy-streetart-banksy-faelschungen-warum-der-betrug-so-gut-funktioniert",
-     "time": "2026-12-17T16:28:47Z"
-    },
-    {
-     "title": "Gerichtsprozess Lenzburg AG – Fall «Presidente»: Drogenboss zu 12 Jahren Haft verurteilt",
-     "url": "https://www.srf.ch/news/schweiz/gerichtsprozess-lenzburg-ag-fall-presidente-drogenboss-zu-12-jahren-haft-verurteilt",
-     "time": "2026-12-17T16:00:19Z"
     }
    ]
   },
@@ -157,49 +157,54 @@
    ],
    "items": [
     {
-     "title": "Rally Wall Street, Dj +2,05%, Nasdaq +3,93%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/rally-wall-street-dj-205-nasdaq-393_cd598d58-c411-457b-883a-58f720a05666.html",
-     "time": "2026-12-17T18:33:46Z"
+     "title": "I 27 Ue rinviano l'intesa su auto e 'Made in Europe', domani si torna al tavolo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-domani-si-torna-al-tavolo_64957d3e-2872-46f7-8d6a-7998bf9c89cf.html",
+     "time": "2026-12-17T20:45:00Z"
     },
     {
-     "title": "Rixi, Fs non è un'azienda privata, opera Terzo Valico ora slitta al 2030",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/rixi-fs-non-e-unazienda-privata-opera-terzo-valico-ora-slitta-al-2030_5ba2c772-ee3f-4596-b29d-28e4e270c5cf.html",
-     "time": "2026-12-17T18:31:29Z"
+     "title": "Trump, non ho nulla da nascondere, Epstein non era un mio amico",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/trump-non-ho-nulla-da-nascondere-epstein-non-era-un-mio-amico_48b75981-8c08-473d-b938-e587903e950a.html",
+     "time": "2026-12-17T20:01:06Z"
     },
     {
-     "title": "P.Chigi, obiettivo closing con Arvedi per l'ex Ilva entro luglio",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/p.chigi-obiettivo-closing-con-arvedi-per-lex-ilva-entro-luglio_e9b2498b-060c-4b9f-b110-1b0462cc3c1e.html",
-     "time": "2026-12-17T18:18:05Z"
+     "title": "Depositato emendamento idroelettrico, contratti più brevi e più fondi alle Regioni",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/depositato-emendamento-idroelettrico-contratti-piu-brevi-e-piu-fondi-alle-regioni_072bd437-cfeb-49cf-a769-5bd5d6fdd436.html",
+     "time": "2026-12-17T19:57:39Z"
     },
     {
-     "title": "Ex Ilva, ipotesi tavolo al ministero del Lavoro il 22 dicembre",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/ex-ilva-ipotesi-tavolo-al-ministero-del-lavoro-il-22-dicembre_286914a6-85c6-43d4-b7f5-3a6c62bff3eb.html",
-     "time": "2026-12-17T17:58:06Z"
+     "title": "Manovra, cambia la exit tax, soglia a 2 milioni e stretta sui paradisi fiscali",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/manovra-cambia-la-exit-tax-soglia-a-2-milioni-e-stretta-sui-paradisi-fiscali_2a610d5d-f560-44b9-9a5b-1bfb0012ea6d.html",
+     "time": "2026-12-17T19:56:49Z"
     },
     {
-     "title": "Il gas sale ancora e si porta a 70 euro sulla piazza Ttf di Amsterdam",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/il-gas-sale-ancora-e-si-porta-a-70-euro-sulla-piazza-ttf-di-amsterdam_a7513a79-eb57-4fb8-8318-82007db26544.html",
-     "time": "2026-12-17T17:44:45Z"
+     "title": "Manovra, verso l'esenzione dell'Irpef del 30% per gli under 30 al primo posto fisso",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/manovra-verso-lesenzione-dellirpef-del-30-per-gli-under-30-al-primo-posto_06247694-8df2-405b-bac5-464a042c280b.html",
+     "time": "2026-12-17T19:55:27Z"
     },
     {
-     "title": "Stellantis, 'speculazioni di mercato, nessun aumento di capitale'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/stellantis-speculazioni-di-mercato-nessun-aumento-di-capitale_84403794-6125-4241-922f-54130fe37146.html",
-     "time": "2026-12-17T17:43:03Z"
+     "title": "Manovra, verso assegno per vittime di errori giudiziari con oltre 3 anni di carcere",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/manovra-verso-assegno-per-vittime-di-errori-giudiziari-con-oltre-3-anni_bbf7061a-7e26-47cc-a719-b903b5cafd2f.html",
+     "time": "2026-12-17T19:53:09Z"
     },
     {
-     "title": "Borsa: Milano regina d'Europa (+2,04%), brillano Technoprobe ed Stm",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/borsa-milano-regina-deuropa-204-brillano-technoprobe-ed-stm_561f4aa0-ecc3-4824-9142-841b589bbe2b.html",
-     "time": "2026-12-17T17:40:49Z"
+     "title": "Governo, da 2030 fondo per le pensioni delle Forze dell'ordine,18,4 miliardi in 34 anni",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/governo-da-2030-fondo-per-le-pensioni-delle-forze-dellordine184-miliardi-in-34-anni_11211b50-1ff7-4185-9e84-01ca69bd5dd8.html",
+     "time": "2026-12-17T19:52:22Z"
     },
     {
-     "title": "Trump chiede al Congresso di approvare carta diritti per le vittime di Epstein",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/trump-chiede-al-congresso-di-approvare-carta-diritti-per-le-vittime-di-epstein_e207173b-39ab-44ab-acb6-720346d553c8.html",
-     "time": "2026-12-17T17:29:50Z"
+     "title": "Via libera anche al Senato, il Congresso supera il veto di Trump su Epstein",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump-su-epstein_43b8c2f4-b2bd-4fcc-b572-6f7593e0367d.html",
+     "time": "2026-12-17T19:45:57Z"
     },
     {
-     "title": "Von der Leyen, 'nuovi aiuti dall'Ue, Belgrado rilanci percorso di adesione'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/von-der-leyen-nuovi-aiuti-dallue-belgrado-rilanci-percorso-di-adesione_6462e44e-27e4-424c-957c-864525fae9d7.html",
-     "time": "2026-12-17T17:27:32Z"
+     "title": "Eisenkot sente Meloni, 'grazie per il sostegno contro le sanzioni ad Israele'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/eisenkot-sente-meloni-grazie-per-il-sostegno-contro-le-sanzioni-ad-israele_199bb560-525d-4030-a739-d7fb74a7055a.html",
+     "time": "2026-12-17T19:34:54Z"
+    },
+    {
+     "title": "Blanche annuncia battaglia dopo il veto superato, contesteremo in tribunale",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/blanche-annuncia-battaglia-dopo-il-veto-superato-contesteremo-in-tribunale_ced6d601-fec7-4c16-a383-ab197ded5b28.html",
+     "time": "2026-12-17T19:18:05Z"
     }
    ]
   },
@@ -210,9 +215,24 @@
    "countries": [],
    "items": [
     {
-     "title": "Key moments: Lutnick grilled in Senate over Nvidia chips",
-     "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T18:36:14Z"
+     "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T22:21:37Z"
+    },
+    {
+     "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T22:13:02Z"
+    },
+    {
+     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T21:20:29Z"
+    },
+    {
+     "title": "At least 13 killed by mudslide in Peruvian Andes",
+     "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T20:51:07Z"
     },
     {
      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -253,21 +273,6 @@
      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-17T14:03:48Z"
-    },
-    {
-     "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-     "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T13:52:29Z"
-    },
-    {
-     "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T12:55:51Z"
-    },
-    {
-     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T11:20:14Z"
     }
    ]
   }
