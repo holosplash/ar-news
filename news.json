@@ -1,6 +1,6 @@
 {
- "version": 277,
- "updated": "2026-12-18T19:39:27Z",
+ "version": 278,
+ "updated": "2026-12-18T23:33:18Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,6 +15,46 @@
    ],
    "items": [
     {
+     "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
+     "time": "2026-12-18T23:02:23Z"
+    },
+    {
+     "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703936.html",
+     "time": "2026-12-18T21:39:05Z"
+    },
+    {
+     "title": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703928.html",
+     "time": "2026-12-18T21:34:17Z"
+    },
+    {
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13046.html",
+     "time": "2026-12-18T21:33:35Z"
+    },
+    {
+     "title": "2:0-Heimsieg: Die Bayern finden gegen Bremen zurück in die Spur",
+     "url": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
+     "time": "2026-12-18T21:22:47Z"
+    },
+    {
+     "title": "Die Meinung von Kolja Schwartz, SWR, über die Abstimmung des Bundesrats für die Prüfung eines AfD-Verbotverfahrens",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703922.html",
+     "time": "2026-12-18T21:20:53Z"
+    },
+    {
+     "title": "Peter Tschentscher, SPD/Erster Bürgermeister Hamburg, zur möglichen Prüfung eines AfD-Verbotsverfahren",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703924.html",
+     "time": "2026-12-18T21:19:43Z"
+    },
+    {
+     "title": "Bundesrat will AfD-Verbot prüfen lassen",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703910.html",
+     "time": "2026-12-18T21:11:37Z"
+    },
+    {
      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
      "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
      "time": "2026-12-18T19:25:47Z"
@@ -25,54 +65,14 @@
      "time": "2026-12-18T19:20:35Z"
     },
     {
-     "title": "DFB beschließt Reform der Regionalliga",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703864.html",
-     "time": "2026-12-18T19:18:59Z"
-    },
-    {
-     "title": "Die Linke schlägt Seda Basay-Yildiz als Bundespräsidentin vor",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703858.html",
-     "time": "2026-12-18T19:16:47Z"
-    },
-    {
-     "title": "Reservestärkungsgesetz: Reservisten können den Dienst ebenso wie der Arbeitgeber nur noch in Sonderfällen ablehnen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703860.html",
-     "time": "2026-12-18T19:15:23Z"
-    },
-    {
      "title": "Internetanbieter müssen künftig die IP-Adressen der Kundengeräte drei Monate lang speichern",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703856.html",
      "time": "2026-12-18T19:13:49Z"
     },
     {
-     "title": "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703854.html",
-     "time": "2026-12-18T19:12:16Z"
-    },
-    {
      "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
      "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
      "time": "2026-12-18T18:53:05Z"
-    },
-    {
-     "title": "Deutschland kämpft sich gegen Ungarn ins EM-Finale",
-     "url": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
-     "time": "2026-12-18T18:45:51Z"
-    },
-    {
-     "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
-     "url": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html",
-     "time": "2026-12-18T17:54:31Z"
-    },
-    {
-     "title": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-     "time": "2026-12-18T17:22:37Z"
-    },
-    {
-     "title": "Frank Bräutigam, SWR, zu der Prüfung eines AfD-Verbotsverfahrens",
-     "url": "https://www.tagesschau.de/video/video-1703734.html",
-     "time": "2026-12-18T17:20:21Z"
     }
    ]
   },
@@ -85,6 +85,56 @@
    ],
    "items": [
     {
+     "title": "«Arena» zu Bundesfinanzen – Rüstungsfonds und Budget 2027: «Arena»-Gäste schenken sich nichts",
+     "url": "https://www.srf.ch/news/schweiz/arena-zu-bundesfinanzen-ruestungsfonds-und-budget-2027-arena-gaeste-schenken-sich-nichts",
+     "time": "2026-12-18T23:04:17Z"
+    },
+    {
+     "title": "National League am Freitag – Bern zwingt auch ZSC in die Knie – Lugano schlägt Zug",
+     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-freitag-bern-zwingt-auch-zsc-in-die-knie-lugano-schlaegt-zug",
+     "time": "2026-12-18T22:23:16Z"
+    },
+    {
+     "title": "Tötung von Versicherungschef – US-Gericht verurteilt Luigi Mangione zu 35 Jahren Haft",
+     "url": "https://www.srf.ch/news/international/toetung-von-versicherungschef-us-gericht-verurteilt-luigi-mangione-zu-35-jahren-haft",
+     "time": "2026-12-18T21:49:34Z"
+    },
+    {
+     "title": "Fall bewegt die USA – New York City trauert nach brutalem U-Bahn-Mord",
+     "url": "https://www.srf.ch/news/international/fall-bewegt-die-usa-new-york-city-trauert-nach-brutalem-u-bahn-mord",
+     "time": "2026-12-18T21:32:06Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Putin ordnet weitere Armeeaufstockung an",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-putin-ordnet-weitere-armeeaufstockung-an",
+     "time": "2026-12-18T21:06:45Z"
+    },
+    {
+     "title": "Staatshaushalt verabschiedet – Frankreich hat ein Budget – aber seine Finanzprobleme bleiben",
+     "url": "https://www.srf.ch/news/international/staatshaushalt-verabschiedet-frankreich-hat-ein-budget-aber-seine-finanzprobleme-bleiben",
+     "time": "2026-12-18T20:56:55Z"
+    },
+    {
+     "title": "Erster Freiburger Sieg – Angélique Bapst gewinnt die 20. Staffel «Landfrauenküche»",
+     "url": "https://www.srf.ch/sendungen/unterhaltungssendungen/erster-freiburger-sieg-angelique-bapst-gewinnt-die-20-staffel-landfrauenkueche",
+     "time": "2026-12-18T20:45:21Z"
+    },
+    {
+     "title": "Jung und obdachlos – Weshalb Jugendliche in der Schweiz ihr Zuhause verlieren",
+     "url": "https://www.srf.ch/news/schweiz/jung-und-obdachlos-weshalb-jugendliche-in-der-schweiz-ihr-zuhause-verlieren",
+     "time": "2026-12-18T20:26:06Z"
+    },
+    {
+     "title": "Sieben Monate nach Ausbruch – Fast 7000 Ebola-Tote in Kongo-Kinshasa",
+     "url": "https://www.srf.ch/news/international/sieben-monate-nach-ausbruch-fast-7000-ebola-tote-in-kongo-kinshasa",
+     "time": "2026-12-18T20:08:45Z"
+    },
+    {
+     "title": "Blauhelme im Libanon – Die UNO zieht ab – und der Süden fürchtet den Tag danach",
+     "url": "https://www.srf.ch/news/international/blauhelme-im-libanon-die-uno-zieht-ab-und-der-sueden-fuerchtet-den-tag-danach",
+     "time": "2026-12-18T20:03:06Z"
+    },
+    {
      "title": "Comeback im Weltcup – In Engelberg darf Ammann wieder die grosse Bühne betreten",
      "url": "https://www.srf.ch/sport/mehr-sport/skispringen/comeback-im-weltcup-in-engelberg-darf-ammann-wieder-die-grosse-buehne-betreten",
      "time": "2026-12-18T19:12:39Z"
@@ -93,56 +143,6 @@
      "title": "Krieg im Nahen Osten – Weiterhin viele Angriffe in Strasse von Hormus",
      "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-weiterhin-viele-angriffe-in-strasse-von-hormus",
      "time": "2026-12-18T18:57:29Z"
-    },
-    {
-     "title": "Cyberangriffe und Datenlecks – Erneuter Datendiebstahl bei Galaxus-Servicepartner",
-     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-erneuter-datendiebstahl-bei-galaxus-servicepartner",
-     "time": "2026-12-18T18:27:35Z"
-    },
-    {
-     "title": "Widerstand gegen Eisenkot – Journalistin in Israel: «Das Eskalationspotenzial ist sehr hoch»",
-     "url": "https://www.srf.ch/news/international/nahost/widerstand-gegen-eisenkot-journalistin-in-israel-das-eskalationspotenzial-ist-sehr-hoch",
-     "time": "2026-12-18T18:11:10Z"
-    },
-    {
-     "title": "Explosion bei Belgrad – Zahl der Toten steigt – Ermittler können erst jetzt auf Gelände",
-     "url": "https://www.srf.ch/news/international/explosion-bei-belgrad-zahl-der-toten-steigt-ermittler-koennen-erst-jetzt-auf-gelaende",
-     "time": "2026-12-18T17:58:27Z"
-    },
-    {
-     "title": "Weihnachts-Orakel 2026 – Die Hoffnung stirbt zuletzt",
-     "url": "https://www.srf.ch/meteo/meteo-stories/weihnachts-orakel-2026-die-hoffnung-stirbt-zuletzt",
-     "time": "2026-12-18T17:39:13Z"
-    },
-    {
-     "title": "Corona, Grippe und Co. – Was bedeuten die steigenden Krankheitszahlen?",
-     "url": "https://www.srf.ch/wissen/gesundheit/corona-grippe-und-co-was-bedeuten-die-steigenden-krankheitszahlen-1",
-     "time": "2026-12-18T17:27:53Z"
-    },
-    {
-     "title": "Schweizer Skigebiete – Ex-Disney-Chef Chapek wird Verwaltungsrat bei US-Skikonzern Vail",
-     "url": "https://www.srf.ch/news/wirtschaft/schweizer-skigebiete-ex-disney-chef-chapek-wird-verwaltungsrat-bei-us-skikonzern-vail",
-     "time": "2026-12-18T17:15:12Z"
-    },
-    {
-     "title": "Spital Wetzikon – Bedauern, Kritik, Hilfe: Reaktionen auf den Spital-Konkurs",
-     "url": "https://www.srf.ch/news/schweiz/spital-wetzikon-bedauern-kritik-hilfe-reaktionen-auf-den-spital-konkurs",
-     "time": "2026-12-18T17:02:23Z"
-    },
-    {
-     "title": "SRF-Livespiel am Samstag – Ereilt Jokanovic das gleiche Schicksal wie Magnin?",
-     "url": "https://www.srf.ch/sport/fussball/super-league/srf-livespiel-am-samstag-ereilt-jokanovic-das-gleiche-schicksal-wie-magnin",
-     "time": "2026-12-18T16:52:18Z"
-    },
-    {
-     "title": "Neu im Kino – «Flesh and Fuel»: Queere Liebe zwischen Asphalt und Einsamkeit",
-     "url": "https://www.srf.ch/kultur/film-serien/neu-im-kino-flesh-and-fuel-queere-liebe-zwischen-asphalt-und-einsamkeit",
-     "time": "2026-12-18T16:27:27Z"
-    },
-    {
-     "title": "Steigende Gesundheitskosten – Nach Kostenbremsinitiative: Bund legt Kostenziele bis 2028 fest",
-     "url": "https://www.srf.ch/news/schweiz/steigende-gesundheitskosten-nach-kostenbremsinitiative-bund-legt-kostenziele-bis-2028-fest",
-     "time": "2026-12-18T16:13:15Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
+     "title": "Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_8a4996bd-478b-487a-9319-69319c22eaea.html",
+     "time": "2026-12-18T22:16:08Z"
+    },
+    {
+     "title": "Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_d5ec16f3-408f-4a66-9e98-20ac4cda2d99.html",
+     "time": "2026-12-18T21:38:49Z"
+    },
+    {
+     "title": "Luigi Mangione condannato a 35 anni di carcere",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/luigi-mangione-condannato-a-35-anni-di-carcere_aff4b20b-6a98-4a22-971c-5f03ebfe5e41.html",
+     "time": "2026-12-18T21:30:49Z"
+    },
+    {
+     "title": "Trump, 'i rapporti con la Cina non sono mai stati così buoni'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-i-rapporti-con-la-cina-non-sono-mai-stati-cosi-buoni_ae06fc5d-82e5-4189-8a8d-4f7f02985768.html",
+     "time": "2026-12-18T21:21:55Z"
+    },
+    {
+     "title": "Cuba, 'il Pil crollerà del 12% nel 2026'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/cuba-il-pil-crollera-del-12-nel-2026_a6e5cdcc-f1f9-437c-9647-8cc3b7a7ff31.html",
+     "time": "2026-12-18T21:12:29Z"
+    },
+    {
+     "title": "Gli Usa impongono nuove sanzioni a Cuba",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/gli-usa-impongono-nuove-sanzioni-a-cuba_dea2b491-a2e5-4a61-ac8b-7686686494ce.html",
+     "time": "2026-12-18T20:59:31Z"
+    },
+    {
+     "title": "Il presidente cileno annuncia un nuovo rimpasto di governo, il quarto in nove mesi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/il-presidente-cileno-annuncia-un-nuovo-rimpasto-di-governo-il-quarto-in-nove-mesi_1109dfd8-e63f-4fc3-bd68-efe391b9d9f4.html",
+     "time": "2026-12-18T20:58:34Z"
+    },
+    {
+     "title": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_30526a21-00dc-4f96-89a6-950ab4bb9e1f.html",
+     "time": "2026-12-18T20:48:10Z"
+    },
+    {
+     "title": "Media, 'il ministro tedesco vuole bloccare sul nascere la Commissione sull'Afd'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/media-il-ministro-tedesco-vuole-bloccare-sul-nascere-la-commissione-sullafd_19ac733c-1036-4daa-9f67-76e703d71c1c.html",
+     "time": "2026-12-18T20:09:12Z"
+    },
+    {
      "title": "Si dimette Zaluzhny ambasciatore ucraino a Londra, considerato rivale di Zelensky",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_617f42a1-4375-4b1f-affe-375a3cce8574.html",
      "time": "2026-12-18T19:22:56Z"
-    },
-    {
-     "title": "Zuppi, 'a Lampedusa una strage che si ripete, non possiamo abituarci'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/zuppi-a-lampedusa-una-strage-che-si-ripete-non-possiamo-abituarci_06f082c6-7f12-4629-a5bc-78704ac2bfd2.html",
-     "time": "2026-12-18T18:58:09Z"
-    },
-    {
-     "title": "Blitz sul condono fallisce, protesta delle opposizioni in Parlamento",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_af032d59-e6c3-4fd8-a26e-f25ffc8a5aa7.html",
-     "time": "2026-12-18T18:31:20Z"
-    },
-    {
-     "title": "Mef precisa, nessun aumento dei bolli sui condomini",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/mef-precisa-nessun-aumento-dei-bolli-sui-condomini_04d94a41-ed4d-486d-a9ba-ae1381b5848f.html",
-     "time": "2026-12-18T18:24:26Z"
-    },
-    {
-     "title": "Consiglio Sicurezza Onu autorizza alcune missione dell'Unifil fino al 2027",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/consiglio-sicurezza-onu-autorizza-alcune-missione-dellunifil-fino-al-2027_7cf02b3c-c98c-414c-8d8a-8e6b5bb302ac.html",
-     "time": "2026-12-18T17:32:56Z"
-    },
-    {
-     "title": "Schlein, nodo Ucraina? Noi stiamo facendo uno sforzo, bisogna farlo tutti insieme",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/schlein-nodo-ucraina-noi-stiamo-facendo-uno-sforzo-bisogna-farlo_1a18967c-e908-43e5-9528-9a6e4621419c.html",
-     "time": "2026-12-18T17:23:44Z"
-    },
-    {
-     "title": "Il gas in lieve rialzo (+0,8%) a 70,3 euro al Megawattora",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/il-gas-in-lieve-rialzo-08-a-703-euro-al-megawattora_5e7a45e1-f4bb-4c3a-8d84-3a7bc0505fe4.html",
-     "time": "2026-12-18T17:12:16Z"
-    },
-    {
-     "title": "Lo spread tra Btp e Bund chiude stabile a 100 punti base",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/lo-spread-tra-btp-e-bund-chiude-stabile-a-100-punti-base_c83c285d-6183-42bc-a201-31e5683efcb6.html",
-     "time": "2026-12-18T17:12:01Z"
-    },
-    {
-     "title": "Hit Parade, il nuovo di Mengoni subito al top, aria di Natale tra i singoli",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/hit-parade-il-nuovo-di-mengoni-subito-al-top-aria-di-natale-tra-i-singoli_be20cd42-3b63-4220-a27a-4bf48e18f2b3.html",
-     "time": "2026-12-18T17:03:16Z"
-    },
-    {
-     "title": "Ministri E4-R4, 'preoccupati per Iran e libera navigazione, serve de-escalation'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/ministri-e4-r4-preoccupati-per-iran-e-libera-navigazione-serve-de-escalation_27a3dd4e-9926-4e4c-9efe-caa74f35079d.html",
-     "time": "2026-12-18T16:58:05Z"
     }
    ]
   },
@@ -215,14 +215,49 @@
    "countries": [],
    "items": [
     {
-     "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-     "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T19:09:26Z"
+     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T23:17:49Z"
+    },
+    {
+     "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+     "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T23:01:59Z"
+    },
+    {
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T22:41:40Z"
     },
     {
      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T18:22:59Z"
+     "time": "2026-12-18T21:45:15Z"
+    },
+    {
+     "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+     "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T21:18:24Z"
+    },
+    {
+     "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T20:23:54Z"
+    },
+    {
+     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T19:57:35Z"
+    },
+    {
+     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+     "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T19:55:02Z"
+    },
+    {
+     "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+     "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T19:09:26Z"
     },
     {
      "title": "We have never seen this many cyber-attacks. This is why they're happening",
@@ -238,41 +273,6 @@
      "title": "German states back commission to assess possible ban on far-right AfD",
      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-18T15:51:58Z"
-    },
-    {
-     "title": "US man who faced nine execution dates told by judge he can walk free from court",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T14:43:54Z"
-    },
-    {
-     "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
-     "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T14:21:37Z"
-    },
-    {
-     "title": "Justin Timberlake tells documentary he was abused as a toddler",
-     "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T12:49:23Z"
-    },
-    {
-     "title": "Eight people die as floods hit Tanzania's main city",
-     "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T12:34:50Z"
-    },
-    {
-     "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-     "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T08:22:27Z"
-    },
-    {
-     "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-     "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T07:48:21Z"
-    },
-    {
-     "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T07:05:36Z"
     }
    ]
   }
