@@ -1,6 +1,6 @@
 {
- "version": 273,
- "updated": "2026-12-17T23:00:34Z",
+ "version": 274,
+ "updated": "2026-12-18T02:05:07Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,9 +15,14 @@
    ],
    "items": [
     {
+     "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+     "time": "2026-12-18T00:07:46Z"
+    },
+    {
      "title": "Conference League: Freiburg schlägt Kauno Zalgiris nach Torwart-Schock",
      "url": "https://www.sportschau.de/regional/swr/swr-sc-freiburg-qualifiziert-sich-direkt-fuers-achtelfinale-der-conference-league-100.html",
-     "time": "2026-12-17T22:36:08Z"
+     "time": "2026-12-17T22:01:25Z"
     },
     {
      "title": "tagesthemen",
@@ -68,11 +73,6 @@
      "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
      "time": "2026-12-17T18:31:39Z"
-    },
-    {
-     "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
-     "time": "2026-12-17T18:30:17Z"
     }
    ]
   },
@@ -157,6 +157,26 @@
    ],
    "items": [
     {
+     "title": "Dazi Usa, Sheinbaum rivendica un trattamento preferenziale per il Messico",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/dazi-usa-sheinbaum-rivendica-un-trattamento-preferenziale-per-il-messico_0d54f505-d207-4c3b-aa4a-8001c1a4b221.html",
+     "time": "2026-12-18T01:26:12Z"
+    },
+    {
+     "title": "Borsa: Tokyo, apertura in rialzo (+0,93%)",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/borsa-tokyo-apertura-in-rialzo-093_add8b2b4-44dc-44fa-b6af-af7e57298c62.html",
+     "time": "2026-12-18T00:32:36Z"
+    },
+    {
+     "title": "Perù, frana di fango e rocce a Huancavelica: 13 morti e 15 dispersi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/peru-frana-di-fango-e-rocce-a-huancavelica-13-morti-e-15-dispersi_a35b9a4b-0b34-43f3-8d2b-29355834f579.html",
+     "time": "2026-12-18T00:14:52Z"
+    },
+    {
+     "title": "Attesa la sentenza per Luigi Mangione, i fan già in fila davanti al tribunale",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/attesa-la-sentenza-per-luigi-mangione-i-fan-gia-in-fila-davanti-al-tribunale_6695b9e0-9ebf-4d90-9258-e6e73368aa54.html",
+     "time": "2026-12-17T23:45:14Z"
+    },
+    {
      "title": "I 27 Ue rinviano l'intesa su auto e 'Made in Europe', domani si torna al tavolo",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/i-27-ue-rinviano-lintesa-su-auto-e-made-in-europe-domani-si-torna-al-tavolo_64957d3e-2872-46f7-8d6a-7998bf9c89cf.html",
      "time": "2026-12-17T20:45:00Z"
@@ -182,29 +202,9 @@
      "time": "2026-12-17T19:55:27Z"
     },
     {
-     "title": "Manovra, verso assegno per vittime di errori giudiziari con oltre 3 anni di carcere",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/manovra-verso-assegno-per-vittime-di-errori-giudiziari-con-oltre-3-anni_bbf7061a-7e26-47cc-a719-b903b5cafd2f.html",
-     "time": "2026-12-17T19:53:09Z"
-    },
-    {
      "title": "Governo, da 2030 fondo per le pensioni delle Forze dell'ordine,18,4 miliardi in 34 anni",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/governo-da-2030-fondo-per-le-pensioni-delle-forze-dellordine184-miliardi-in-34-anni_11211b50-1ff7-4185-9e84-01ca69bd5dd8.html",
      "time": "2026-12-17T19:52:22Z"
-    },
-    {
-     "title": "Via libera anche al Senato, il Congresso supera il veto di Trump su Epstein",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/via-libera-anche-al-senato-il-congresso-supera-il-veto-di-trump-su-epstein_43b8c2f4-b2bd-4fcc-b572-6f7593e0367d.html",
-     "time": "2026-12-17T19:45:57Z"
-    },
-    {
-     "title": "Eisenkot sente Meloni, 'grazie per il sostegno contro le sanzioni ad Israele'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/eisenkot-sente-meloni-grazie-per-il-sostegno-contro-le-sanzioni-ad-israele_199bb560-525d-4030-a739-d7fb74a7055a.html",
-     "time": "2026-12-17T19:34:54Z"
-    },
-    {
-     "title": "Blanche annuncia battaglia dopo il veto superato, contesteremo in tribunale",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/blanche-annuncia-battaglia-dopo-il-veto-superato-contesteremo-in-tribunale_ced6d601-fec7-4c16-a383-ab197ded5b28.html",
-     "time": "2026-12-17T19:18:05Z"
     }
    ]
   },
@@ -215,9 +215,39 @@
    "countries": [],
    "items": [
     {
+     "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+     "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T00:42:48Z"
+    },
+    {
+     "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+     "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T00:34:48Z"
+    },
+    {
+     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T00:32:48Z"
+    },
+    {
+     "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+     "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T00:17:57Z"
+    },
+    {
+     "title": "Amazon versus Walmart – the race for faster delivery",
+     "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T00:02:50Z"
+    },
+    {
      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T22:21:37Z"
+     "time": "2026-12-17T23:57:19Z"
+    },
+    {
+     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-17T23:22:33Z"
     },
     {
      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
@@ -225,19 +255,9 @@
      "time": "2026-12-17T22:13:02Z"
     },
     {
-     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T21:20:29Z"
-    },
-    {
      "title": "At least 13 killed by mudslide in Peruvian Andes",
      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-17T20:51:07Z"
-    },
-    {
-     "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-     "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T18:26:09Z"
     },
     {
      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
@@ -253,26 +273,6 @@
      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-17T15:55:52Z"
-    },
-    {
-     "title": "Sicily to offer €500 a month to stop young people leaving",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T15:54:00Z"
-    },
-    {
-     "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T14:55:05Z"
-    },
-    {
-     "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-     "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T14:42:20Z"
-    },
-    {
-     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-17T14:03:48Z"
     }
    ]
   }
