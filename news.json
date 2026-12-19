@@ -1,6 +1,6 @@
 {
- "version": 280,
- "updated": "2026-12-19T08:29:18Z",
+ "version": 281,
+ "updated": "2026-12-19T14:32:51Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
-     "time": "2026-12-19T08:21:55Z"
+     "title": "Auto fährt in Stuttgart über Gleise im Stadtbahntunnel",
+     "url": "https://www.tagesschau.de/video/video-1704080.html",
+     "time": "2026-12-19T14:19:07Z"
     },
     {
-     "title": "Nach Mord an Chef eines US-Krankenversicherers muss Luigi Mangione mehr als 35 Jahre ins Gefängnis",
-     "url": "https://www.tagesschau.de/video/video-1703976.html",
-     "time": "2026-12-19T08:20:42Z"
+     "title": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+     "time": "2026-12-19T13:46:28Z"
     },
     {
-     "title": "Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
-     "url": "https://www.tagesschau.de/video/video-1703982.html",
-     "time": "2026-12-19T08:17:09Z"
+     "title": "Holger Schmidt, SWR, zu aktueller Gefährdungslage nach Anschlag auf Weihnachtsmarkt vor zehn Jahren in Berlin",
+     "url": "https://www.tagesschau.de/video/video-1704062.html",
+     "time": "2026-12-19T12:47:13Z"
     },
     {
-     "title": "Zwei Menschen sterben bei Zusammenstoß zwischen ICE-Zug und Auto nahe Potsdam",
-     "url": "https://www.tagesschau.de/video/video-1703978.html",
-     "time": "2026-12-19T08:12:56Z"
+     "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+     "time": "2026-12-19T12:25:03Z"
     },
     {
      "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
      "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
-     "time": "2026-12-19T06:14:04Z"
+     "time": "2026-12-19T12:24:12Z"
     },
     {
-     "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
-     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-     "time": "2026-12-19T04:00:25Z"
+     "title": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
+     "url": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
+     "time": "2026-12-19T12:09:38Z"
     },
     {
-     "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
-     "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
-     "time": "2026-12-19T01:06:33Z"
+     "title": "39-Jähriger fährt Hunderte Meter mit dem Auto durch den Stadtbahntunnel",
+     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/auto-faehrt-durch-gleisbett-der-stuttgarter-stadtbahn-100.html",
+     "time": "2026-12-19T11:45:00Z"
     },
     {
-     "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-     "time": "2026-12-18T23:02:23Z"
+     "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
+     "time": "2026-12-19T11:12:25Z"
     },
     {
-     "title": "Designierte SPD-Führungsspitze Schwesig und Heil bekennen sich zur Regierungskoalition mit der Union",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1703936.html",
-     "time": "2026-12-18T21:39:05Z"
+     "title": "\"An halbseitiger Schranke passiert\", Sabine Loeprick, RBB, zum Unfall zwischen ICE-Zug und Pkw mit zwei Toten",
+     "url": "https://www.tagesschau.de/video/video-1704030.html",
+     "time": "2026-12-19T10:13:25Z"
     },
     {
-     "title": "Israels Premierminister Eisenkot plant vorerst keinen Rückzug der Armee in Gaza",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1703928.html",
-     "time": "2026-12-18T21:34:17Z"
+     "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
+     "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
+     "time": "2026-12-19T09:53:39Z"
     },
     {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13046.html",
-     "time": "2026-12-18T21:33:35Z"
+     "title": "Müller mit Vancouver erstmals MLS-Champion",
+     "url": "https://www.sportschau.de/fussball/mehr-internationale-ligen/mueller-mit-vancouver-erstmals-mls-champion,mueller-holt-mls-titel-100.html",
+     "time": "2026-12-19T09:47:32Z"
     },
     {
-     "title": "2:0-Heimsieg: Die Bayern finden gegen Bremen zurück in die Spur",
-     "url": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
-     "time": "2026-12-18T21:22:47Z"
+     "title": "Fliegender Weihnachtsmann, Pistenraupen bei Nacht, Brot in Kandahar",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10636.html",
+     "time": "2026-12-19T08:46:31Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Waffendeal mit Israel – Warum schlägt das Rüstungsgeschäft in Deutschland kaum Wellen?",
-     "url": "https://www.srf.ch/news/international/waffendeal-mit-israel-warum-schlaegt-das-ruestungsgeschaeft-in-deutschland-kaum-wellen",
-     "time": "2026-12-19T07:35:06Z"
+     "title": "Krieg in der Ukraine – Rumänien macht Russland für Angriffe auf Schiffe verantwortlich",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-rumaenien-macht-russland-fuer-angriffe-auf-schiffe-verantwortlich",
+     "time": "2026-12-19T14:16:26Z"
     },
     {
-     "title": "Warnung um Kryptowährung – ETH-Professor: «Die Sorgen um den Bitcoin sind berechtigt»",
-     "url": "https://www.srf.ch/news/wirtschaft/warnung-um-kryptowaehrung-eth-professor-die-sorgen-um-den-bitcoin-sind-berechtigt",
-     "time": "2026-12-19T07:04:02Z"
+     "title": "Illgau SZ und sein Restaurant – Das «Sigristenhaus» – mehr als bloss eine Beiz",
+     "url": "https://www.srf.ch/news/schweiz/illgau-sz-und-sein-restaurant-das-sigristenhaus-mehr-als-bloss-eine-beiz",
+     "time": "2026-12-19T14:05:49Z"
     },
     {
-     "title": "Geopolitische Jahresbilanz – «Trump wird ein Angry Bird bleiben für die nächsten zwei Jahre»",
-     "url": "https://www.srf.ch/geopolitische-jahresbilanz-trump-wird-ein-angry-bird-bleiben-fuer-die-naechsten-zwei-jahre",
-     "time": "2026-12-19T06:17:54Z"
+     "title": "Unterschätztes Tageslicht – Graue Wintertage: Warum wir trotzdem dringend rausgehen sollten",
+     "url": "https://www.srf.ch/wissen/mensch/unterschaetztes-tageslicht-graue-wintertage-warum-wir-trotzdem-dringend-rausgehen-sollten",
+     "time": "2026-12-19T14:04:25Z"
     },
     {
-     "title": "Haustiere an Weihnachten – Tiere unter dem Weihnachtsbaum? Darum ist das keine gute Idee",
-     "url": "https://www.srf.ch/radio-srf-1/haustiere-an-weihnachten-tiere-unter-dem-weihnachtsbaum-darum-ist-das-keine-gute-idee",
-     "time": "2026-12-19T06:05:57Z"
+     "title": "Krieg im Nahen Osten – US-Demokraten wollen Rechtmässigkeit von Trumps Iran-Krieg prüfen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-us-demokraten-wollen-rechtmaessigkeit-von-trumps-iran-krieg-pruefen",
+     "time": "2026-12-19T13:11:00Z"
     },
     {
-     "title": "Krieg in der Ukraine – Putin ordnet weitere Armeeaufstockung an",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-putin-ordnet-weitere-armeeaufstockung-an",
-     "time": "2026-12-19T05:56:57Z"
+     "title": "Ihre Anfragen im Faktencheck – Gerüchte um Masern-Impfung auf dem Prüfstand",
+     "url": "https://www.srf.ch/news/srf-faktenchecks/ihre-anfragen-im-faktencheck-geruechte-um-masern-impfung-auf-dem-pruefstand",
+     "time": "2026-12-19T13:00:53Z"
     },
     {
-     "title": "Krieg im Nahen Osten – Weiterhin viele Angriffe in Strasse von Hormus",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-weiterhin-viele-angriffe-in-strasse-von-hormus",
-     "time": "2026-12-19T05:54:23Z"
+     "title": "Zwei Todesopfer – ICE rammt bei Potsdam Auto an Bahnübergang",
+     "url": "https://www.srf.ch/news/international/zwei-todesopfer-ice-rammt-bei-potsdam-auto-an-bahnuebergang",
+     "time": "2026-12-19T12:56:25Z"
     },
     {
-     "title": "«Arena» zu Bundesfinanzen – Rüstungsfonds und Budget 2027: «Arena»-Gäste schenken sich nichts",
-     "url": "https://www.srf.ch/news/schweiz/arena-zu-bundesfinanzen-ruestungsfonds-und-budget-2027-arena-gaeste-schenken-sich-nichts",
-     "time": "2026-12-18T23:04:17Z"
+     "title": "Amtsgeheimnisverletzung? – Bundeskanzlei kontaktiert Bundesanwaltschaft wegen US-Zollstreit",
+     "url": "https://www.srf.ch/news/schweiz/amtsgeheimnisverletzung-bundeskanzlei-kontaktiert-bundesanwaltschaft-wegen-us-zollstreit",
+     "time": "2026-12-19T12:27:01Z"
     },
     {
-     "title": "National League am Freitag – Bern zwingt auch ZSC in die Knie – Lugano schlägt Zug",
-     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-freitag-bern-zwingt-auch-zsc-in-die-knie-lugano-schlaegt-zug",
-     "time": "2026-12-18T22:23:16Z"
+     "title": "Wirbel um SVP-Aussagen – «Merz ist kein Kriegstreiber» – Pfister widerspricht Dettling",
+     "url": "https://www.srf.ch/news/schweiz/wirbel-um-svp-aussagen-merz-ist-kein-kriegstreiber-pfister-widerspricht-dettling",
+     "time": "2026-12-19T12:19:19Z"
     },
     {
-     "title": "Tötung von Versicherungschef – US-Gericht verurteilt Luigi Mangione zu 35 Jahren Haft",
-     "url": "https://www.srf.ch/news/international/toetung-von-versicherungschef-us-gericht-verurteilt-luigi-mangione-zu-35-jahren-haft",
-     "time": "2026-12-18T21:49:34Z"
+     "title": "Weltcup der Männer in Gröden – Nach dem Super-G kann auch die zweite Abfahrt nicht stattfinden",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/weltcup-der-maenner-in-groeden-nach-dem-super-g-kann-auch-die-zweite-abfahrt-nicht-stattfinden",
+     "time": "2026-12-19T12:04:26Z"
     },
     {
-     "title": "Fall bewegt die USA – New York City trauert nach brutalem U-Bahn-Mord",
-     "url": "https://www.srf.ch/news/international/fall-bewegt-die-usa-new-york-city-trauert-nach-brutalem-u-bahn-mord",
-     "time": "2026-12-18T21:32:06Z"
+     "title": "Skicross in Innichen – Smith scheidet mit nächstem Podestplatz vor Augen aus",
+     "url": "https://www.srf.ch/sport/mehr-sport/ski-freestyle/skicross-in-innichen-smith-scheidet-mit-naechstem-podestplatz-vor-augen-aus",
+     "time": "2026-12-19T11:18:53Z"
     },
     {
-     "title": "Staatshaushalt verabschiedet – Frankreich hat ein Budget – aber seine Finanzprobleme bleiben",
-     "url": "https://www.srf.ch/news/international/staatshaushalt-verabschiedet-frankreich-hat-ein-budget-aber-seine-finanzprobleme-bleiben",
-     "time": "2026-12-18T20:56:55Z"
+     "title": "Auch in Schweizer Städten – Wie Airbnb für Autos: Das Geschäft mit privaten Parkplätzen",
+     "url": "https://www.srf.ch/news/dialog/auch-in-schweizer-staedten-wie-airbnb-fuer-autos-das-geschaeft-mit-privaten-parkplaetzen",
+     "time": "2026-12-19T11:17:08Z"
     },
     {
-     "title": "Erster Freiburger Sieg – Angélique Bapst gewinnt die 20. Staffel «Landfrauenküche»",
-     "url": "https://www.srf.ch/sendungen/unterhaltungssendungen/erster-freiburger-sieg-angelique-bapst-gewinnt-die-20-staffel-landfrauenkueche",
-     "time": "2026-12-18T20:45:21Z"
+     "title": "Newsquiz der Woche – Welche Tiere sollen künftig auf den Euro-Banknoten zu sehen sein?",
+     "url": "https://www.srf.ch/news/gesellschaft/newsquiz-der-woche-welche-tiere-sollen-kuenftig-auf-den-euro-banknoten-zu-sehen-sein",
+     "time": "2026-12-19T10:56:59Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_0069cef4-f768-421c-918f-b26857a092ea.html",
-     "time": "2026-12-19T07:42:55Z"
+     "title": "Romania, 'ad attaccare le navi mercantili sono stati droni russi'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi_14ed2e94-86cf-45a4-bac3-566c3184680d.html",
+     "time": "2026-12-19T13:36:26Z"
     },
     {
-     "title": "Ok della commissione Bilancio alla manovra, domani in Aula",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_2bd9cfa4-1480-413e-935b-30de069886ad.html",
-     "time": "2026-12-19T07:03:30Z"
+     "title": "'Raid di Israele a Gaza, uccisi tre membri di una famiglia con figlia 14enne'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/raid-di-israele-a-gaza-uccisi-tre-membri-di-una-famiglia-con-figlia_654d064f-499f-4e0c-ab26-9f84b4a46d07.html",
+     "time": "2026-12-19T13:34:27Z"
     },
     {
-     "title": "Ok commissione a emendamento per precari ricerca, risorse da opposizioni e governo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/ok-commissione-a-emendamento-per-precari-ricerca-risorse-da-opposizioni-e-governo_f81d0de4-9ef3-489b-a712-6e2b7cefafee.html",
-     "time": "2026-12-19T04:16:37Z"
+     "title": "Spara al vicino durante una lite, ferito grave in ospedale",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/spara-al-vicino-durante-una-lite-ferito-grave-in-ospedale_e8f7fd2f-8d60-48c2-9aea-1869fd8df81c.html",
+     "time": "2026-12-19T13:26:42Z"
     },
     {
-     "title": "Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_7832f557-e4b7-479a-8642-1e73a196258b.html",
-     "time": "2026-12-19T03:01:44Z"
+     "title": "Manovra, via libera al taglio Irpef del 30% per under 30 al primo posto fisso",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-via-libera-al-taglio-irpef-del-30-per-under-30-al-primo-posto_ddbd9f9e-1fd3-4284-ac5a-747999093cde.html",
+     "time": "2026-12-19T13:18:25Z"
     },
     {
-     "title": "Lavori ripresi sulla manovra, riformulazioni su precari della ricerca e Crans",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/lavori-ripresi-sulla-manovra-riformulazioni-su-precari-della-ricerca-e-crans_1aa47af0-1aea-41e6-b36e-faaa84d033b0.html",
-     "time": "2026-12-19T02:28:45Z"
+     "title": "Manovra, ok alla riapertura della rottamazione quinquies per gli enti locali",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-alla-riapertura-della-rottamazione-quinquies-per-gli-enti-locali_4be80276-aeab-4b8a-b659-271fa4b60d21.html",
+     "time": "2026-12-19T13:17:11Z"
     },
     {
-     "title": "I cinema Usa si preparano al 'Dunesday', weekend da record al box office",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/i-cinema-usa-si-preparano-al-dunesday-weekend-da-record-al-box-office_f6e1f9dd-fb67-4492-a009-74fb01f05982.html",
-     "time": "2026-12-19T02:06:51Z"
+     "title": "Bonelli, 635 milioni in più al Ponte nel 2033-35, risorse da mobilità sostenibile",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/bonelli-635-milioni-in-piu-al-ponte-nel-2033-35-risorse-da-mobilita-sostenibile_0450ff92-48c2-4ae7-b8bf-a11071b67ea9.html",
+     "time": "2026-12-19T13:13:48Z"
     },
     {
-     "title": "Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/sanita-e-dazi-piano-per-i-primi-100-giorni-dei-dem-alla_33340fc1-4990-471a-9064-5c0719237a5a.html",
-     "time": "2026-12-19T01:47:24Z"
+     "title": "Tredicesime a rischio per i lavoratori in appalto dell'ex Ilva, sindacati in allarme",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/tredicesime-a-rischio-per-i-lavoratori-in-appalto-dellex-ilva-sindacati-in-allarme_b7b2adcb-b397-4c53-b7ce-945429ef48c0.html",
+     "time": "2026-12-19T13:09:15Z"
     },
     {
-     "title": "Lavori a singhiozzo in commissione sulla manovra, attese riformulazioni",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_07b4fbcb-93c7-4690-97e5-3aca37a1d4d9.html",
-     "time": "2026-12-19T00:50:01Z"
+     "title": "Il 'Natalino' tra colleghi e amici conquista l'Italia, spesa a 1,6 miliardi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/il-natalino-tra-colleghi-e-amici-conquista-litalia-spesa-a-16-miliardi_ae639d1f-a43b-4f02-89b9-33648b886684.html",
+     "time": "2026-12-19T13:01:41Z"
     },
     {
-     "title": "Corte d'appello boccia il veto di Trump sugli studenti stranieri ad Harvard",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/corte-dappello-boccia-il-veto-di-trump-sugli-studenti-stranieri-ad-harvard_839ccb39-cdda-4e9c-9888-42074dd6367a.html",
-     "time": "2026-12-19T00:09:04Z"
+     "title": "Ciucci, il costo del Ponte sullo Stretto non cambia, è sempre 13,5 miliardi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/ciucci-il-costo-del-ponte-sullo-stretto-non-cambia-e-sempre-135_651bf4cc-501a-4c23-b962-5d6d3f344d96.html",
+     "time": "2026-12-19T12:28:30Z"
     },
     {
-     "title": "Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_8a4996bd-478b-487a-9319-69319c22eaea.html",
-     "time": "2026-12-18T22:16:08Z"
+     "title": "Hamas accusa Eisenkot di 'palese disprezzo' per il cessate il fuoco a Gaza",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/hamas-accusa-eisenkot-di-palese-disprezzo-per-il-cessate-il-fuoco-a-gaza_6ddba732-5acb-49e7-a654-867e05f706a9.html",
+     "time": "2026-12-19T11:49:29Z"
     }
    ]
   },
@@ -214,6 +214,21 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T13:01:23Z"
+    },
+    {
+     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T12:37:58Z"
+    },
+    {
+     "title": "US says thousands of Somali refugees could be deported",
+     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T07:27:23Z"
+    },
     {
      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
@@ -225,7 +240,7 @@
      "time": "2026-12-19T04:47:47Z"
     },
     {
-     "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+     "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-19T03:33:24Z"
     },
@@ -238,6 +253,11 @@
      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-19T01:58:10Z"
+    },
+    {
+     "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+     "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T01:13:58Z"
     },
     {
      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
@@ -253,26 +273,6 @@
      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-19T00:16:22Z"
-    },
-    {
-     "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-     "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T00:12:39Z"
-    },
-    {
-     "title": "A little boy's thank you letter takes this Indian film to Oscars",
-     "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T00:01:55Z"
-    },
-    {
-     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T23:54:54Z"
-    },
-    {
-     "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-     "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T23:01:59Z"
     }
    ]
   }
