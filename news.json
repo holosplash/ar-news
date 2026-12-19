@@ -1,6 +1,6 @@
 {
- "version": 279,
- "updated": "2026-12-19T02:33:41Z",
+ "version": 280,
+ "updated": "2026-12-19T08:29:18Z",
  "fallback": "en",
  "regions": [
   {
@@ -14,6 +14,36 @@
     "LU"
    ],
    "items": [
+    {
+     "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+     "time": "2026-12-19T08:21:55Z"
+    },
+    {
+     "title": "Nach Mord an Chef eines US-Krankenversicherers muss Luigi Mangione mehr als 35 Jahre ins Gefängnis",
+     "url": "https://www.tagesschau.de/video/video-1703976.html",
+     "time": "2026-12-19T08:20:42Z"
+    },
+    {
+     "title": "Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
+     "url": "https://www.tagesschau.de/video/video-1703982.html",
+     "time": "2026-12-19T08:17:09Z"
+    },
+    {
+     "title": "Zwei Menschen sterben bei Zusammenstoß zwischen ICE-Zug und Auto nahe Potsdam",
+     "url": "https://www.tagesschau.de/video/video-1703978.html",
+     "time": "2026-12-19T08:12:56Z"
+    },
+    {
+     "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+     "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+     "time": "2026-12-19T06:14:04Z"
+    },
+    {
+     "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
+     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
+     "time": "2026-12-19T04:00:25Z"
+    },
     {
      "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
      "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
@@ -43,36 +73,6 @@
      "title": "2:0-Heimsieg: Die Bayern finden gegen Bremen zurück in die Spur",
      "url": "https://www.sportschau.de/fussball/bundesliga/die-bayern-finden-gegen-bremen-zurueck-in-die-spur,spielbericht-bayern-muenchen-werder-bremen-112.html",
      "time": "2026-12-18T21:22:47Z"
-    },
-    {
-     "title": "Die Meinung von Kolja Schwartz, SWR, über die Abstimmung des Bundesrats für die Prüfung eines AfD-Verbotverfahrens",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1703922.html",
-     "time": "2026-12-18T21:20:53Z"
-    },
-    {
-     "title": "Peter Tschentscher, SPD/Erster Bürgermeister Hamburg, zur möglichen Prüfung eines AfD-Verbotsverfahren",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1703924.html",
-     "time": "2026-12-18T21:19:43Z"
-    },
-    {
-     "title": "Bundesrat will AfD-Verbot prüfen lassen",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1703910.html",
-     "time": "2026-12-18T21:11:37Z"
-    },
-    {
-     "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-     "time": "2026-12-18T19:25:47Z"
-    },
-    {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82642.html",
-     "time": "2026-12-18T19:20:35Z"
-    },
-    {
-     "title": "Internetanbieter müssen künftig die IP-Adressen der Kundengeräte drei Monate lang speichern",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703856.html",
-     "time": "2026-12-18T19:13:49Z"
     }
    ]
   },
@@ -84,6 +84,36 @@
     "CH"
    ],
    "items": [
+    {
+     "title": "Waffendeal mit Israel – Warum schlägt das Rüstungsgeschäft in Deutschland kaum Wellen?",
+     "url": "https://www.srf.ch/news/international/waffendeal-mit-israel-warum-schlaegt-das-ruestungsgeschaeft-in-deutschland-kaum-wellen",
+     "time": "2026-12-19T07:35:06Z"
+    },
+    {
+     "title": "Warnung um Kryptowährung – ETH-Professor: «Die Sorgen um den Bitcoin sind berechtigt»",
+     "url": "https://www.srf.ch/news/wirtschaft/warnung-um-kryptowaehrung-eth-professor-die-sorgen-um-den-bitcoin-sind-berechtigt",
+     "time": "2026-12-19T07:04:02Z"
+    },
+    {
+     "title": "Geopolitische Jahresbilanz – «Trump wird ein Angry Bird bleiben für die nächsten zwei Jahre»",
+     "url": "https://www.srf.ch/geopolitische-jahresbilanz-trump-wird-ein-angry-bird-bleiben-fuer-die-naechsten-zwei-jahre",
+     "time": "2026-12-19T06:17:54Z"
+    },
+    {
+     "title": "Haustiere an Weihnachten – Tiere unter dem Weihnachtsbaum? Darum ist das keine gute Idee",
+     "url": "https://www.srf.ch/radio-srf-1/haustiere-an-weihnachten-tiere-unter-dem-weihnachtsbaum-darum-ist-das-keine-gute-idee",
+     "time": "2026-12-19T06:05:57Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Putin ordnet weitere Armeeaufstockung an",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-putin-ordnet-weitere-armeeaufstockung-an",
+     "time": "2026-12-19T05:56:57Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – Weiterhin viele Angriffe in Strasse von Hormus",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-weiterhin-viele-angriffe-in-strasse-von-hormus",
+     "time": "2026-12-19T05:54:23Z"
+    },
     {
      "title": "«Arena» zu Bundesfinanzen – Rüstungsfonds und Budget 2027: «Arena»-Gäste schenken sich nichts",
      "url": "https://www.srf.ch/news/schweiz/arena-zu-bundesfinanzen-ruestungsfonds-und-budget-2027-arena-gaeste-schenken-sich-nichts",
@@ -105,11 +135,6 @@
      "time": "2026-12-18T21:32:06Z"
     },
     {
-     "title": "Krieg in der Ukraine – Putin ordnet weitere Armeeaufstockung an",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-putin-ordnet-weitere-armeeaufstockung-an",
-     "time": "2026-12-18T21:06:45Z"
-    },
-    {
      "title": "Staatshaushalt verabschiedet – Frankreich hat ein Budget – aber seine Finanzprobleme bleiben",
      "url": "https://www.srf.ch/news/international/staatshaushalt-verabschiedet-frankreich-hat-ein-budget-aber-seine-finanzprobleme-bleiben",
      "time": "2026-12-18T20:56:55Z"
@@ -118,31 +143,6 @@
      "title": "Erster Freiburger Sieg – Angélique Bapst gewinnt die 20. Staffel «Landfrauenküche»",
      "url": "https://www.srf.ch/sendungen/unterhaltungssendungen/erster-freiburger-sieg-angelique-bapst-gewinnt-die-20-staffel-landfrauenkueche",
      "time": "2026-12-18T20:45:21Z"
-    },
-    {
-     "title": "Jung und obdachlos – Weshalb Jugendliche in der Schweiz ihr Zuhause verlieren",
-     "url": "https://www.srf.ch/news/schweiz/jung-und-obdachlos-weshalb-jugendliche-in-der-schweiz-ihr-zuhause-verlieren",
-     "time": "2026-12-18T20:26:06Z"
-    },
-    {
-     "title": "Sieben Monate nach Ausbruch – Fast 7000 Ebola-Tote in Kongo-Kinshasa",
-     "url": "https://www.srf.ch/news/international/sieben-monate-nach-ausbruch-fast-7000-ebola-tote-in-kongo-kinshasa",
-     "time": "2026-12-18T20:08:45Z"
-    },
-    {
-     "title": "Blauhelme im Libanon – Die UNO zieht ab – und der Süden fürchtet den Tag danach",
-     "url": "https://www.srf.ch/news/international/blauhelme-im-libanon-die-uno-zieht-ab-und-der-sueden-fuerchtet-den-tag-danach",
-     "time": "2026-12-18T20:03:06Z"
-    },
-    {
-     "title": "Comeback im Weltcup – In Engelberg darf Ammann wieder die grosse Bühne betreten",
-     "url": "https://www.srf.ch/sport/mehr-sport/skispringen/comeback-im-weltcup-in-engelberg-darf-ammann-wieder-die-grosse-buehne-betreten",
-     "time": "2026-12-18T19:12:39Z"
-    },
-    {
-     "title": "Krieg im Nahen Osten – Weiterhin viele Angriffe in Strasse von Hormus",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-weiterhin-viele-angriffe-in-strasse-von-hormus",
-     "time": "2026-12-18T18:57:29Z"
     }
    ]
   },
@@ -156,6 +156,26 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Nyt, 'amministrazione Trump spinge iter per 7 miliardi in armi a Israele'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/nyt-amministrazione-trump-spinge-iter-per-7-miliardi-in-armi-a-israele_0069cef4-f768-421c-918f-b26857a092ea.html",
+     "time": "2026-12-19T07:42:55Z"
+    },
+    {
+     "title": "Ok della commissione Bilancio alla manovra, domani in Aula",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_2bd9cfa4-1480-413e-935b-30de069886ad.html",
+     "time": "2026-12-19T07:03:30Z"
+    },
+    {
+     "title": "Ok commissione a emendamento per precari ricerca, risorse da opposizioni e governo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/ok-commissione-a-emendamento-per-precari-ricerca-risorse-da-opposizioni-e-governo_f81d0de4-9ef3-489b-a712-6e2b7cefafee.html",
+     "time": "2026-12-19T04:16:37Z"
+    },
+    {
+     "title": "Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-commissione-a-quota-64-in-via-sperimentale-da-maggio-2027_7832f557-e4b7-479a-8642-1e73a196258b.html",
+     "time": "2026-12-19T03:01:44Z"
+    },
     {
      "title": "Lavori ripresi sulla manovra, riformulazioni su precari della ricerca e Crans",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/lavori-ripresi-sulla-manovra-riformulazioni-su-precari-della-ricerca-e-crans_1aa47af0-1aea-41e6-b36e-faaa84d033b0.html",
@@ -185,26 +205,6 @@
      "title": "Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_8a4996bd-478b-487a-9319-69319c22eaea.html",
      "time": "2026-12-18T22:16:08Z"
-    },
-    {
-     "title": "Trump, 'incontrerò Kim Jong Un il prossimo anno, il faccia faccia sarà storico'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-incontrero-kim-jong-un-il-prossimo-anno-il-faccia-faccia-sara-storico_d5ec16f3-408f-4a66-9e98-20ac4cda2d99.html",
-     "time": "2026-12-18T21:38:49Z"
-    },
-    {
-     "title": "Luigi Mangione condannato a 35 anni di carcere",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/luigi-mangione-condannato-a-35-anni-di-carcere_aff4b20b-6a98-4a22-971c-5f03ebfe5e41.html",
-     "time": "2026-12-18T21:30:49Z"
-    },
-    {
-     "title": "Trump, 'i rapporti con la Cina non sono mai stati così buoni'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-i-rapporti-con-la-cina-non-sono-mai-stati-cosi-buoni_ae06fc5d-82e5-4189-8a8d-4f7f02985768.html",
-     "time": "2026-12-18T21:21:55Z"
-    },
-    {
-     "title": "Cuba, 'il Pil crollerà del 12% nel 2026'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/cuba-il-pil-crollera-del-12-nel-2026_a6e5cdcc-f1f9-437c-9647-8cc3b7a7ff31.html",
-     "time": "2026-12-18T21:12:29Z"
     }
    ]
   },
@@ -214,6 +214,31 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T05:13:33Z"
+    },
+    {
+     "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+     "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T04:47:47Z"
+    },
+    {
+     "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T03:33:24Z"
+    },
+    {
+     "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T03:10:23Z"
+    },
+    {
+     "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+     "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T01:58:10Z"
+    },
     {
      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
@@ -248,31 +273,6 @@
      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-18T23:01:59Z"
-    },
-    {
-     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T21:45:15Z"
-    },
-    {
-     "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-     "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T21:18:24Z"
-    },
-    {
-     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-     "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T19:57:35Z"
-    },
-    {
-     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-     "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T19:55:02Z"
-    },
-    {
-     "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-     "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T19:09:26Z"
     }
    ]
   }
