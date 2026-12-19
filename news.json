@@ -1,6 +1,6 @@
 {
- "version": 278,
- "updated": "2026-12-18T23:33:18Z",
+ "version": 279,
+ "updated": "2026-12-19T02:33:41Z",
  "fallback": "en",
  "regions": [
   {
@@ -14,6 +14,11 @@
     "LU"
    ],
    "items": [
+    {
+     "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+     "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html",
+     "time": "2026-12-19T01:06:33Z"
+    },
     {
      "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
      "url": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
@@ -68,11 +73,6 @@
      "title": "Internetanbieter müssen künftig die IP-Adressen der Kundengeräte drei Monate lang speichern",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703856.html",
      "time": "2026-12-18T19:13:49Z"
-    },
-    {
-     "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html",
-     "time": "2026-12-18T18:53:05Z"
     }
    ]
   },
@@ -157,6 +157,31 @@
    ],
    "items": [
     {
+     "title": "Lavori ripresi sulla manovra, riformulazioni su precari della ricerca e Crans",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/lavori-ripresi-sulla-manovra-riformulazioni-su-precari-della-ricerca-e-crans_1aa47af0-1aea-41e6-b36e-faaa84d033b0.html",
+     "time": "2026-12-19T02:28:45Z"
+    },
+    {
+     "title": "I cinema Usa si preparano al 'Dunesday', weekend da record al box office",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/i-cinema-usa-si-preparano-al-dunesday-weekend-da-record-al-box-office_f6e1f9dd-fb67-4492-a009-74fb01f05982.html",
+     "time": "2026-12-19T02:06:51Z"
+    },
+    {
+     "title": "Sanità e dazi, piano per i primi 100 giorni dei dem alla guida del Congresso Usa",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/sanita-e-dazi-piano-per-i-primi-100-giorni-dei-dem-alla_33340fc1-4990-471a-9064-5c0719237a5a.html",
+     "time": "2026-12-19T01:47:24Z"
+    },
+    {
+     "title": "Lavori a singhiozzo in commissione sulla manovra, attese riformulazioni",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/lavori-a-singhiozzo-in-commissione-sulla-manovra-attese-riformulazioni_07b4fbcb-93c7-4690-97e5-3aca37a1d4d9.html",
+     "time": "2026-12-19T00:50:01Z"
+    },
+    {
+     "title": "Corte d'appello boccia il veto di Trump sugli studenti stranieri ad Harvard",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/corte-dappello-boccia-il-veto-di-trump-sugli-studenti-stranieri-ad-harvard_839ccb39-cdda-4e9c-9888-42074dd6367a.html",
+     "time": "2026-12-19T00:09:04Z"
+    },
+    {
      "title": "Trump avverte Seul, 'ritireremo le truppe se non salderete il deficit con gli Usa'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/trump-avverte-seul-ritireremo-le-truppe-se-non-salderete-il-deficit-con-gli_8a4996bd-478b-487a-9319-69319c22eaea.html",
      "time": "2026-12-18T22:16:08Z"
@@ -180,31 +205,6 @@
      "title": "Cuba, 'il Pil crollerà del 12% nel 2026'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/cuba-il-pil-crollera-del-12-nel-2026_a6e5cdcc-f1f9-437c-9647-8cc3b7a7ff31.html",
      "time": "2026-12-18T21:12:29Z"
-    },
-    {
-     "title": "Gli Usa impongono nuove sanzioni a Cuba",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/gli-usa-impongono-nuove-sanzioni-a-cuba_dea2b491-a2e5-4a61-ac8b-7686686494ce.html",
-     "time": "2026-12-18T20:59:31Z"
-    },
-    {
-     "title": "Il presidente cileno annuncia un nuovo rimpasto di governo, il quarto in nove mesi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/il-presidente-cileno-annuncia-un-nuovo-rimpasto-di-governo-il-quarto-in-nove-mesi_1109dfd8-e63f-4fc3-bd68-efe391b9d9f4.html",
-     "time": "2026-12-18T20:58:34Z"
-    },
-    {
-     "title": "Luigi Mangione chiede scusa in aula, 'mi dispiace'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/luigi-mangione-chiede-scusa-in-aula-mi-dispiace_30526a21-00dc-4f96-89a6-950ab4bb9e1f.html",
-     "time": "2026-12-18T20:48:10Z"
-    },
-    {
-     "title": "Media, 'il ministro tedesco vuole bloccare sul nascere la Commissione sull'Afd'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/media-il-ministro-tedesco-vuole-bloccare-sul-nascere-la-commissione-sullafd_19ac733c-1036-4daa-9f67-76e703d71c1c.html",
-     "time": "2026-12-18T20:09:12Z"
-    },
-    {
-     "title": "Si dimette Zaluzhny ambasciatore ucraino a Londra, considerato rivale di Zelensky",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/si-dimette-zaluzhny-ambasciatore-ucraino-a-londra-considerato-rivale-di-zelensky_617f42a1-4375-4b1f-affe-375a3cce8574.html",
-     "time": "2026-12-18T19:22:56Z"
     }
    ]
   },
@@ -215,19 +215,39 @@
    "countries": [],
    "items": [
     {
+     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T00:33:50Z"
+    },
+    {
+     "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+     "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T00:28:59Z"
+    },
+    {
+     "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T00:16:22Z"
+    },
+    {
      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T23:17:49Z"
+     "time": "2026-12-19T00:12:39Z"
+    },
+    {
+     "title": "A little boy's thank you letter takes this Indian film to Oscars",
+     "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-19T00:01:55Z"
+    },
+    {
+     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-18T23:54:54Z"
     },
     {
      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-18T23:01:59Z"
-    },
-    {
-     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T22:41:40Z"
     },
     {
      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -238,11 +258,6 @@
      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-18T21:18:24Z"
-    },
-    {
-     "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-     "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T20:23:54Z"
     },
     {
      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
@@ -258,21 +273,6 @@
      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-18T19:09:26Z"
-    },
-    {
-     "title": "We have never seen this many cyber-attacks. This is why they're happening",
-     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T16:25:48Z"
-    },
-    {
-     "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-     "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T16:24:32Z"
-    },
-    {
-     "title": "German states back commission to assess possible ban on far-right AfD",
-     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-18T15:51:58Z"
     }
    ]
   }
