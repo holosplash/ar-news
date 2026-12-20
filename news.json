@@ -1,6 +1,6 @@
 {
- "version": 284,
- "updated": "2026-12-20T00:45:33Z",
+ "version": 285,
+ "updated": "2026-12-20T06:04:57Z",
  "fallback": "en",
  "regions": [
   {
@@ -14,6 +14,26 @@
     "LU"
    ],
    "items": [
+    {
+     "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
+     "time": "2026-12-20T04:53:55Z"
+    },
+    {
+     "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
+     "time": "2026-12-20T04:40:12Z"
+    },
+    {
+     "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+     "time": "2026-12-20T02:36:21Z"
+    },
+    {
+     "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+     "time": "2026-12-20T01:08:18Z"
+    },
     {
      "title": "tagesthemen",
      "url": "https://www.tagesschau.de/tagesthemen/tt-13052.html",
@@ -53,26 +73,6 @@
      "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
      "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
      "time": "2026-12-19T20:11:20Z"
-    },
-    {
-     "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
-     "time": "2026-12-19T20:06:45Z"
-    },
-    {
-     "title": "tagesschau mit Gebärdensprache",
-     "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12442.html",
-     "time": "2026-12-19T19:38:40Z"
-    },
-    {
-     "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
-     "time": "2026-12-19T19:27:47Z"
-    },
-    {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82706.html",
-     "time": "2026-12-19T19:27:38Z"
     }
    ]
   },
@@ -157,6 +157,26 @@
    ],
    "items": [
     {
+     "title": "Violenza e scene di nudo, l'Iran vieta Gta 6",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_48196486-901a-40c6-b569-e73d52a03475.html",
+     "time": "2026-12-20T05:58:50Z"
+    },
+    {
+     "title": "Giordania, nove persone giustiziate per 'terrorismo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_a1948456-7b43-4605-bc56-2f42bffefd39.html",
+     "time": "2026-12-20T03:33:07Z"
+    },
+    {
+     "title": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_13dbe2a8-048a-4e85-b0db-0d6cfd556500.html",
+     "time": "2026-12-20T02:56:29Z"
+    },
+    {
+     "title": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/allerta-tempesta-negli-usa-a-natale-traffico-piu-intenso-degli-ultimi_cab3f799-46eb-4d1e-acb7-2322d51142bf.html",
+     "time": "2026-12-20T01:36:40Z"
+    },
+    {
      "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_c5dc1c88-f38f-4461-9680-437d2a56a74a.html",
      "time": "2026-12-20T00:35:21Z"
@@ -185,26 +205,6 @@
      "title": "Media, F-16 romeno abbatte un drone sul Mar Nero",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-f-16-romeno-abbatte-un-drone-sul-mar-nero_ab6fa493-b9d3-4c6a-9b57-cbbc47b81904.html",
      "time": "2026-12-19T15:45:08Z"
-    },
-    {
-     "title": "Manovra, ok della commissione allo stop allo spalma-crediti del Superbonus",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-ok-della-commissione-allo-stop-allo-spalma-crediti-del-superbonus_2cfe8979-071d-4449-820a-f941a552e98a.html",
-     "time": "2026-12-19T15:40:53Z"
-    },
-    {
-     "title": "Salvini, sono convinto che la norma sull'idroelettrico si possa cambiare",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/salvini-sono-convinto-che-la-norma-sullidroelettrico-si-possa-cambiare_96bed496-0ff9-48fa-8d9e-ae1de51b2684.html",
-     "time": "2026-12-19T15:40:48Z"
-    },
-    {
-     "title": "Fonti Mit, costo Ponte Stretto non cambia, fondi già previsti rimodulati",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/fonti-mit-costo-ponte-stretto-non-cambia-fondi-gia-previsti_fc60f265-5916-4784-95a7-8ad044723f47.html",
-     "time": "2026-12-19T15:40:34Z"
-    },
-    {
-     "title": "Manovra, il ticket per entrare a Venezia potrà salire fino a 20 euro",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/manovra-il-ticket-per-entrare-a-venezia-potra-salire-fino-a-20-euro_aaffe444-67aa-46f6-ae1a-676db19cac04.html",
-     "time": "2026-12-19T14:53:56Z"
     }
    ]
   },
@@ -214,6 +214,36 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "Dozens injured as Israel anti-government protests turn violent",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T05:48:41Z"
+    },
+    {
+     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T05:26:43Z"
+    },
+    {
+     "title": "Vance calls out hecklers as he's booed at conservative conference",
+     "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T04:15:07Z"
+    },
+    {
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T02:00:53Z"
+    },
+    {
+     "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+     "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T01:15:27Z"
+    },
+    {
+     "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+     "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T00:49:44Z"
+    },
     {
      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
@@ -243,36 +273,6 @@
      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-19T15:59:59Z"
-    },
-    {
-     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T13:01:23Z"
-    },
-    {
-     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T12:37:58Z"
-    },
-    {
-     "title": "US says thousands of Somali refugees could be deported",
-     "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T07:27:23Z"
-    },
-    {
-     "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T05:13:33Z"
-    },
-    {
-     "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-     "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T04:47:47Z"
-    },
-    {
-     "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
-     "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T01:58:10Z"
     }
    ]
   }
