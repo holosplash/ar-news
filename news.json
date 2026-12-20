@@ -1,6 +1,6 @@
 {
- "version": 285,
- "updated": "2026-12-20T06:04:57Z",
+ "version": 286,
+ "updated": "2026-12-20T11:59:19Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
-     "time": "2026-12-20T04:53:55Z"
-    },
-    {
      "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
-     "time": "2026-12-20T04:40:12Z"
+     "time": "2026-12-20T11:36:08Z"
     },
     {
-     "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
-     "time": "2026-12-20T02:36:21Z"
+     "title": "39-Jähriger fährt Hunderte Meter mit dem Auto durch den Stadtbahntunnel",
+     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/auto-faehrt-durch-gleisbett-der-stuttgarter-stadtbahn-100.html",
+     "time": "2026-12-20T11:25:00Z"
     },
     {
-     "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
-     "time": "2026-12-20T01:08:18Z"
+     "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
+     "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
+     "time": "2026-12-20T11:20:24Z"
     },
     {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13052.html",
-     "time": "2026-12-19T23:00:36Z"
+     "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
+     "time": "2026-12-20T10:42:44Z"
     },
     {
-     "title": "Die \"Bromigos\" stellen in Kurzvideos Highlights von Dörfern vor",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704292.html",
-     "time": "2026-12-19T22:43:17Z"
+     "title": "Magdeburg: Gedenken an den Weihnachtsmarkt-Anschlag",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/weihnachtsmarkt-erinnerung-jahrestag-2026,anschlag-gedenken-136.html",
+     "time": "2026-12-20T10:22:20Z"
     },
     {
-     "title": "35 Jahre Haft für Luigi Mangione nach Mord an Krankenversicherungschef in New York",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704290.html",
-     "time": "2026-12-19T22:40:00Z"
+     "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+     "time": "2026-12-20T09:57:16Z"
     },
     {
-     "title": "Wie die Sorge vor Anschlägen Weihnachtsmärkte verändert hat",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704288.html",
-     "time": "2026-12-19T22:37:42Z"
+     "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+     "time": "2026-12-20T09:43:35Z"
     },
     {
-     "title": "Michael Götschenberg, ARD-Terrorismusexperte, zur Festnahme eines islamistischen Gefährders in Berlin",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704284.html",
-     "time": "2026-12-19T22:33:44Z"
+     "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+     "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
+     "time": "2026-12-20T09:35:21Z"
     },
     {
-     "title": "Gedenken am Breitscheidplatz: 10 Jahre nach Anschlag auf den Weihnachtsmarkt",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1704286.html",
-     "time": "2026-12-19T22:33:41Z"
+     "title": "\"Laut US-Militär Schmugglerboot\", Anina Pommerenke, ARD-aktuell, zu US-Angriff auf mutmaßliches Drogenboot",
+     "url": "https://www.tagesschau.de/video/video-1704366.html",
+     "time": "2026-12-20T09:34:24Z"
     },
     {
-     "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
-     "url": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-     "time": "2026-12-19T20:14:27Z"
+     "title": "Anina Pommerenke, ARD-aktuell, zu den ukrainischen Angriffen auf die Krim-Brücke",
+     "url": "https://www.tagesschau.de/video/video-1704364.html",
+     "time": "2026-12-20T09:28:38Z"
     },
     {
-     "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
-     "time": "2026-12-19T20:11:20Z"
+     "title": "Wartende Frau in Indien , \"Backyard\"-Rennen in Hongkong, Trauer in Thailand",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10638.html",
+     "time": "2026-12-20T08:56:26Z"
+    },
+    {
+     "title": "Neue Welle von Cyberangriffen in Australien",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+     "time": "2026-12-20T08:17:01Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Beim Stand von 1:0 – FC Basel – FC Zürich wegen Starkregens abgebrochen",
-     "url": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
-     "time": "2026-12-19T23:39:14Z"
+     "title": "«3 vo 5» – das Kultquiz – Durstige Tannen: Was wissen Sie über den Weihnachtsbaum?",
+     "url": "https://www.srf.ch/radio-srf-1/3-vo-5-das-kultquiz-durstige-tannen-was-wissen-sie-ueber-den-weihnachtsbaum",
+     "time": "2026-12-20T11:51:39Z"
     },
     {
-     "title": "«Gib es Härz» – Pedalo, Pony und Parmelins Cap: So kreativ spendet die Schweiz",
-     "url": "https://www.srf.ch/radio-srf-3/gib-es-haerz-pedalo-pony-und-parmelins-cap-so-kreativ-spendet-die-schweiz",
-     "time": "2026-12-19T23:28:57Z"
+     "title": "Krieg in der Ukraine – Selenski beklagt Verzögerungen bei US-Waffenlieferungen",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-beklagt-verzoegerungen-bei-us-waffenlieferungen",
+     "time": "2026-12-20T11:38:00Z"
     },
     {
-     "title": "Wawrinka-Abschied in Genf – Show und Spass – und eine letzte Backhand zum «Fedrinka»-Sieg",
-     "url": "https://www.srf.ch/sport/tennis/tennis-allgemein/wawrinka-abschied-in-genf-show-und-spass-und-eine-letzte-backhand-zum-fedrinka-sieg",
-     "time": "2026-12-19T22:19:12Z"
+     "title": "Bob-Weltcup in Cortina – Annen fällt nach Malheur zurück – Deutschland jubelt dreifach",
+     "url": "https://www.srf.ch/sport/mehr-sport/bob/bob-weltcup-in-cortina-annen-faellt-nach-malheur-zurueck-deutschland-jubelt-dreifach",
+     "time": "2026-12-20T11:24:59Z"
     },
     {
-     "title": "Debüt im Jahr 2003 – EVZ-Urgestein Diaz tritt dem 1000er-Klub bei",
-     "url": "https://www.srf.ch/sport/eishockey/national-league/debuet-im-jahr-2003-evz-urgestein-diaz-tritt-dem-1000er-klub-bei",
-     "time": "2026-12-19T22:08:45Z"
+     "title": "Cyberangriffe und Datenlecks – Hacker erbeuten Daten von Walliser Staatsangestellten",
+     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-erbeuten-daten-von-walliser-staatsangestellten",
+     "time": "2026-12-20T10:40:45Z"
     },
     {
-     "title": "Notstand wegen El Niño – Zwölf Tote bei Überschwemmungen in Ecuador",
-     "url": "https://www.srf.ch/news/international/notstand-wegen-el-nino-zwoelf-tote-bei-ueberschwemmungen-in-ecuador",
-     "time": "2026-12-19T21:24:33Z"
+     "title": "Alltagsrassismus – «Verlasse ich ein Geschäft, nehme ich die Hände aus den Taschen»",
+     "url": "https://www.srf.ch/news/dialog/alltagsrassismus-verlasse-ich-ein-geschaeft-nehme-ich-die-haende-aus-den-taschen",
+     "time": "2026-12-20T10:24:22Z"
     },
     {
-     "title": "Politische Laufbahnen – Mehr Gehalt und mehr Einfluss: Der Reiz der Lokalpolitik",
-     "url": "https://www.srf.ch/news/dialog/politische-laufbahnen-mehr-gehalt-und-mehr-einfluss-der-reiz-der-lokalpolitik",
-     "time": "2026-12-19T20:56:00Z"
+     "title": "Postzentrale im Tessin – Wo Briefe von Kindern an den Weihnachtsmann ankommen",
+     "url": "https://www.srf.ch/news/schweiz/postzentrale-im-tessin-wo-briefe-von-kindern-an-den-weihnachtsmann-ankommen",
+     "time": "2026-12-20T10:23:34Z"
     },
     {
-     "title": "Umstrittene Statue – Skulpturenstreit im Tal des Todes in der Slowakei",
-     "url": "https://www.srf.ch/news/international/umstrittene-statue-skulpturenstreit-im-tal-des-todes-in-der-slowakei",
-     "time": "2026-12-19T20:20:08Z"
+     "title": "Nach der Bundesratswahl – Amaudruz wirft SVP gezielte Verhinderung ihrer Kandidatur vor",
+     "url": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-amaudruz-wirft-svp-gezielte-verhinderung-ihrer-kandidatur-vor",
+     "time": "2026-12-20T09:57:19Z"
     },
     {
-     "title": "Krieg in der Ukraine – Tote und Verletzte bei Angriffen in der Region Saporischja",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-tote-und-verletzte-bei-angriffen-in-der-region-saporischja",
-     "time": "2026-12-19T20:17:57Z"
+     "title": "Wetterkapriolen in St. Moritz – Zu viel Neuschnee: Auch der Riesenslalom findet nicht statt",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/wetterkapriolen-in-st-moritz-zu-viel-neuschnee-auch-der-riesenslalom-findet-nicht-statt",
+     "time": "2026-12-20T09:23:14Z"
     },
     {
-     "title": "Proteste in Frankreich – Zehntausende Demonstrierende und ebenso viele Sicherheitskräfte",
-     "url": "https://www.srf.ch/news/international/proteste-in-frankreich-zehntausende-demonstrierende-und-ebenso-viele-sicherheitskraefte",
-     "time": "2026-12-19T19:52:03Z"
+     "title": "Ferien über die Festtage – Schweizer zieht es über die Festtage nach Lappland",
+     "url": "https://www.srf.ch/news/gesellschaft/ferien-ueber-die-festtage-schweizer-zieht-es-ueber-die-festtage-nach-lappland",
+     "time": "2026-12-20T08:09:34Z"
     },
     {
-     "title": "Häusliche Gewalt – «Ich musste weg»: Wie Diana im Mädchenhaus Zuflucht fand",
-     "url": "https://www.srf.ch/radio-srf-1/haeusliche-gewalt-ich-musste-weg-wie-diana-im-maedchenhaus-zuflucht-fand",
-     "time": "2026-12-19T19:44:26Z"
+     "title": "Gefahr oder Chance? – «Es braucht eine KI-Strategie für die Schweizer Wirtschaft»",
+     "url": "https://www.srf.ch/news/wirtschaft/gefahr-oder-chance-es-braucht-eine-ki-strategie-fuer-die-schweizer-wirtschaft",
+     "time": "2026-12-20T08:08:38Z"
     },
     {
-     "title": "Coupe de Noël – Weihnachtsschwimmen in Genf lockt 4500 Wagemutige ins Wasser",
-     "url": "https://www.srf.ch/news/schweiz/coupe-de-noel-weihnachtsschwimmen-in-genf-lockt-4500-wagemutige-ins-wasser",
-     "time": "2026-12-19T19:43:03Z"
+     "title": "Zollstreit mit den USA – Wie ungewöhnlich sind Goldbarren und Rolex als Gastgeschenke?",
+     "url": "https://www.srf.ch/news/schweiz/zollstreit-mit-den-usa-wie-ungewoehnlich-sind-goldbarren-und-rolex-als-gastgeschenke",
+     "time": "2026-12-20T08:08:01Z"
     },
     {
-     "title": "Krieg im Nahen Osten – Tel Aviv: Rechte Opposition protestiert gegen Regierung",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-tel-aviv-rechte-opposition-protestiert-gegen-regierung",
-     "time": "2026-12-19T19:27:09Z"
+     "title": "Jemenkrieg – Geheime Gefängnisse im Jemen: Opfer berichten von Folter",
+     "url": "https://www.srf.ch/news/dialog/jemenkrieg-geheime-gefaengnisse-im-jemen-opfer-berichten-von-folter",
+     "time": "2026-12-20T07:45:56Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Violenza e scene di nudo, l'Iran vieta Gta 6",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_48196486-901a-40c6-b569-e73d52a03475.html",
-     "time": "2026-12-20T05:58:50Z"
+     "title": "Migranti, pronta una missione dell'Italia in Ruanda",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/migranti-pronta-una-missione-dellitalia-in-ruanda_3bae326a-b529-4ac1-b9aa-f411cfa7915c.html",
+     "time": "2026-12-20T11:44:18Z"
     },
     {
-     "title": "Giordania, nove persone giustiziate per 'terrorismo'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/giordania-nove-persone-giustiziate-per-terrorismo_a1948456-7b43-4605-bc56-2f42bffefd39.html",
-     "time": "2026-12-20T03:33:07Z"
+     "title": "Il Papa, la tregua tra Russia e Ucraina apra ad un cessate il fuoco definitivo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/il-papa-la-tregua-tra-russia-e-ucraina-apra-ad-un-cessate-il-fuoco-definitivo_6968fd6b-397b-4278-ac36-6c618e909266.html",
+     "time": "2026-12-20T11:33:06Z"
     },
     {
-     "title": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_13dbe2a8-048a-4e85-b0db-0d6cfd556500.html",
-     "time": "2026-12-20T02:56:29Z"
+     "title": "Leone, addolorato per Lampedusa, incoraggio chi soccorre migranti in pericolo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/leone-addolorato-per-lampedusa-incoraggio-chi-soccorre-migranti-in-pericolo_890fd4d3-2eee-4063-bf54-11e6edc68c73.html",
+     "time": "2026-12-20T11:31:14Z"
     },
     {
-     "title": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/allerta-tempesta-negli-usa-a-natale-traffico-piu-intenso-degli-ultimi_cab3f799-46eb-4d1e-acb7-2322d51142bf.html",
-     "time": "2026-12-20T01:36:40Z"
+     "title": "Lollobrigida, su Farm Bill spiegheremo la verità anche ai consumatori Usa",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/lollobrigida-su-farm-bill-spiegheremo-la-verita-anche-ai-consumatori-usa_d92f59fc-740b-450a-a5f1-f6918455f801.html",
+     "time": "2026-12-20T11:29:12Z"
     },
     {
-     "title": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti_c5dc1c88-f38f-4461-9680-437d2a56a74a.html",
-     "time": "2026-12-20T00:35:21Z"
+     "title": "Coldiretti, gli Usa legalizzano i tarocchi del made in Italy, von der Leyen complice",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/coldiretti-gli-usa-legalizzano-i-tarocchi-del-made-in-italy-von-der_324ce8d7-c27d-48e2-bd0f-8db7b74d1d8e.html",
+     "time": "2026-12-20T11:04:27Z"
     },
     {
-     "title": "Serie A: Roma-Juventus 0-3",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/serie-a-roma-juventus-0-3_0340cf19-6abc-44b9-ac3f-39b7e9615d0d.html",
-     "time": "2026-12-19T21:41:01Z"
+     "title": "Fisco sempre più digitale, dalla precompilata all'Ia",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/fisco-sempre-piu-digitale-dalla-precompilata-allia_8119bd7e-3bdd-4cdd-91e2-9a1d07305036.html",
+     "time": "2026-12-20T10:56:07Z"
     },
     {
-     "title": "Media, tre i neonati morti di freddo a Gaza da novembre",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-tre-i-neonati-morti-di-freddo-a-gaza-da-novembre_c83cdee3-a59b-4cbb-ab78-c3730cdfab38.html",
-     "time": "2026-12-19T19:50:05Z"
+     "title": "Italian Sea Group, attesa domani la risposta del Tribunale all'offerta Sanlorenzo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/italian-sea-group-attesa-domani-la-risposta-del-tribunale-allofferta-sanlorenzo_65fb98e2-b64a-4cd7-bb6a-530d2facbebd.html",
+     "time": "2026-12-20T10:54:31Z"
     },
     {
-     "title": "Nyt, 'per l'intelligence Usa c'è la Russia dietro l'esplosione in Serbia'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/nyt-per-lintelligence-usa-ce-la-russia-dietro-lesplosione-in-serbia_e7df3b1a-56cb-4aa6-b70d-3ca8529303d7.html",
-     "time": "2026-12-19T19:34:59Z"
+     "title": "Noemi Bocchi, vincere Ballando è stato come fare la guerra",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/noemi-bocchi-vincere-ballando-e-stato-come-fare-la-guerra_f1e3dcf3-05ad-499b-803f-7516b289fe25.html",
+     "time": "2026-12-20T10:52:51Z"
     },
     {
-     "title": "Paola Del Din, l'ultima agente di Churchill si racconta alla Bbc",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/paola-del-din-lultima-agente-di-churchill-si-racconta-alla-bbc_73f1964c-9903-4423-b018-78dd44dc2c8b.html",
-     "time": "2026-12-19T16:46:41Z"
+     "title": "Dall'attacco all'Ucraina i cibi e le bevande costano il 27% in più",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/dallattacco-allucraina-i-cibi-e-le-bevande-costano-il-27-in-piu_0af8735a-8c4c-4eed-b98b-891f1e426eaa.html",
+     "time": "2026-12-20T10:18:40Z"
     },
     {
-     "title": "Media, F-16 romeno abbatte un drone sul Mar Nero",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/media-f-16-romeno-abbatte-un-drone-sul-mar-nero_ab6fa493-b9d3-4c6a-9b57-cbbc47b81904.html",
-     "time": "2026-12-19T15:45:08Z"
+     "title": "Codacons, per Natale spesa da 17,3 miliardi di euro",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/codacons-per-natale-spesa-da-173-miliardi-di-euro_881680d4-6dd8-4a36-b346-1ff7a664b7a5.html",
+     "time": "2026-12-20T09:52:14Z"
     }
    ]
   },
@@ -215,9 +215,19 @@
    "countries": [],
    "items": [
     {
-     "title": "Dozens injured as Israel anti-government protests turn violent",
+     "title": "Jordan executes three men over deadly church shooting",
+     "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T11:32:25Z"
+    },
+    {
+     "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-20T05:48:41Z"
+     "time": "2026-12-20T11:14:22Z"
+    },
+    {
+     "title": "Iran bans sale of GTA 6 over violence and nudity",
+     "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T09:37:08Z"
     },
     {
      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -263,16 +273,6 @@
      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-19T19:07:20Z"
-    },
-    {
-     "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T17:22:40Z"
-    },
-    {
-     "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-     "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-19T15:59:59Z"
     }
    ]
   }
