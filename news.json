@@ -1,6 +1,6 @@
 {
- "version": 288,
- "updated": "2026-12-20T20:41:01Z",
+ "version": 289,
+ "updated": "2026-12-21T00:20:26Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82630.html",
-     "time": "2026-12-20T19:32:03Z"
+     "title": "Magdeburg erinnert an den Weihnachtsmarkt-Anschlag",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/magdeburg/magdeburg/weihnachtsmarkt-erinnerung-jahrestag-2026-lichterkette,anschlag-gedenken-136.html",
+     "time": "2026-12-21T00:06:58Z"
     },
     {
-     "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-     "time": "2026-12-20T19:21:40Z"
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13044.html",
+     "time": "2026-12-20T23:06:43Z"
     },
     {
-     "title": "Kathedrale von L'Aquila in Italien nach verheerendem Erdbeben wiederöffnet",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704598.html",
-     "time": "2026-12-20T19:17:39Z"
+     "title": "Erster Verdacht zum Auslöser der Explosion der serbischen Sprengstofffabrik",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704642.html",
+     "time": "2026-12-20T23:05:07Z"
     },
     {
-     "title": "Ausschreitungen bei Protesten gegen Eisenkots Regierung in Israel",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html",
-     "time": "2026-12-20T19:14:56Z"
+     "title": "Gemeindetag des Zentralrats der Juden: Sorge vor Antisemitismus und AfD-Wahlsieg",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704626.html",
+     "time": "2026-12-20T23:04:58Z"
     },
     {
-     "title": "Anhänger der Terrororganisation Hisbollah protestieren in Beirut gegen geplante Entwaffnung",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704594.html",
-     "time": "2026-12-20T19:14:54Z"
+     "title": "Nach Explosion in serbischer Sprengstofffabrik: Polen verschärft Sicherheitsregeln für Rüstungsbetriebe",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704622.html",
+     "time": "2026-12-20T23:04:39Z"
     },
     {
-     "title": "Gedenkveranstaltung in Magdeburg am zweiten Jahrestag nach Anschlag auf Weihnachtsmarkt",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704586.html",
-     "time": "2026-12-20T19:11:51Z"
+     "title": "Andreas Herz, ARD Wien, zu Reaktionen in Serbien auf US-Bericht zur Sprengstoffexplosion",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1704620.html",
+     "time": "2026-12-20T23:04:35Z"
     },
     {
-     "title": "Hintergründe der massiven Explosion in Serbien: Hinweise auf russischen Militärgeheimdienst",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704588.html",
-     "time": "2026-12-20T19:11:49Z"
-    },
-    {
-     "title": "Nach Explosion in Serbien: Schutz des strategisch wichtigen Betriebs Nitro-Chem in Polen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704592.html",
-     "time": "2026-12-20T19:11:48Z"
-    },
-    {
-     "title": "Erneut gegenseitige Angriffe im russischen Krieg gegen die Ukraine",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704590.html",
-     "time": "2026-12-20T19:11:46Z"
+     "title": "SC Freiburg überwintert auf Platz zwei",
+     "url": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
+     "time": "2026-12-20T23:00:24Z"
     },
     {
      "title": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller",
      "url": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
-     "time": "2026-12-20T18:50:54Z"
+     "time": "2026-12-20T23:00:09Z"
     },
     {
      "title": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
      "url": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
-     "time": "2026-12-20T18:36:36Z"
+     "time": "2026-12-20T21:14:40Z"
     },
     {
-     "title": "Handball-EM: Ungarn holt Bronze nach 79-Tore-Krimi gegen Norwegen",
-     "url": "https://www.sportschau.de/handball/frauen-em/ungarn-holt-bronze-nach-79-tore-krimi-gegen-norwegen,spielbericht-norwegen-ungarn-100.html",
-     "time": "2026-12-20T18:34:22Z"
+     "title": "Zverev, Aicher und deutsche Hockey-Männer sind \"Sportler des Jahres\" 2026",
+     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-zverev-102.html",
+     "time": "2026-12-20T21:05:00Z"
+    },
+    {
+     "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+     "url": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+     "time": "2026-12-20T20:43:17Z"
+    },
+    {
+     "title": "tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82630.html",
+     "time": "2026-12-20T19:32:03Z"
     }
    ]
   },
@@ -84,6 +84,16 @@
     "CH"
    ],
    "items": [
+    {
+     "title": "Krieg in der Ukraine – Mindestens fünf Tote bei russischen Angriffen auf Saporischja",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-mindestens-fuenf-tote-bei-russischen-angriffen-auf-saporischja",
+     "time": "2026-12-20T23:35:25Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – Beirut: Toter und Verletzte bei Hisbollah-Demonstration",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-beirut-toter-und-verletzte-bei-hisbollah-demonstration",
+     "time": "2026-12-20T21:09:51Z"
+    },
     {
      "title": "20 Tote bei Lampedusa – Zentrale Mittelmeerroute bleibt tödlich für Migranten aus Afrika",
      "url": "https://www.srf.ch/news/international/20-tote-bei-lampedusa-zentrale-mittelmeerroute-bleibt-toedlich-fuer-migranten-aus-afrika",
@@ -133,16 +143,6 @@
      "title": "Nach angeblichem Einfädler – Überraschungsmann von Val d'Isère gibt seinen Podestplatz zurück",
      "url": "https://www.srf.ch/sport/ski-alpin/nach-angeblichem-einfaedler-ueberraschungsmann-von-val-d-isere-gibt-seinen-podestplatz-zurueck",
      "time": "2026-12-20T16:40:25Z"
-    },
-    {
-     "title": "Gewalt gegen neue Regierung – Netanjahus Rhetorik dient nur ihm selbst – aber nicht Israel",
-     "url": "https://www.srf.ch/news/international/nahost/gewalt-gegen-neue-regierung-netanjahus-rhetorik-dient-nur-ihm-selbst-aber-nicht-israel",
-     "time": "2026-12-20T15:24:18Z"
-    },
-    {
-     "title": "Lange Überzahl gegen Vaduz – Lugano holt spät ein 0:2 auf – und ärgert sich dennoch",
-     "url": "https://www.srf.ch/sport/fussball/super-league/lange-ueberzahl-gegen-vaduz-lugano-holt-spaet-ein-0-2-auf-und-aergert-sich-dennoch",
-     "time": "2026-12-20T15:24:14Z"
     }
    ]
   },
@@ -215,6 +215,11 @@
    "countries": [],
    "items": [
     {
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-20T22:19:15Z"
+    },
+    {
      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-20T17:57:08Z"
@@ -228,11 +233,6 @@
      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-20T16:23:27Z"
-    },
-    {
-     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-20T15:50:30Z"
     },
     {
      "title": "Vance calls out hecklers as he's booed at conservative conference",
