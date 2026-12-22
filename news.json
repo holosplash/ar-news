@@ -1,6 +1,6 @@
 {
- "version": 292,
- "updated": "2026-12-21T22:56:41Z",
+ "version": 293,
+ "updated": "2026-12-22T03:48:35Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,12 +15,22 @@
    ],
    "items": [
     {
+     "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+     "time": "2026-12-22T01:36:04Z"
+    },
+    {
+     "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+     "time": "2026-12-22T01:22:36Z"
+    },
+    {
      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
      "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
      "time": "2026-12-21T21:55:27Z"
     },
     {
-     "title": "\"Wanderer im Nebelmeer\": Zweifel an der Herkunft",
+     "title": "Neue Zweifel: Nicht von Caspar David Friedrich?",
      "url": "https://www.tagesschau.de/tagesthemen/video-1705236.html",
      "time": "2026-12-21T21:27:05Z"
     },
@@ -63,16 +73,6 @@
      "title": "Insolvenzverfahren für Flughafen Rostock-Laage angeordnet",
      "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/flughafen-rostock-laage-gericht-ordnet-insolvenzverfahren-an,flughafen-558.html",
      "time": "2026-12-21T19:43:27Z"
-    },
-    {
-     "title": "Neue Vorschläge für ein Prüfverfahren eines AfD-Verbots",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705200.html",
-     "time": "2026-12-21T19:32:26Z"
-    },
-    {
-     "title": "Experiment von OpenAI wegen selbstständiger KI-Agenten abgebrochen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705190.html",
-     "time": "2026-12-21T19:27:57Z"
     }
    ]
   },
@@ -157,6 +157,16 @@
    ],
    "items": [
     {
+     "title": "Eisenkot in partenza per gli Usa, 'Trump il più grande amico di Israele'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/eisenkot-in-partenza-per-gli-usa-trump-il-piu-grande-amico-di-israele_7b2fa639-d35a-4aa7-ac03-381c1c03f617.html",
+     "time": "2026-12-22T00:19:42Z"
+    },
+    {
+     "title": "Neymar rinnova il suo contratto con il Santos fino al 2027",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/neymar-rinnova-il-suo-contratto-con-il-santos-fino-al-2027_eda0d738-0f03-4c1f-97bc-940fbbebd9d9.html",
+     "time": "2026-12-22T00:10:53Z"
+    },
+    {
      "title": "Vertici Ue, 'deploriamo l'adozione degli Usa del Match Act'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/vertici-ue-deploriamo-ladozione-degli-usa-del-match-act_00c3bd72-832d-4a04-b8d1-d2064144ff2f.html",
      "time": "2026-12-21T22:05:11Z"
@@ -195,16 +205,6 @@
      "title": "Giorgetti, manovre di oggi come l'arte contemporanea, belle per i critici",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/giorgetti-manovre-di-oggi-come-larte-contemporanea-belle-per-i-critici_32c086a0-ff71-4b1d-b934-e3b0c62576f4.html",
      "time": "2026-12-21T19:14:23Z"
-    },
-    {
-     "title": "Abbonamenti a servizi digitali e IA, istruttoria Antitrust a Google e Microsoft",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_c49f6dd2-c7c9-4e49-b711-72e6eefae281.html",
-     "time": "2026-12-21T17:55:59Z"
-    },
-    {
-     "title": "Da 'cotti in fragranza' a 'dolci evasioni', online i prodotti dei detenuti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/da-cotti-in-fragranza-a-dolci-evasioni-online-i-prodotti-dei-detenuti_c9f31ea7-2e44-4361-ba07-c40949272614.html",
-     "time": "2026-12-21T17:32:28Z"
     }
    ]
   },
@@ -215,9 +215,24 @@
    "countries": [],
    "items": [
     {
+     "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+     "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T03:36:05Z"
+    },
+    {
      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T22:52:24Z"
+     "time": "2026-12-22T01:35:15Z"
+    },
+    {
+     "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-21T23:06:49Z"
+    },
+    {
+     "title": "Why Canada is asking citizens to keep cash on hand",
+     "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-21T23:02:47Z"
     },
     {
      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
@@ -228,11 +243,6 @@
      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-21T22:44:35Z"
-    },
-    {
-     "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-     "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T19:12:03Z"
     },
     {
      "title": "Two polar bears killed in Iceland after rare sighting in country",
@@ -263,16 +273,6 @@
      "title": "Four Seasons singer Frankie Valli dies aged 92",
      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-21T13:26:08Z"
-    },
-    {
-     "title": "European investigators to help Serbia establish cause of deadly explosion",
-     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T13:08:30Z"
-    },
-    {
-     "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-     "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T13:01:36Z"
     }
    ]
   }
