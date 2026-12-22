@@ -1,6 +1,6 @@
 {
- "version": 294,
- "updated": "2026-12-22T11:20:27Z",
+ "version": 295,
+ "updated": "2026-12-22T18:12:18Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "\"Nach Ruhe sieht das nicht aus\", Nicole Kohnert, ARD Berlin, zu Kanzler Merz' Nein zu Bund-Länder-AG für AfD-Prüfung",
-     "url": "https://www.tagesschau.de/video/video-1705370.html",
-     "time": "2026-12-22T11:16:35Z"
+     "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
+     "time": "2026-12-22T17:55:17Z"
     },
     {
-     "title": "\"UNICEF Deutschland Foto des Jahres 2026\", Weihnachtsmann in Spanien, Kunstinstallation in Indonesien",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10642.html",
-     "time": "2026-12-22T11:15:41Z"
+     "title": "Diego Maradonas Tod: Harte Urteile wegen Tötungsdelikt",
+     "url": "https://www.sportschau.de/fussball/harte-urteile-im-prozess-um-maradonas-tod,diego-armando-maradona-urteile-anklage-100.html",
+     "time": "2026-12-22T17:46:10Z"
+    },
+    {
+     "title": "Marktbericht: Weihnachtsrally am Aktienmarkt",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+     "time": "2026-12-22T17:43:20Z"
     },
     {
      "title": "Anschlag auf Rüstungsfirma befürchtet: Festnahmen in Südbaden",
      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/baden-festnahme-anschlagsplaene-ruestungsfirma-100.html",
-     "time": "2026-12-22T10:59:12Z"
+     "time": "2026-12-22T17:32:00Z"
     },
     {
-     "title": "Steuern, Rente, Pflege: Warum stocken die Reformen?",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1705216.html",
-     "time": "2026-12-22T10:33:53Z"
+     "title": "Diplomatin Catherine Pollard übernimmt vorübergehend Vorsitz des UN-Sicherheitsrats",
+     "url": "https://www.tagesschau.de/video/video-1705570.html",
+     "time": "2026-12-22T17:16:44Z"
     },
     {
-     "title": "Pollard folgt auf Guterres – aber nur als Übergangslösung",
-     "url": "https://www.tagesschau.de/video/video-1705286.html",
-     "time": "2026-12-22T10:33:44Z"
+     "title": "Unicef Deutschland kürt Foto des Jahres von französischer Fotografin Gaëlle Girbes",
+     "url": "https://www.tagesschau.de/video/video-1705578.html",
+     "time": "2026-12-22T17:16:39Z"
     },
     {
-     "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
-     "url": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
-     "time": "2026-12-22T10:20:33Z"
+     "title": "Antje Erhard, HR, zur Übernahme der Commerzbank durch UniCredit",
+     "url": "https://www.tagesschau.de/video/video-1705580.html",
+     "time": "2026-12-22T17:16:35Z"
     },
     {
-     "title": "\"Neue Stufe der Eskalation im Alltag und nicht an der Front\", Mariia Fedorova, ARD Kiew, zur Lage in der Ukraine",
-     "url": "https://www.tagesschau.de/video/video-1705338.html",
-     "time": "2026-12-22T09:54:49Z"
+     "title": "Israels neuer Regierungschef Eisenkot trifft auf US-Präsident Trump",
+     "url": "https://www.tagesschau.de/video/video-1705574.html",
+     "time": "2026-12-22T17:13:46Z"
     },
     {
-     "title": "Bundesverfassungsgericht urteilt zu 100.000-Euro-Grenze beim Elternunterhalt",
-     "url": "https://www.tagesschau.de/video/video-1705336.html",
-     "time": "2026-12-22T09:51:56Z"
+     "title": "Holger Schmidt, ARD-Terrorismusexperte, über mutmaßliche Anschlagspläne auf Rüstungsunternehmen in BaWü",
+     "url": "https://www.tagesschau.de/video/video-1705568.html",
+     "time": "2026-12-22T17:11:19Z"
     },
     {
-     "title": "Weihnachtszeit in Russland im Schatten des Angriffskriegs auf die Ukraine",
-     "url": "https://www.tagesschau.de/video/video-1705334.html",
-     "time": "2026-12-22T09:48:51Z"
+     "title": "Alexander Budweg, ARD Berlin, über die Meinung von Kanzler Merz zur Bund-Länder-AG",
+     "url": "https://www.tagesschau.de/video/video-1705564.html",
+     "time": "2026-12-22T17:09:21Z"
     },
     {
-     "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
-     "time": "2026-12-22T09:14:24Z"
+     "title": "Kommunen scheitern mit Klage gegen Grenze bei Elternunterhalt",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
+     "time": "2026-12-22T16:56:43Z"
     },
     {
-     "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-     "time": "2026-12-22T09:05:03Z"
-    },
-    {
-     "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-     "time": "2026-12-22T09:02:41Z"
+     "title": "Syrische Mutter mit Kind hängt am Flughafen München fest",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
+     "time": "2026-12-22T16:44:09Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Ausschreitungen in Lausanne – Die Waadtländer Polizei befürchtet radikalere Demonstrationen",
-     "url": "https://www.srf.ch/news/dialog/ausschreitungen-in-lausanne-die-waadtlaender-polizei-befuerchtet-radikalere-demonstrationen",
-     "time": "2026-12-22T11:03:02Z"
+     "title": "Demografiekrise – Thailand altert, bevor es reich wird",
+     "url": "https://www.srf.ch/news/international/demografiekrise-thailand-altert-bevor-es-reich-wird",
+     "time": "2026-12-22T17:59:49Z"
     },
     {
-     "title": "Gasversorgung gesichert? – Die Lage am Gasmarkt entspannt sich – für den Moment",
-     "url": "https://www.srf.ch/news/wirtschaft/gasversorgung-gesichert-die-lage-am-gasmarkt-entspannt-sich-fuer-den-moment",
-     "time": "2026-12-22T10:59:42Z"
+     "title": "Made in Switzerland – Ein Thurgauer baut Posaunen für Bad Bunnys Band",
+     "url": "https://www.srf.ch/radio-srf-3/musik/made-in-switzerland-ein-thurgauer-baut-posaunen-fuer-bad-bunnys-band",
+     "time": "2026-12-22T16:50:19Z"
     },
     {
-     "title": "Einblick in die High Society – «Champagner ist das Wasser von St. Moritz»",
-     "url": "https://www.srf.ch/sendungen/dok/einblick-in-die-high-society-champagner-ist-das-wasser-von-st-moritz",
-     "time": "2026-12-22T10:57:53Z"
+     "title": "Nach der Bundesratswahl – Symbolische Schlüsselübergabe zwischen Parmelin und Chiesa",
+     "url": "https://www.srf.ch/news/schweiz/nach-der-bundesratswahl-symbolische-schluesseluebergabe-zwischen-parmelin-und-chiesa",
+     "time": "2026-12-22T16:38:18Z"
     },
     {
-     "title": "Weihnachtsdeko aus der Natur – Weihnachtsschmuck selber machen: Kreative Ideen aus dem Garten",
-     "url": "https://www.srf.ch/radio-srf-1/weihnachtsdeko-aus-der-natur-weihnachtsschmuck-selber-machen-kreative-ideen-aus-dem-garten",
-     "time": "2026-12-22T10:54:25Z"
+     "title": "Türkei – Kind lebend aus eingestürztem Haus geborgen",
+     "url": "https://www.srf.ch/news/international/tuerkei-kind-lebend-aus-eingestuerztem-haus-geborgen",
+     "time": "2026-12-22T16:33:24Z"
     },
     {
-     "title": "Krieg im Nahen Osten – Bericht: Mehrere Tote im Irak nach mutmasslichem US-Angriff",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-bericht-mehrere-tote-im-irak-nach-mutmasslichem-us-angriff",
-     "time": "2026-12-22T10:27:50Z"
+     "title": "Erzwungener Kuss – Urteil gegen Fussballfunktionär Luis Rubiales bestätigt",
+     "url": "https://www.srf.ch/news/international/erzwungener-kuss-urteil-gegen-fussballfunktionaer-luis-rubiales-bestaetigt",
+     "time": "2026-12-22T16:12:18Z"
     },
     {
-     "title": "Krieg in der Ukraine – Selenski meldet Treffer mit eigener ballistischer Rakete",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-meldet-treffer-mit-eigener-ballistischer-rakete",
-     "time": "2026-12-22T10:18:57Z"
+     "title": "Krieg im Nahen Osten – Israels Polizei appelliert wegen Ausschreitungen an Eltern",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-israels-polizei-appelliert-wegen-ausschreitungen-an-eltern",
+     "time": "2026-12-22T16:02:08Z"
     },
     {
-     "title": "Milliardengewinne – «El Gordo»: Ganz Spanien im Lotteriefieber",
-     "url": "https://www.srf.ch/news/international/milliardengewinne-el-gordo-ganz-spanien-im-lotteriefieber",
-     "time": "2026-12-22T10:05:59Z"
+     "title": "Nach Masernausbruch in Basel – «Nach Silvester können wir Folgeerkrankungen ausschliessen»",
+     "url": "https://www.srf.ch/news/schweiz/nach-masernausbruch-in-basel-nach-silvester-koennen-wir-folgeerkrankungen-ausschliessen",
+     "time": "2026-12-22T15:59:56Z"
     },
     {
-     "title": "1.2 Millionen Menschen – Anteil der Doppelbürger in der Schweiz steigt auf 22 Prozent",
-     "url": "https://www.srf.ch/news/schweiz/1-2-millionen-menschen-anteil-der-doppelbuerger-in-der-schweiz-steigt-auf-22-prozent",
-     "time": "2026-12-22T09:42:48Z"
+     "title": "Regierungswechsel in Israel – Erstes Treffen: Trump und Eisenkot schmieden Nahost-Strategie",
+     "url": "https://www.srf.ch/news/international/regierungswechsel-in-israel-erstes-treffen-trump-und-eisenkot-schmieden-nahost-strategie",
+     "time": "2026-12-22T15:56:31Z"
     },
     {
-     "title": "Kulturnews in Kurzform – Schweizer Museen verzeichneten 2025 einen Besucherrekord",
-     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-schweizer-museen-verzeichneten-2025-einen-besucherrekord",
-     "time": "2026-12-22T09:37:20Z"
+     "title": "Prozess in Argentinien – Lange Haftstrafen im Maradona-Prozess",
+     "url": "https://www.srf.ch/news/international/prozess-in-argentinien-lange-haftstrafen-im-maradona-prozess",
+     "time": "2026-12-22T15:51:38Z"
     },
     {
-     "title": "Hochansteckende Krankheit – Nach Masernausbruch in Basel: 73 Personen in Quarantäne",
-     "url": "https://www.srf.ch/news/schweiz/hochansteckende-krankheit-nach-masernausbruch-in-basel-73-personen-in-quarantaene",
-     "time": "2026-12-22T09:16:12Z"
+     "title": "Umstrittener Test zugelassen – Krebs im Blut erkennen: Was der neue Bluttest kann und was nicht",
+     "url": "https://www.srf.ch/wissen/gesundheit/umstrittener-test-zugelassen-krebs-im-blut-erkennen-was-der-neue-bluttest-kann-und-was-nicht",
+     "time": "2026-12-22T15:48:04Z"
     },
     {
-     "title": "Verbot von Wahlplakaten – Zuchwil kippt das kürzlich beschlossene Plakatverbot",
-     "url": "https://www.srf.ch/news/schweiz/verbot-von-wahlplakaten-zuchwil-kippt-das-kuerzlich-beschlossene-plakatverbot",
-     "time": "2026-12-22T09:11:37Z"
+     "title": "Religionszugehörigkeit – Konfessionslos zu sein, bleibt in der Schweiz im Trend",
+     "url": "https://www.srf.ch/news/schweiz/religionszugehoerigkeit-konfessionslos-zu-sein-bleibt-in-der-schweiz-im-trend",
+     "time": "2026-12-22T15:24:50Z"
     },
     {
-     "title": "Jahrelange Vergewaltigung – Ein britischer «Fall Pelicot» erschüttert das Land",
-     "url": "https://www.srf.ch/news/international/jahrelange-vergewaltigung-ein-britischer-fall-pelicot-erschuettert-das-land",
-     "time": "2026-12-22T08:12:41Z"
+     "title": "Erstliga-Match in Benin – Bienen greifen während Fussballspiel an",
+     "url": "https://www.srf.ch/news/international/erstliga-match-in-benin-bienen-greifen-waehrend-fussballspiel-an",
+     "time": "2026-12-22T15:20:42Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Accordo vincolante Mcc-Credem su cessione Bdm Banca, istituto vale 450 milioni",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/accordo-vincolante-mcc-credem-su-cessione-bdm-banca-istituto-vale-450_66158c7a-7822-4021-a76b-60fe7373de86.html",
-     "time": "2026-12-22T11:17:40Z"
+     "title": "Via libera del Consiglio dei ministri al decreto Milleproroghe",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/via-libera-del-consiglio-dei-ministri-al-decreto-milleproroghe_6490564f-4bcf-4bf5-b10c-8458d63da216.html",
+     "time": "2026-12-22T17:27:36Z"
     },
     {
-     "title": "Natale: con Selfiestreet le immagini del Papa in 3D su maxischermi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/natale-con-selfiestreet-le-immagini-del-papa-in-3d-su-maxischermi_77c8f926-a6ab-4726-b367-5b8f79d42d55.html",
-     "time": "2026-12-22T10:46:29Z"
+     "title": "Manovra, sull'idroelettrico impegno del governo ad avviare un tavolo di confronto",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/manovra-sullidroelettrico-impegno-del-governo-ad-avviare-un-tavolo-di-confronto_d8c237c1-30a5-4afc-93f4-3377d1f8c0c9.html",
+     "time": "2026-12-22T17:22:18Z"
     },
     {
-     "title": "Ok definitivo al Registro orfani femminicidi, voto unanime al Senato",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/ok-definitivo-al-registro-orfani-femminicidi-voto-unanime-al-senato_b1480f38-4fc9-4749-8d99-eb5c67001fe2.html",
-     "time": "2026-12-22T10:36:21Z"
+     "title": "Lo spread Btp-Bund chiude in rialzo a 105 punti base",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/lo-spread-btp-bund-chiude-in-rialzo-a-105-punti-base_60bb59c4-4158-432b-a817-d085eb979052.html",
+     "time": "2026-12-22T17:03:48Z"
     },
     {
-     "title": "Bankitalia, nel 2025 prezzo medio conti correnti in calo a 81,3 euro",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/bankitalia-nel-2025-prezzo-medio-conti-correnti-in-calo-a-813-euro_6a2c141f-7841-42fb-8fa3-776e14a6110e.html",
-     "time": "2026-12-22T10:26:04Z"
+     "title": "Borsa: Milano sale col Banco, Azimut e Nexi, male i tecnologici",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/borsa-milano-sale-col-banco-azimut-e-nexi-male-i-tecnologici_5efd469d-c417-4022-baaf-1ac5279e02e1.html",
+     "time": "2026-12-22T17:00:59Z"
     },
     {
-     "title": "Crediti deteriorati Mps, assolti Viola, Profumo e Tononi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/crediti-deteriorati-mps-assolti-viola-profumo-e-tononi_036163c7-048f-4f73-ac94-64a4df015d6a.html",
-     "time": "2026-12-22T10:19:42Z"
+     "title": "Borsa: l'Europa chiude in rialzo, Francoforte +0,59%",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/borsa-leuropa-chiude-in-rialzo-francoforte-059_72f753b2-2a3b-4665-87ec-47c058750b05.html",
+     "time": "2026-12-22T16:47:28Z"
     },
     {
-     "title": "Cremlino, 'nessun coinvolgimento in esplosione in Serbia, anche i serbi lo negano'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/cremlino-nessun-coinvolgimento-in-esplosione-in-serbia-anche-i-serbi-lo-negano_0af2e279-e8ea-4f88-9f8d-b01818b0dac4.html",
-     "time": "2026-12-22T10:14:01Z"
+     "title": "Borsa: Milano chiude in rialzo (+0,59%)",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/borsa-milano-chiude-in-rialzo-059_a5bf0d38-9647-4036-b209-fbe66e2358e9.html",
+     "time": "2026-12-22T16:42:11Z"
     },
     {
-     "title": "Conte, su Kiev successo non mio ma di migliaia di cittadini, ora parola a primarie",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/conte-su-kiev-successo-non-mio-ma-di-migliaia-di-cittadini-ora-parola-a-primarie_199c5bf0-161f-4e7b-af75-46ee7302733c.html",
-     "time": "2026-12-22T09:58:47Z"
+     "title": "L'estranea di Strippoli tra i 20 migliori film internazionali del 2026 per Variety",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_1959bae1-890c-4632-bc81-d45efd46e037.html",
+     "time": "2026-12-22T15:53:18Z"
     },
     {
-     "title": "Istat, fornitura energia e gas rincara ancora a novembre, +50,3% annuo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/istat-fornitura-energia-e-gas-rincara-ancora-a-novembre-503-annuo_d4789c99-3e18-4f61-887b-e3d622a4aed6.html",
-     "time": "2026-12-22T09:55:55Z"
+     "title": "Processo Maradona, condanna a 10 anni per il neurochirurgo Luque",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/processo-maradona-condanna-a-10-anni-per-il-neurochirurgo-luque_24471abc-38b4-4e89-9092-d1590ba97f8e.html",
+     "time": "2026-12-22T15:52:25Z"
     },
     {
-     "title": "Bce, raddoppiati cyberattacchi a banche, 'tenere piccola riserva contanti'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/bce-raddoppiati-cyberattacchi-a-banche-tenere-piccola-riserva-contanti_851b655d-e4a8-447a-a565-4a9727af4830.html",
-     "time": "2026-12-22T09:34:13Z"
+     "title": "Il decreto Campi Flegrei è legge. Ok al Senato, il M5s vota sì",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/il-decreto-campi-flegrei-e-legge.-ok-al-senato-il-m5s-vota-si_317d59d2-96cc-4aec-885e-11bb0a16e9fa.html",
+     "time": "2026-12-22T15:48:34Z"
     },
     {
-     "title": "+Europa, inaccettabile rinvio su Kiev, decideremo se e come partecipare a primarie",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/europa-inaccettabile-rinvio-su-kiev-decideremo-se-e-come-partecipare-a-primarie_9cae5ce0-5c4c-4584-ba2a-93ea11bcfbcf.html",
-     "time": "2026-12-22T09:15:27Z"
+     "title": "Fonti governo, slitterà a fine 2027 l'adeguamento degli arretrati dei magistrati",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/fonti-governo-slittera-a-fine-2027-ladeguamento-degli-arretrati-dei-magistrati_0fb12abb-0d7e-4266-8370-daf0721c6513.html",
+     "time": "2026-12-22T15:44:22Z"
     }
    ]
   },
@@ -215,64 +215,64 @@
    "countries": [],
    "items": [
     {
+     "title": "Trump announces deal to sell Red Cross building to his library foundation",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T18:10:32Z"
+    },
+    {
+     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T18:05:19Z"
+    },
+    {
+     "title": "Six members of Maradona's medical team guilty of contributing to his death",
+     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T17:58:06Z"
+    },
+    {
      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T09:13:47Z"
+     "time": "2026-12-22T17:38:10Z"
     },
     {
-     "title": "Singapore jails man who punched passenger for reclining seat on flight",
-     "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T09:11:43Z"
+     "title": "Houthis and Yemen government trade blame after strike kills 17",
+     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T17:11:51Z"
     },
     {
-     "title": "India bans foreigners from joining anti-government protests",
-     "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T07:46:08Z"
+     "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+     "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T16:41:08Z"
     },
     {
-     "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T15:18:27Z"
+    },
+    {
+     "title": "China and EU criticise US move to restrict AI chip exports",
      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T06:54:51Z"
+     "time": "2026-12-22T14:38:28Z"
     },
     {
-     "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-     "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T06:00:17Z"
+     "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T14:07:48Z"
     },
     {
-     "title": "US passes bill to ban prediction market bets on death and war",
-     "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T02:55:57Z"
+     "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T12:57:35Z"
     },
     {
-     "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
-     "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T00:34:03Z"
+     "title": "Iran blames US for deadly drone strike in Iraq",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T12:47:13Z"
     },
     {
      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T23:06:49Z"
-    },
-    {
-     "title": "Why Canada is asking citizens to keep cash on hand",
-     "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T23:02:47Z"
-    },
-    {
-     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-     "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T22:46:57Z"
-    },
-    {
-     "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T22:44:35Z"
-    },
-    {
-     "title": "SpaceX successfully catches booster after Starship rocket launch",
-     "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-21T22:13:31Z"
+     "time": "2026-12-22T12:25:25Z"
     }
    ]
   }
