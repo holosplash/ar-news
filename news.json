@@ -1,6 +1,6 @@
 {
- "version": 296,
- "updated": "2026-12-22T23:29:21Z",
+ "version": 297,
+ "updated": "2026-12-23T03:34:54Z",
  "fallback": "en",
  "regions": [
   {
@@ -14,6 +14,21 @@
     "LU"
    ],
    "items": [
+    {
+     "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+     "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html",
+     "time": "2026-12-23T03:25:46Z"
+    },
+    {
+     "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
+     "time": "2026-12-23T01:22:53Z"
+    },
+    {
+     "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
+     "time": "2026-12-23T00:44:05Z"
+    },
     {
      "title": "Israels Ministerpräsident Eisenkot und US-Präsident Trump besprechen Lage im Nahen Osten",
      "url": "https://www.tagesschau.de/tagesthemen/video-1705830.html",
@@ -55,24 +70,9 @@
      "time": "2026-12-22T19:41:16Z"
     },
     {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82832.html",
-     "time": "2026-12-22T19:17:54Z"
-    },
-    {
-     "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-     "time": "2026-12-22T18:54:11Z"
-    },
-    {
-     "title": "Atemwegs-Virus: Was zu den MERS-Fällen in China bekannt ist",
-     "url": "https://www.tagesschau.de/wissen/gesundheit/mers-coronavirus-in-china-100.html",
-     "time": "2026-12-22T18:40:59Z"
-    },
-    {
-     "title": "Syrische Mutter mit Kind hängt am Flughafen München fest",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
-     "time": "2026-12-22T18:40:44Z"
+     "title": "Verurteilter Straftäter wird Büroleiter von AfD-Justizminister in Sachsen-Anhalt",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel,verurteilter-straftaeter-justizminister-buero-100.html",
+     "time": "2026-12-22T19:33:24Z"
     }
    ]
   },
@@ -85,14 +85,19 @@
    ],
    "items": [
     {
-     "title": "Krieg im Nahen Osten – Treffen zwischen Donald Trump und Gadi Eisenkot hat begonnen",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-treffen-zwischen-donald-trump-und-gadi-eisenkot-hat-begonnen",
-     "time": "2026-12-22T21:57:50Z"
+     "title": "Schauspieler und Regisseur – Clint Eastwood ist im Alter von 96 Jahren verstorben",
+     "url": "https://www.srf.ch/news/schauspieler-und-regisseur-clint-eastwood-ist-im-alter-von-96-jahren-verstorben",
+     "time": "2026-12-23T02:56:12Z"
     },
     {
-     "title": "Krieg in der Ukraine – Kiew unter russischem Raketenbeschuss",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-kiew-unter-russischem-raketenbeschuss",
-     "time": "2026-12-22T21:55:15Z"
+     "title": "Krieg im Nahen Osten – US-Präsident Trump hat Gadi Eisenkot empfangen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-us-praesident-trump-hat-gadi-eisenkot-empfangen",
+     "time": "2026-12-23T01:42:46Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Mark Rutte: «Was die Ukraine braucht, ist dauerhafter Frieden»",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-mark-rutte-was-die-ukraine-braucht-ist-dauerhafter-frieden",
+     "time": "2026-12-23T00:03:36Z"
     },
     {
      "title": "National League am Dienstag – Zug beendet Berns Lauf, ZSC seine negative Dezember-Serie",
@@ -138,11 +143,6 @@
      "title": "Im zweiten Anlauf – Reusser in Exekutivrat von Swiss Olympic gewählt",
      "url": "https://www.srf.ch/sport/mehr-sport/allgemein/im-zweiten-anlauf-reusser-in-exekutivrat-von-swiss-olympic-gewaehlt",
      "time": "2026-12-22T18:34:38Z"
-    },
-    {
-     "title": "Prozess in Argentinien – Lange Haftstrafen im Maradona-Prozess",
-     "url": "https://www.srf.ch/news/international/prozess-in-argentinien-lange-haftstrafen-im-maradona-prozess",
-     "time": "2026-12-22T18:19:09Z"
     }
    ]
   },
@@ -156,6 +156,21 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Clint Eastwood è morto a 96 anni",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/clint-eastwood-e-morto-a-96-anni_3e939515-7687-4efd-9e91-b847911c9da8.html",
+     "time": "2026-12-23T01:46:20Z"
+    },
+    {
+     "title": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_1f51edc9-70b2-486e-ae60-917d624c4b81.html",
+     "time": "2026-12-23T00:06:55Z"
+    },
+    {
+     "title": "Trump, 'nessun piano immediato per l'Iran'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/trump-nessun-piano-immediato-per-liran_795aaabd-37cb-4d40-aff8-54d4250f3698.html",
+     "time": "2026-12-22T23:54:46Z"
+    },
     {
      "title": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_0a077eee-8910-47ca-b9c2-d88cd3ae32c0.html",
@@ -190,21 +205,6 @@
      "title": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_7f81862f-7471-4fa2-9947-94b1987baac2.html",
      "time": "2026-12-22T19:05:54Z"
-    },
-    {
-     "title": "Manovra, 22 deputati della Lega non partecipano al voto sull'odg per l'idroelettrico",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/manovra-22-deputati-della-lega-non-partecipano-al-voto-sullodg-per-lidroelettrico_f1f81e8d-09e9-4b73-a32e-27e08c473268.html",
-     "time": "2026-12-22T18:39:19Z"
-    },
-    {
-     "title": "Via libera definitivo del Cdm alla riforma della legge quadro sull'artigianato",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/via-libera-definitivo-del-cdm-alla-riforma-della-legge-quadro_34d7ff1c-bd4b-4583-8216-397461eb486c.html",
-     "time": "2026-12-22T18:28:39Z"
-    },
-    {
-     "title": "Ifis cederà a Hoist Finance il 75% dei suoi Npl per 1 miliardo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/ifis-cedera-a-hoist-finance-il-75-dei-suoi-npl-per-1-miliardo_fc96b28f-6272-433b-a02a-f8ae7099000c.html",
-     "time": "2026-12-22T18:22:20Z"
     }
    ]
   },
@@ -215,6 +215,11 @@
    "countries": [],
    "items": [
     {
+     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T01:08:35Z"
+    },
+    {
      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-22T22:17:03Z"
@@ -223,11 +228,6 @@
      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-22T21:32:03Z"
-    },
-    {
-     "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T21:08:21Z"
     },
     {
      "title": "SpaceX makes historic double catch of Starship rocket",
