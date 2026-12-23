@@ -1,6 +1,6 @@
 {
- "version": 299,
- "updated": "2026-12-23T17:50:27Z",
+ "version": 300,
+ "updated": "2026-12-23T22:48:16Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,9 +15,54 @@
    ],
    "items": [
     {
-     "title": "Sandra Ratzow, ARD Washington, über das Treffen zwischen US-Präsident Trump und Israels Ministerpräsident Eisenkot",
-     "url": "https://www.tagesschau.de/video/video-1706236.html",
-     "time": "2026-12-23T17:27:30Z"
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13058.html",
+     "time": "2026-12-23T22:28:42Z"
+    },
+    {
+     "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+     "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+     "time": "2026-12-23T20:53:25Z"
+    },
+    {
+     "title": "tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82768.html",
+     "time": "2026-12-23T20:04:02Z"
+    },
+    {
+     "title": "US-Präsident Trump empfängt erstmals neuen israelischen Ministerpräsidenten Eisenkot",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706348.html",
+     "time": "2026-12-23T19:44:52Z"
+    },
+    {
+     "title": "Russland attackiert erneut die Ukraine vor geplanter Waffenruhe über die Feiertage",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706350.html",
+     "time": "2026-12-23T19:44:50Z"
+    },
+    {
+     "title": "Verurteilter Straftäter soll Leitung des Büros des Justizministers in Sachsen-Anhalt übernehmen",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706352.html",
+     "time": "2026-12-23T19:44:49Z"
+    },
+    {
+     "title": "Warenhauskette Galeria-Kaufhof: Bisheriger Miteigentümer Beetz bekundet Interesse an erneuter Investion in die Galeria-Kaufhäuser",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706354.html",
+     "time": "2026-12-23T19:44:47Z"
+    },
+    {
+     "title": "US-Unternehmen SpaceX gelingt mit Testflug wichtiger Schritt hin zu wiederverwendbaren Raketen",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706356.html",
+     "time": "2026-12-23T19:44:46Z"
+    },
+    {
+     "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+     "time": "2026-12-23T18:24:44Z"
+    },
+    {
+     "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
+     "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
+     "time": "2026-12-23T17:38:26Z"
     },
     {
      "title": "Präsidentschaftswahl in Frankreich vorverlegt",
@@ -25,54 +70,9 @@
      "time": "2026-12-23T17:11:52Z"
     },
     {
-     "title": "Nachruf auf Schauspieler und Regisseur Clint Eastwood",
-     "url": "https://www.tagesschau.de/video/video-1706184.html",
-     "time": "2026-12-23T16:57:37Z"
-    },
-    {
-     "title": "Erneut schwere russische Angriffe auf die Ukraine",
-     "url": "https://www.tagesschau.de/video/video-1706190.html",
-     "time": "2026-12-23T16:51:30Z"
-    },
-    {
-     "title": "US-Präsident Trump empfängt Israels neuen Regierungschef Eisenkot in Florida",
-     "url": "https://www.tagesschau.de/video/video-1706188.html",
-     "time": "2026-12-23T16:48:49Z"
-    },
-    {
-     "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
-     "time": "2026-12-23T16:42:35Z"
-    },
-    {
-     "title": "Weihnachten in Nazareth - Zwischen Flucht und Hoffnung",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-nazareth-100.html",
-     "time": "2026-12-23T16:33:28Z"
-    },
-    {
-     "title": "Christen in Syrien: \"Hindert uns, Weihnachtsfreude zu empfinden\"",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
-     "time": "2026-12-23T16:29:02Z"
-    },
-    {
-     "title": "Finnische Luftwaffe schießt Flugobjekt ab",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
-     "time": "2026-12-23T16:13:14Z"
-    },
-    {
-     "title": "Verurteilter Straftäter wird Büroleiter von AfD-Justizminister in Sachsen-Anhalt",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel-braemer-kritik,verurteilter-straftaeter-justizminister-buero-100.html",
-     "time": "2026-12-23T15:48:46Z"
-    },
-    {
-     "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-     "time": "2026-12-23T15:06:59Z"
-    },
-    {
-     "title": "Russlands Ölförderung sinkt auf niedrigsten Stand seit 2009",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/russland-oelfoerderung-100.html",
-     "time": "2026-12-23T14:40:32Z"
+     "title": "Markus Gürne, HR, über das Kaufangebot für die Galeria-Warenhauskette",
+     "url": "https://www.tagesschau.de/video/video-1706198.html",
+     "time": "2026-12-23T16:56:52Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Ohne Super-League-Erfolg – Basel trennt sich von Jokanovic",
-     "url": "https://www.srf.ch/sport/fussball/super-league/ohne-super-league-erfolg-basel-trennt-sich-von-jokanovic",
-     "time": "2026-12-23T17:11:32Z"
+     "title": "Kommissarische UNO-Leitung – Catherine Pollard als Übergangs-Generalsekretärin bestätigt",
+     "url": "https://www.srf.ch/news/international/kommissarische-uno-leitung-catherine-pollard-als-uebergangs-generalsekretaerin-bestaetigt",
+     "time": "2026-12-23T21:48:43Z"
     },
     {
-     "title": "Ab auf die Ski? – Erst stürmische Gipfel, dann frühlingshafter Pistenplausch",
-     "url": "https://www.srf.ch/meteo/meteo-stories/ab-auf-die-ski-erst-stuermische-gipfel-dann-fruehlingshafter-pistenplausch",
-     "time": "2026-12-23T16:47:30Z"
+     "title": "7 NL-Spiele vor Weihnachten – Bern gewinnt Zähringer Derby – erster Sieg für Jokinen mit Biel",
+     "url": "https://www.srf.ch/sport/eishockey/national-league/7-nl-spiele-vor-weihnachten-bern-gewinnt-zaehringer-derby-erster-sieg-fuer-jokinen-mit-biel",
+     "time": "2026-12-23T21:20:13Z"
     },
     {
-     "title": "Auswirkung Hackerangriff – Umsatzeinbussen: Keine Fischereipatente wegen Hackerangriff",
-     "url": "https://www.srf.ch/news/schweiz/auswirkung-hackerangriff-umsatzeinbussen-keine-fischereipatente-wegen-hackerangriff",
-     "time": "2026-12-23T16:17:11Z"
+     "title": "Slalom in Madonna di Campiglio – Nef beim Sieg von Rassat auf dem Podest",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/slalom-in-madonna-di-campiglio-nef-beim-sieg-von-rassat-auf-dem-podest",
+     "time": "2026-12-23T21:12:42Z"
     },
     {
-     "title": "Jahresrückblick 2026 – So beeindruckte die Kunst 2026: Vier Augenblicke, die bleiben",
-     "url": "https://www.srf.ch/kultur/kunst/jahresrueckblick-2026-so-beeindruckte-die-kunst-2026-vier-augenblicke-die-bleiben",
-     "time": "2026-12-23T15:58:22Z"
+     "title": "Folgen von El Niño – Paraguay ruft wegen Überschwemmungen Klimanotstand aus",
+     "url": "https://www.srf.ch/news/international/folgen-von-el-nino-paraguay-ruft-wegen-ueberschwemmungen-klimanotstand-aus",
+     "time": "2026-12-23T20:08:45Z"
     },
     {
-     "title": "Austausch mit der Nato – Bundesrat will vor anfliegenden Raketen warnen können",
-     "url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen",
-     "time": "2026-12-23T15:55:02Z"
+     "title": "Führungslose Organisationen – UNO und Co. ohne Führung: Egoismus statt Einigkeit",
+     "url": "https://www.srf.ch/news/international/fuehrungslose-organisationen-uno-und-co-ohne-fuehrung-egoismus-statt-einigkeit",
+     "time": "2026-12-23T20:03:23Z"
+    },
+    {
+     "title": "10 Millionen Krankheitsfälle – Darum sind Masern weltweit auf dem Vormarsch",
+     "url": "https://www.srf.ch/wissen/gesundheit/10-millionen-krankheitsfaelle-darum-sind-masern-weltweit-auf-dem-vormarsch",
+     "time": "2026-12-23T19:41:42Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – Beirut: Hisbollah-Anhänger protestieren und blockieren Strassen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-beirut-hisbollah-anhaenger-protestieren-und-blockieren-strassen",
+     "time": "2026-12-23T19:30:51Z"
     },
     {
      "title": "Spitäler teils am Limit – Corona vor Weihnachten auf Mehrjahreshoch",
      "url": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch",
-     "time": "2026-12-23T15:49:03Z"
+     "time": "2026-12-23T19:12:02Z"
     },
     {
-     "title": "Am Corvatsch in Silvaplana – Skifahrer stirbt nach Lawinenunglück",
-     "url": "https://www.srf.ch/news/schweiz/am-corvatsch-in-silvaplana-skifahrer-stirbt-nach-lawinenunglueck",
-     "time": "2026-12-23T15:18:11Z"
+     "title": "Austausch mit der Nato – Bundesrat will vor anfliegenden Raketen warnen können",
+     "url": "https://www.srf.ch/news/schweiz/austausch-mit-der-nato-bundesrat-will-vor-anfliegenden-raketen-warnen-koennen",
+     "time": "2026-12-23T19:10:59Z"
     },
     {
-     "title": "Arztzeugnisse – Xhaka-Ärztin soll Arztzeugnisse gegen Bargeld ausgestellt haben",
-     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/kassensturz/arztzeugnisse-xhaka-aerztin-soll-arztzeugnisse-gegen-bargeld-ausgestellt-haben",
-     "time": "2026-12-23T15:11:23Z"
+     "title": "Weihnachtsgeschäft – Erwachsene treiben die Nachfrage nach Spielwaren",
+     "url": "https://www.srf.ch/news/wirtschaft/weihnachtsgeschaeft-erwachsene-treiben-die-nachfrage-nach-spielwaren",
+     "time": "2026-12-23T19:09:11Z"
     },
     {
-     "title": "Community über Weihnachtsmarkt – «Der Kommerz hat die Tradition in den Hintergrund gedrängt»",
-     "url": "https://www.srf.ch/news/dialog/community-ueber-weihnachtsmarkt-der-kommerz-hat-die-tradition-in-den-hintergrund-gedraengt",
-     "time": "2026-12-23T14:45:29Z"
+     "title": "Krieg in der Ukraine – Russische Drohne trifft IKRK-Sitz in Kiew",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russische-drohne-trifft-ikrk-sitz-in-kiew",
+     "time": "2026-12-23T19:08:24Z"
     },
     {
-     "title": "Krieg in der Ukraine – Kiew und Moskau melden massive Luftangriffe vor Waffenruhe",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-kiew-und-moskau-melden-massive-luftangriffe-vor-waffenruhe",
-     "time": "2026-12-23T14:35:28Z"
-    },
-    {
-     "title": "Cyberangriffe und Datenlecks – Hacker greifen Buchungssystem der Zermatt Bergbahnen an",
-     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-hacker-greifen-buchungssystem-der-zermatt-bergbahnen-an",
-     "time": "2026-12-23T14:24:51Z"
-    },
-    {
-     "title": "Uhrenindustrie – DKSH verkauft Uhrenmarke Maurice Lacroix in die Türkei",
-     "url": "https://www.srf.ch/news/wirtschaft/uhrenindustrie-dksh-verkauft-uhrenmarke-maurice-lacroix-in-die-tuerkei",
-     "time": "2026-12-23T14:10:56Z"
+     "title": "Neuer Bericht – KI lügt und schummelt mehr als angenommen",
+     "url": "https://www.srf.ch/news/international/neuer-bericht-ki-luegt-und-schummelt-mehr-als-angenommen",
+     "time": "2026-12-23T19:03:09Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Borsa: rialzo pre-natalizio a Milano (+1,1%), balzo di Stellantis",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-rialzo-pre-natalizio-a-milano-11-balzo-di-stellantis_e81e9d98-79cd-4629-bac7-09ea406c26d0.html",
-     "time": "2026-12-23T17:27:32Z"
+     "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_f04935aa-5159-4287-9e1a-50bbd1b6104b.html",
+     "time": "2026-12-23T21:05:43Z"
     },
     {
-     "title": "Lo spread tra Btp e Bund tedeschi chiude in rialzo a 106,2 punti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/lo-spread-tra-btp-e-bund-tedeschi-chiude-in-rialzo-a-1062-punti_49bce4ec-e17f-44db-bfe2-482cbd6dc708.html",
-     "time": "2026-12-23T17:26:46Z"
+     "title": "Bessent, 'Usa e Cina prorogano la tregua commerciale fino al 10 luglio 2027'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/bessent-usa-e-cina-prorogano-la-tregua-commerciale-fino-al-10-luglio-2027_f0468d67-a3b1-439c-8cd7-dbb1bdceec52.html",
+     "time": "2026-12-23T21:04:46Z"
     },
     {
-     "title": "Pillon, i bimbi del bosco a casa a Natale ma incontri rimodulati",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/pillon-i-bimbi-del-bosco-a-casa-a-natale-ma-incontri-rimodulati_b934a967-b7a9-4500-8965-0c0570313917.html",
-     "time": "2026-12-23T16:56:31Z"
+     "title": "L'Assemblea generale Onu nomina formalmente Pollard segretaria generale ad interim",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/lassemblea-generale-onu-nomina-formalmente-pollard-segretaria-generale-ad-interim_ea166e46-ec47-4968-be1d-c405758b747d.html",
+     "time": "2026-12-23T20:30:27Z"
     },
     {
-     "title": "Harry ha spostato la residenza da Usa a Gb, 'è tornato per restare'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/harry-ha-spostato-la-residenza-da-usa-a-gb-e-tornato-per-restare_fadfd24f-fa21-4fab-ae09-85e964152903.html",
-     "time": "2026-12-23T16:49:46Z"
+     "title": "Mentana conduce il suo ultimo TgLa7, \"fiero della nostra libertà\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/mentana-conduce-il-suo-ultimo-tgla7-fiero-della-nostra-liberta_f7fb5752-57c2-476c-b421-24af031c4c6a.html",
+     "time": "2026-12-23T20:09:12Z"
     },
     {
-     "title": "Borsa: l'Europa sale in chiusura, Parigi +1,07%, Londra +0,97%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-leuropa-sale-in-chiusura-parigi-107-londra-097_4cfc542e-90b1-435c-8ac7-7e7736c8b3d1.html",
-     "time": "2026-12-23T16:48:41Z"
+     "title": "I vescovi in Venezuela chiedono la liberazione di tutti i prigionieri politici",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/i-vescovi-in-venezuela-chiedono-la-liberazione-di-tutti-i-prigionieri-politici_47bbda88-5701-4354-9d42-6e78d66c81d8.html",
+     "time": "2026-12-23T20:03:06Z"
     },
     {
-     "title": "Rubio candida l'americana Bechdol alla direzione della Fao",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/rubio-candida-lamericana-bechdol-alla-direzione-della-fao_a517977d-9cdb-4feb-bb24-84947079ec23.html",
-     "time": "2026-12-23T16:46:51Z"
+     "title": "La valigetta in coccodrillo di Kennedy all'asta, valore stimato 2 milioni di dollari",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/la-valigetta-in-coccodrillo-di-kennedy-allasta-valore-stimato-2-milioni-di-dollari_0c729707-18ac-46db-ae2d-bb6475ecf679.html",
+     "time": "2026-12-23T19:20:42Z"
     },
     {
-     "title": "Borsa: Milano chiude in rialzo prima del Natale, +1,1%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-milano-chiude-in-rialzo-prima-del-natale-11_6e4a79eb-3d5f-40c2-b7da-187e5fee83b6.html",
-     "time": "2026-12-23T16:37:36Z"
+     "title": "Il Vaticano su telefonata Papa-Zelensky, 'tregua apra al cessate il fuoco'++",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/il-vaticano-su-telefonata-papa-zelensky-tregua-apra-al-cessate-il-fuoco_0a46cebc-a26c-40c4-b2e8-1e1970996938.html",
+     "time": "2026-12-23T19:10:37Z"
     },
     {
-     "title": "Borsa: Europa positiva nel finale insieme a Wall Street, Milano +1,15%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-europa-positiva-nel-finale-insieme-a-wall-street-milano-115_f0cbf4f4-60e3-43c5-bf5e-9affb05b9511.html",
-     "time": "2026-12-23T16:33:42Z"
+     "title": "Brasile, anche la Corte suprema nel mirino della rete di aspiranti attentatori",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/brasile-anche-la-corte-suprema-nel-mirino-della-rete-di-aspiranti-attentatori_a64ff00d-df24-4476-b80e-6d038602aa75.html",
+     "time": "2026-12-23T18:41:04Z"
     },
     {
-     "title": "Bozza Milleproroghe, slitta al 2028 l'obbligo di assicurazione per danno erariale",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/bozza-milleproroghe-slitta-al-2028-lobbligo-di-assicurazione-per-danno-erariale_2bbae26f-d67f-4b7c-b918-e02f9c5fafc4.html",
-     "time": "2026-12-23T15:40:50Z"
+     "title": "Zelensky, 'ho parlato col Papa, tregua di Natale sia base per de-escalation'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/zelensky-ho-parlato-col-papa-tregua-di-natale-sia-base-per-de-escalation_b89811da-fe23-44c7-8be7-11f06a27c7ce.html",
+     "time": "2026-12-23T18:30:17Z"
     },
     {
-     "title": "Contratti a termine fino a 24 mesi con causale individuale, arriva la proroga",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/contratti-a-termine-fino-a-24-mesi-con-causale-individuale-arriva-la-proroga_1c27a6ab-2f9f-4fff-90b4-063304f30e61.html",
-     "time": "2026-12-23T15:40:50Z"
+     "title": "Sale a 54 morti il bilancio provvisorio delle vittime della colata di fango in Perù",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/sale-a-54-morti-il-bilancio-provvisorio-delle-vittime-della-colata-di-fango-in-peru_a0730cd0-5390-4a76-9ba4-5a98b78c44a0.html",
+     "time": "2026-12-23T18:23:43Z"
     }
    ]
   },
@@ -214,6 +214,16 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T22:16:20Z"
+    },
+    {
+     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T18:43:15Z"
+    },
     {
      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
@@ -235,14 +245,9 @@
      "time": "2026-12-23T15:26:37Z"
     },
     {
-     "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-23T14:08:12Z"
-    },
-    {
-     "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T13:37:26Z"
     },
     {
      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -268,11 +273,6 @@
      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-23T08:04:26Z"
-    },
-    {
-     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T08:03:46Z"
     }
    ]
   }
