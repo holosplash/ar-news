@@ -1,6 +1,6 @@
 {
- "version": 297,
- "updated": "2026-12-23T03:34:54Z",
+ "version": 298,
+ "updated": "2026-12-23T10:49:12Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
-     "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html",
-     "time": "2026-12-23T03:25:46Z"
+     "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
+     "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
+     "time": "2026-12-23T10:19:38Z"
     },
     {
-     "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-     "time": "2026-12-23T01:22:53Z"
+     "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
+     "time": "2026-12-23T10:16:23Z"
+    },
+    {
+     "title": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html",
+     "time": "2026-12-23T10:07:04Z"
+    },
+    {
+     "title": "\"Vielleicht nicht best buddies\", Björn Dake, ARD Tel Aviv, zum Treffen zwischen Eisenkot und Trump",
+     "url": "https://www.tagesschau.de/video/video-1706022.html",
+     "time": "2026-12-23T09:39:04Z"
+    },
+    {
+     "title": "Marktbericht: DAX klettert weiter",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+     "time": "2026-12-23T09:35:55Z"
+    },
+    {
+     "title": "tagesschau24 verabschiedet sich und begrüßt Sie zu tagesschau live",
+     "url": "https://www.tagesschau.de/video/video-1706016.html",
+     "time": "2026-12-23T09:16:55Z"
+    },
+    {
+     "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
+     "time": "2026-12-23T09:12:13Z"
+    },
+    {
+     "title": "Harry Potter kehrt als Streaming-Serie zurück",
+     "url": "https://www.tagesschau.de/video/video-1705994.html",
+     "time": "2026-12-23T09:03:41Z"
+    },
+    {
+     "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+     "url": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
+     "time": "2026-12-23T08:53:41Z"
+    },
+    {
+     "title": "US-Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+     "url": "https://www.tagesschau.de/video/video-1705982.html",
+     "time": "2026-12-23T08:28:09Z"
+    },
+    {
+     "title": "Rudern in Kaschmir, Felsenkirche in Idar-Oberstein, Roboter in Seoul",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10644.html",
+     "time": "2026-12-23T08:24:36Z"
     },
     {
      "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
      "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-     "time": "2026-12-23T00:44:05Z"
-    },
-    {
-     "title": "Israels Ministerpräsident Eisenkot und US-Präsident Trump besprechen Lage im Nahen Osten",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1705830.html",
-     "time": "2026-12-22T22:40:11Z"
-    },
-    {
-     "title": "Umzüge werden durch teure Neuvermietungen oft zum Luxus",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1705828.html",
-     "time": "2026-12-22T22:37:44Z"
-    },
-    {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13066.html",
-     "time": "2026-12-22T22:36:43Z"
-    },
-    {
-     "title": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1705826.html",
-     "time": "2026-12-22T22:31:59Z"
-    },
-    {
-     "title": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
-     "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
-     "time": "2026-12-22T20:55:45Z"
-    },
-    {
-     "title": "UNICEF Deutschland kürt Aufnahme der französischen Fotografin Gaëlle Girbes zum Foto des Jahres",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705752.html",
-     "time": "2026-12-22T19:48:16Z"
-    },
-    {
-     "title": "Diplomatin Catherine Pollard wird interimsmäßig Generalsekretärin der Vereinten Nationen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705754.html",
-     "time": "2026-12-22T19:44:45Z"
-    },
-    {
-     "title": "Anschlagsversuch auf Rüstungsfirma für Drohnenteile in Baden-Württemberg",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705738.html",
-     "time": "2026-12-22T19:41:16Z"
-    },
-    {
-     "title": "Verurteilter Straftäter wird Büroleiter von AfD-Justizminister in Sachsen-Anhalt",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/felix-alexander-cassel,verurteilter-straftaeter-justizminister-buero-100.html",
-     "time": "2026-12-22T19:33:24Z"
+     "time": "2026-12-23T08:20:23Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Schauspieler und Regisseur – Clint Eastwood ist im Alter von 96 Jahren verstorben",
-     "url": "https://www.srf.ch/news/schauspieler-und-regisseur-clint-eastwood-ist-im-alter-von-96-jahren-verstorben",
-     "time": "2026-12-23T02:56:12Z"
+     "title": "Umstrittene Angehörigen-Pflege – Spitex-Unternehmen wehrt sich gegen Vorwurf der Bereicherung",
+     "url": "https://www.srf.ch/news/schweiz/umstrittene-angehoerigen-pflege-spitex-unternehmen-wehrt-sich-gegen-vorwurf-der-bereicherung",
+     "time": "2026-12-23T10:45:47Z"
     },
     {
-     "title": "Krieg im Nahen Osten – US-Präsident Trump hat Gadi Eisenkot empfangen",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-us-praesident-trump-hat-gadi-eisenkot-empfangen",
-     "time": "2026-12-23T01:42:46Z"
+     "title": "Serbien – Studenten schlagen Ex-Notenbankchef als Regierungschef vor",
+     "url": "https://www.srf.ch/news/international/serbien-studenten-schlagen-ex-notenbankchef-als-regierungschef-vor",
+     "time": "2026-12-23T10:33:27Z"
     },
     {
-     "title": "Krieg in der Ukraine – Mark Rutte: «Was die Ukraine braucht, ist dauerhafter Frieden»",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-mark-rutte-was-die-ukraine-braucht-ist-dauerhafter-frieden",
-     "time": "2026-12-23T00:03:36Z"
+     "title": "Gescheiterte Sparpläne – Kanton Waadt startet erstmals ohne Budget ins neue Jahr",
+     "url": "https://www.srf.ch/news/schweiz/gescheiterte-sparplaene-kanton-waadt-startet-erstmals-ohne-budget-ins-neue-jahr",
+     "time": "2026-12-23T10:17:20Z"
     },
     {
-     "title": "National League am Dienstag – Zug beendet Berns Lauf, ZSC seine negative Dezember-Serie",
-     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-dienstag-zug-beendet-berns-lauf-zsc-seine-negative-dezember-serie",
-     "time": "2026-12-22T21:16:59Z"
+     "title": "News aus der Super League – Beyer von Winterthur zurück zu Vaduz",
+     "url": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-beyer-von-winterthur-zurueck-zu-vaduz",
+     "time": "2026-12-23T10:16:03Z"
     },
     {
-     "title": "Frauen-Slalom in Courchevel – Rast bei Colturis Gala-Auftritt Zweite – Bestresultat für Egloff",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-courchevel-rast-bei-colturis-gala-auftritt-zweite-bestresultat-fuer-egloff",
-     "time": "2026-12-22T21:04:17Z"
+     "title": "Ein Jahr nach Crans-Montana – Doris Leuthard zu Brandopfern: «Wir vergessen euch nicht»",
+     "url": "https://www.srf.ch/news/schweiz/ein-jahr-nach-crans-montana-doris-leuthard-zu-brandopfern-wir-vergessen-euch-nicht",
+     "time": "2026-12-23T09:48:35Z"
     },
     {
-     "title": "Proiranische Milizen im Irak – Bagdad will die Milizen entwaffnen – doch Teheran lenkt mit",
-     "url": "https://www.srf.ch/news/international/proiranische-milizen-im-irak-bagdad-will-die-milizen-entwaffnen-doch-teheran-lenkt-mit",
-     "time": "2026-12-22T20:42:17Z"
+     "title": "Cyberangriffe auf Banken – So viel Bargeld sollte man laut Behörden zu Hause haben",
+     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-auf-banken-so-viel-bargeld-sollte-man-laut-behoerden-zu-hause-haben",
+     "time": "2026-12-23T09:18:34Z"
     },
     {
-     "title": "Italien vor Wahljahr – Was Melonis Gegner eint – und was sie trennt",
-     "url": "https://www.srf.ch/news/international/italien-vor-wahljahr-was-melonis-gegner-eint-und-was-sie-trennt",
-     "time": "2026-12-22T20:31:35Z"
+     "title": "4 Tipps für den Schmaus zuhaus – Last-Minute-Tipps für das Weihnachtsessen im kleinen Kreis",
+     "url": "https://www.srf.ch/radio-srf-1/4-tipps-fuer-den-schmaus-zuhaus-last-minute-tipps-fuer-das-weihnachtsessen-im-kleinen-kreis",
+     "time": "2026-12-23T08:57:23Z"
     },
     {
-     "title": "Erfolg für Elon Musk – SpaceX fängt erstmals beide Starship-Raketenstufen wieder auf",
-     "url": "https://www.srf.ch/news/international/erfolg-fuer-elon-musk-spacex-faengt-erstmals-beide-starship-raketenstufen-wieder-auf",
-     "time": "2026-12-22T20:28:43Z"
+     "title": "Rechnen, bis die Drähte glühen – «Hyperscale»: Ein Blick ins Herz der boomenden Datenzentren",
+     "url": "https://www.srf.ch/kultur/gesellschaft-religion/rechnen-bis-die-draehte-gluehen-hyperscale-ein-blick-ins-herz-der-boomenden-datenzentren",
+     "time": "2026-12-23T08:23:54Z"
     },
     {
-     "title": "Schärfere Exportgesetze – US-Kongress will China im KI-Rennen auf Distanz halten",
-     "url": "https://www.srf.ch/news/international/schaerfere-exportgesetze-us-kongress-will-china-im-ki-rennen-auf-distanz-halten",
-     "time": "2026-12-22T19:47:20Z"
+     "title": "Vier Rennen in neun Tagen – Der Radquer-Weltcup gönnt sich über die Festtage keine Pause",
+     "url": "https://www.srf.ch/sport/rad/vier-rennen-in-neun-tagen-der-radquer-weltcup-goennt-sich-ueber-die-festtage-keine-pause",
+     "time": "2026-12-23T08:03:19Z"
     },
     {
-     "title": "Fondue Chinoise und Malakoff – Was hinter den exotischen Namen unserer Weihnachtsgerichte steckt",
-     "url": "https://www.srf.ch/news/dialog/fondue-chinoise-und-malakoff-was-hinter-den-exotischen-namen-unserer-weihnachtsgerichte-steckt",
-     "time": "2026-12-22T18:44:51Z"
+     "title": "António Guterres – die Bilanz – Ein Mann, der Angst hat vor dem eigenen Mut",
+     "url": "https://www.srf.ch/news/international/antonio-guterres-die-bilanz-ein-mann-der-angst-hat-vor-dem-eigenen-mut",
+     "time": "2026-12-23T07:48:08Z"
     },
     {
-     "title": "Showdown um Bilaterale III – Warum die Debatte über die EU-Verträge jetzt schon heiss läuft",
-     "url": "https://www.srf.ch/news/schweiz/showdown-um-bilaterale-iii-warum-die-debatte-ueber-die-eu-vertraege-jetzt-schon-heiss-laeuft",
-     "time": "2026-12-22T18:37:17Z"
+     "title": "500. Punkt in der NHL – Niederreiter trifft ausgerechnet gegen Ex-Klub – Sieg bleibt aus",
+     "url": "https://www.srf.ch/sport/eishockey/nhl/500-punkt-in-der-nhl-niederreiter-trifft-ausgerechnet-gegen-ex-klub-sieg-bleibt-aus",
+     "time": "2026-12-23T07:07:03Z"
     },
     {
-     "title": "Im zweiten Anlauf – Reusser in Exekutivrat von Swiss Olympic gewählt",
-     "url": "https://www.srf.ch/sport/mehr-sport/allgemein/im-zweiten-anlauf-reusser-in-exekutivrat-von-swiss-olympic-gewaehlt",
-     "time": "2026-12-22T18:34:38Z"
+     "title": "Arztzeugnisse – Xhaka-Ärztin soll Arztzeugnisse gegen Bargeld ausgestellt haben",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/kassensturz/arztzeugnisse-xhaka-aerztin-soll-arztzeugnisse-gegen-bargeld-ausgestellt-haben",
+     "time": "2026-12-23T07:05:34Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Clint Eastwood è morto a 96 anni",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/clint-eastwood-e-morto-a-96-anni_3e939515-7687-4efd-9e91-b847911c9da8.html",
-     "time": "2026-12-23T01:46:20Z"
+     "title": "Agcom, approvati i nuovi prezzi tlc all'ingrosso, sconti per la fibra",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/agcom-approvati-i-nuovi-prezzi-tlc-allingrosso-sconti-per-la-fibra_99518d5a-0bde-4e51-a65b-620ed3b82434.html",
+     "time": "2026-12-23T10:25:05Z"
     },
     {
-     "title": "Trump, 'se Hamas non si disarma sosterremo un intervento di Israele'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/trump-se-hamas-non-si-disarma-sosterremo-un-intervento-di-israele_1f51edc9-70b2-486e-ae60-917d624c4b81.html",
-     "time": "2026-12-23T00:06:55Z"
+     "title": "Acs, tre cristiani uccisi e 50 fedeli rapiti in Mozambico",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/acs-tre-cristiani-uccisi-e-50-fedeli-rapiti-in-mozambico_ea589278-45c6-4bff-8fa2-603eb77511ce.html",
+     "time": "2026-12-23T10:04:20Z"
     },
     {
-     "title": "Trump, 'nessun piano immediato per l'Iran'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/trump-nessun-piano-immediato-per-liran_795aaabd-37cb-4d40-aff8-54d4250f3698.html",
-     "time": "2026-12-22T23:54:46Z"
+     "title": "Tangente da 30mila euro al ristorante, video incastra due militari della Gdf",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/tangente-da-30mila-euro-al-ristorante-video-incastra-due-militari-della-gdf_d0767605-ffdb-407e-ae07-0ee878ae7410.html",
+     "time": "2026-12-23T10:03:17Z"
     },
     {
-     "title": "Trump, 'con Eisenkot parleremo degli aiuti militari Usa a Israele'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-con-eisenkot-parleremo-degli-aiuti-militari-usa-a-israele_0a077eee-8910-47ca-b9c2-d88cd3ae32c0.html",
-     "time": "2026-12-22T22:18:14Z"
+     "title": "++ Polizia, mamma e due figlie uccise in un raid russo a Zaporizhzhia ++",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/polizia-mamma-e-due-figlie-uccise-in-un-raid-russo-a-zaporizhzhia_261f7701-57e9-4c31-98f6-84542347fa49.html",
+     "time": "2026-12-23T09:00:54Z"
     },
     {
-     "title": "Trump, 'credo che con Eisenkot andremo molto d'accordo'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-credo-che-con-eisenkot-andremo-molto-daccordo_2277d106-88f3-4a37-87ee-bff7d1883bc4.html",
-     "time": "2026-12-22T22:12:34Z"
+     "title": "Femminicidio nel Pescarese, ragazza muore accoltellata in strada",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/femminicidio-nel-pescarese-ragazza-muore-accoltellata-in-strada_f92d5a21-1c74-43dd-9ef6-a8d330b484c6.html",
+     "time": "2026-12-23T08:48:51Z"
     },
     {
-     "title": "Cdm, il governo impugna la legge dell'Umbria sul fine vita",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/cdm-il-governo-impugna-la-legge-dellumbria-sul-fine-vita_2a22b099-ca27-4c68-98b4-1f169a4198da.html",
-     "time": "2026-12-22T21:52:34Z"
+     "title": "Gli Usa sbloccano il dossier Sparkle, via libera alla cessione",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/gli-usa-sbloccano-il-dossier-sparkle-via-libera-alla-cessione_ecaa1a81-be70-46a2-bcd6-bb6d877be7d2.html",
+     "time": "2026-12-23T08:42:02Z"
     },
     {
-     "title": "Sindaco di Kiev, 'la città sotto attacco di missili balistici russi'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/sindaco-di-kiev-la-citta-sotto-attacco-di-missili-balistici-russi_3872658c-96a6-46c6-9ab7-36c84f139455.html",
-     "time": "2026-12-22T21:23:37Z"
+     "title": "Lo spread Btp-Bund a 104,7 punti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/lo-spread-btp-bund-a-1047-punti_6c86ba31-4ac5-4a86-afd7-cbce78d91d7a.html",
+     "time": "2026-12-23T08:30:35Z"
     },
     {
-     "title": "Kiev, sei morti in attacchi russi su Zaporizhzhia",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/kiev-sei-morti-in-attacchi-russi-su-zaporizhzhia_8da375b4-3e76-485f-97b0-3579748a8841.html",
-     "time": "2026-12-22T20:58:57Z"
+     "title": "Kiev, raid russo su ponte nord, 330mila senza elettricità",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/kiev-raid-russo-su-ponte-nord-330mila-senza-elettricita_5a21a225-515f-4e5d-a152-4930741e107c.html",
+     "time": "2026-12-23T08:27:26Z"
     },
     {
-     "title": "La Camera approva la manovra con 210 sì, il testo passa al Senato",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_ead39e19-ac11-431c-94bf-13899e5fce50.html",
-     "time": "2026-12-22T20:02:05Z"
+     "title": "Borsa: Milano apre in rialzo (+0,79%), sugli scudi Stellantis",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/borsa-milano-apre-in-rialzo-079-sugli-scudi-stellantis_dfcdbb1f-b48d-4342-a322-a1c1173ac7bb.html",
+     "time": "2026-12-23T08:27:09Z"
     },
     {
-     "title": "Trump ad Axios, 'Netanyahu cerca di sabotare il nuovo governo di Israele'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/trump-ad-axios-netanyahu-cerca-di-sabotare-il-nuovo-governo-di-israele_7f81862f-7471-4fa2-9947-94b1987baac2.html",
-     "time": "2026-12-22T19:05:54Z"
+     "title": "Incendio in residenza per anziani nel Comasco, salite a tre le vittime",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/incendio-in-residenza-per-anziani-nel-comasco-salite-a-tre-le-vittime_a8b7ff74-9571-47c1-9152-de4a877d9735.html",
+     "time": "2026-12-23T08:14:34Z"
     }
    ]
   },
@@ -215,64 +215,64 @@
    "countries": [],
    "items": [
     {
+     "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T10:15:38Z"
+    },
+    {
+     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T09:34:19Z"
+    },
+    {
+     "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T08:04:26Z"
+    },
+    {
+     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T08:03:46Z"
+    },
+    {
+     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T06:15:28Z"
+    },
+    {
+     "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+     "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T03:03:02Z"
+    },
+    {
+     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+     "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T01:18:57Z"
+    },
+    {
      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-23T01:08:35Z"
     },
     {
-     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T22:17:03Z"
+     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+     "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T00:36:26Z"
     },
     {
-     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T21:32:03Z"
+     "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+     "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T00:24:28Z"
     },
     {
-     "title": "SpaceX makes historic double catch of Starship rocket",
-     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T20:13:34Z"
+     "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+     "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T00:23:56Z"
     },
     {
-     "title": "What we know about Ukraine's new ballistic missile",
-     "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T20:04:03Z"
-    },
-    {
-     "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T18:05:19Z"
-    },
-    {
-     "title": "Six members of Maradona's medical team guilty of contributing to his death",
-     "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T17:58:06Z"
-    },
-    {
-     "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-     "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T17:38:10Z"
-    },
-    {
-     "title": "Houthis and Yemen government trade blame after strike kills 17",
-     "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T17:11:51Z"
-    },
-    {
-     "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-     "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T16:41:08Z"
-    },
-    {
-     "title": "China and EU criticise US move to restrict AI chip exports",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T14:38:28Z"
-    },
-    {
-     "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-22T12:57:35Z"
+     "title": "Inside Trump's $25m deal to buy American Red Cross building",
+     "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-22T23:17:10Z"
     }
    ]
   }
