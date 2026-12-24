@@ -1,6 +1,6 @@
 {
- "version": 300,
- "updated": "2026-12-23T22:48:16Z",
+ "version": 301,
+ "updated": "2026-12-24T03:07:57Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,9 +15,44 @@
    ],
    "items": [
     {
+     "title": "USA kündigen weitere Pause im Handelsstreit mit China an",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
+     "time": "2026-12-24T00:57:06Z"
+    },
+    {
+     "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
+     "time": "2026-12-23T23:01:20Z"
+    },
+    {
      "title": "tagesthemen",
      "url": "https://www.tagesschau.de/tagesthemen/tt-13058.html",
-     "time": "2026-12-23T22:28:42Z"
+     "time": "2026-12-23T22:53:00Z"
+    },
+    {
+     "title": "Bilanz des Einzelhandels zum diesjährigen Weihnachtsgeschäft",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1706406.html",
+     "time": "2026-12-23T22:49:35Z"
+    },
+    {
+     "title": "Ehemaliger Notenbanker Dejan Soskic wird neuer Regierungschef in Serbien",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1706410.html",
+     "time": "2026-12-23T22:49:27Z"
+    },
+    {
+     "title": "Trauer um Hollywood-Ikone Clint Eastwood",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1706414.html",
+     "time": "2026-12-23T22:48:39Z"
+    },
+    {
+     "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html",
+     "time": "2026-12-23T22:45:50Z"
+    },
+    {
+     "title": "Russland greift die Ukraine vor verabredeter Waffenruhe massiv an",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1706408.html",
+     "time": "2026-12-23T22:32:38Z"
     },
     {
      "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
@@ -35,44 +70,9 @@
      "time": "2026-12-23T19:44:52Z"
     },
     {
-     "title": "Russland attackiert erneut die Ukraine vor geplanter Waffenruhe über die Feiertage",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706350.html",
-     "time": "2026-12-23T19:44:50Z"
-    },
-    {
-     "title": "Verurteilter Straftäter soll Leitung des Büros des Justizministers in Sachsen-Anhalt übernehmen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706352.html",
-     "time": "2026-12-23T19:44:49Z"
-    },
-    {
      "title": "Warenhauskette Galeria-Kaufhof: Bisheriger Miteigentümer Beetz bekundet Interesse an erneuter Investion in die Galeria-Kaufhäuser",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706354.html",
      "time": "2026-12-23T19:44:47Z"
-    },
-    {
-     "title": "US-Unternehmen SpaceX gelingt mit Testflug wichtiger Schritt hin zu wiederverwendbaren Raketen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706356.html",
-     "time": "2026-12-23T19:44:46Z"
-    },
-    {
-     "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-     "time": "2026-12-23T18:24:44Z"
-    },
-    {
-     "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
-     "url": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
-     "time": "2026-12-23T17:38:26Z"
-    },
-    {
-     "title": "Präsidentschaftswahl in Frankreich vorverlegt",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html",
-     "time": "2026-12-23T17:11:52Z"
-    },
-    {
-     "title": "Markus Gürne, HR, über das Kaufangebot für die Galeria-Warenhauskette",
-     "url": "https://www.tagesschau.de/video/video-1706198.html",
-     "time": "2026-12-23T16:56:52Z"
     }
    ]
   },
@@ -84,6 +84,11 @@
     "CH"
    ],
    "items": [
+    {
+     "title": "Krieg in der Ukraine – SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-spacex-starlink-tempolimit-in-ukraine-teilweise-aufgehoben",
+     "time": "2026-12-24T01:27:58Z"
+    },
     {
      "title": "Kommissarische UNO-Leitung – Catherine Pollard als Übergangs-Generalsekretärin bestätigt",
      "url": "https://www.srf.ch/news/international/kommissarische-uno-leitung-catherine-pollard-als-uebergangs-generalsekretaerin-bestaetigt",
@@ -135,11 +140,6 @@
      "time": "2026-12-23T19:09:11Z"
     },
     {
-     "title": "Krieg in der Ukraine – Russische Drohne trifft IKRK-Sitz in Kiew",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-russische-drohne-trifft-ikrk-sitz-in-kiew",
-     "time": "2026-12-23T19:08:24Z"
-    },
-    {
      "title": "Neuer Bericht – KI lügt und schummelt mehr als angenommen",
      "url": "https://www.srf.ch/news/international/neuer-bericht-ki-luegt-und-schummelt-mehr-als-angenommen",
      "time": "2026-12-23T19:03:09Z"
@@ -156,6 +156,16 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita_688ef0fe-b571-42a7-a483-7aff5f2d9c77.html",
+     "time": "2026-12-24T02:45:46Z"
+    },
+    {
+     "title": "Trump al Wsj, 'Cuba ha una bella costa ma non ha il petrolio'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/trump-al-wsj-cuba-ha-una-bella-costa-ma-non-ha-il-petrolio_3403a826-6a4a-4440-9da5-eaa1d39dfc07.html",
+     "time": "2026-12-24T02:44:59Z"
+    },
     {
      "title": "Scatta la tregua di Natale di 48 ore fra la Russia e l'Ucraina",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/scatta-la-tregua-di-natale-di-48-ore-fra-la-russia-e-lucraina_f04935aa-5159-4287-9e1a-50bbd1b6104b.html",
@@ -195,16 +205,6 @@
      "title": "Brasile, anche la Corte suprema nel mirino della rete di aspiranti attentatori",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/brasile-anche-la-corte-suprema-nel-mirino-della-rete-di-aspiranti-attentatori_a64ff00d-df24-4476-b80e-6d038602aa75.html",
      "time": "2026-12-23T18:41:04Z"
-    },
-    {
-     "title": "Zelensky, 'ho parlato col Papa, tregua di Natale sia base per de-escalation'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/zelensky-ho-parlato-col-papa-tregua-di-natale-sia-base-per-de-escalation_b89811da-fe23-44c7-8be7-11f06a27c7ce.html",
-     "time": "2026-12-23T18:30:17Z"
-    },
-    {
-     "title": "Sale a 54 morti il bilancio provvisorio delle vittime della colata di fango in Perù",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/sale-a-54-morti-il-bilancio-provvisorio-delle-vittime-della-colata-di-fango-in-peru_a0730cd0-5390-4a76-9ba4-5a98b78c44a0.html",
-     "time": "2026-12-23T18:23:43Z"
     }
    ]
   },
@@ -217,7 +217,37 @@
     {
      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T22:16:20Z"
+     "time": "2026-12-24T01:46:12Z"
+    },
+    {
+     "title": "US and China agree to extend trade truce by six months",
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T00:39:29Z"
+    },
+    {
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T23:54:02Z"
+    },
+    {
+     "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+     "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T23:00:52Z"
+    },
+    {
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T23:00:48Z"
+    },
+    {
+     "title": "The doctor taking on India's healthcare giants to save children",
+     "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T22:54:43Z"
+    },
+    {
+     "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-23T19:55:03Z"
     },
     {
      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
@@ -243,36 +273,6 @@
      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-23T15:26:37Z"
-    },
-    {
-     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-     "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T14:08:12Z"
-    },
-    {
-     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-     "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T12:36:17Z"
-    },
-    {
-     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T11:09:01Z"
-    },
-    {
-     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T10:54:54Z"
-    },
-    {
-     "title": "Dozens killed in second deadly mudslide in Peru in a week",
-     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T10:18:51Z"
-    },
-    {
-     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-23T08:04:26Z"
     }
    ]
   }
