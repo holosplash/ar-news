@@ -1,6 +1,6 @@
 {
- "version": 303,
- "updated": "2026-12-24T17:38:15Z",
+ "version": 304,
+ "updated": "2026-12-24T22:44:17Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
+     "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+     "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+     "time": "2026-12-24T20:11:33Z"
+    },
+    {
+     "title": "tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82810.html",
+     "time": "2026-12-24T19:53:28Z"
+    },
+    {
+     "title": "Schlammlawinen und Überschwemmungen: Mehrere Länder in Südamerika kämpfen mit Extremwetter",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706636.html",
+     "time": "2026-12-24T19:46:48Z"
+    },
+    {
+     "title": "Bundespräsident Steinmeier würdigt in kommender Weihnachtsansprache die Vielfalt der Gesellschaft",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706638.html",
+     "time": "2026-12-24T19:43:48Z"
+    },
+    {
      "title": "Christen feiern Heiligabend in Bethlehem",
-     "url": "https://www.tagesschau.de/video/video-1706614.html",
-     "time": "2026-12-24T16:57:07Z"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706640.html",
+     "time": "2026-12-24T19:42:23Z"
+    },
+    {
+     "title": "Etwa 600 Wohnungslose feiern gemeinsam Heiligabend im Münchner Hofbräuhaus",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706642.html",
+     "time": "2026-12-24T19:37:30Z"
+    },
+    {
+     "title": "Weihnachtspost über den Ozean: NDR sendet „Gruß an Bord“ an Seeleute weltweit",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706646.html",
+     "time": "2026-12-24T19:32:36Z"
+    },
+    {
+     "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
+     "time": "2026-12-24T19:26:32Z"
+    },
+    {
+     "title": "Viele Einzelhändler sind mit der Bilanz des Weihnachtsgeschäfts unzufrieden",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706634.html",
+     "time": "2026-12-24T19:25:27Z"
     },
     {
      "title": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
-     "url": "https://www.tagesschau.de/video/video-1706612.html",
-     "time": "2026-12-24T16:49:50Z"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706632.html",
+     "time": "2026-12-24T19:12:05Z"
+    },
+    {
+     "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+     "time": "2026-12-24T18:00:35Z"
     },
     {
      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
      "time": "2026-12-24T16:31:03Z"
-    },
-    {
-     "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-     "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-     "time": "2026-12-24T16:17:52Z"
-    },
-    {
-     "title": "Heftige Überschwemmungen in Südamerika wegen starker Regenfälle",
-     "url": "https://www.tagesschau.de/video/video-1706606.html",
-     "time": "2026-12-24T16:16:59Z"
-    },
-    {
-     "title": "Massiver Wintereinbruch in den USA führt zu Reisechaos",
-     "url": "https://www.tagesschau.de/video/video-1706604.html",
-     "time": "2026-12-24T16:08:29Z"
-    },
-    {
-     "title": "\"Wort Waffenruhe zynisch\": Mariia Fedorova, ARD Kiew, zur Lage in der Ukraine",
-     "url": "https://www.tagesschau.de/video/video-1706516.html",
-     "time": "2026-12-24T15:06:12Z"
-    },
-    {
-     "title": "Weihnachtsansprache: Bundespräsident Steinmeier würdigt Wert gesellschaftlichen Engagements",
-     "url": "https://www.tagesschau.de/video/video-1706518.html",
-     "time": "2026-12-24T15:05:07Z"
-    },
-    {
-     "title": "Klimaresistenter Hopfen - schmeckt das Bier bald anders?",
-     "url": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
-     "time": "2026-12-24T14:46:07Z"
-    },
-    {
-     "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
-     "time": "2026-12-24T14:16:26Z"
-    },
-    {
-     "title": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
-     "time": "2026-12-24T14:01:08Z"
-    },
-    {
-     "title": "Halsbandsittiche in Düsseldorf, Alpensicht in Oberschwaben, Supermond über London",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10646.html",
-     "time": "2026-12-24T13:45:45Z"
     }
    ]
   },
@@ -85,14 +85,54 @@
    ],
    "items": [
     {
+     "title": "Krieg in der Ukraine – Belgien übergibt der Ukraine zehn F-16-Kampfflugzeuge",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-belgien-uebergibt-der-ukraine-zehn-f-16-kampfflugzeuge",
+     "time": "2026-12-24T21:54:01Z"
+    },
+    {
+     "title": "Mitternachtsmesse in Rom – Papst Leo XIV. feiert an Heiligabend Christmette im Petersdom",
+     "url": "https://www.srf.ch/news/international/mitternachtsmesse-in-rom-papst-leo-xiv-feiert-an-heiligabend-christmette-im-petersdom",
+     "time": "2026-12-24T21:29:58Z"
+    },
+    {
+     "title": "Feiern trotz Krieg – Bethlehem empfängt lateinischen Patriarchen an Weihnachten",
+     "url": "https://www.srf.ch/news/international/feiern-trotz-krieg-bethlehem-empfaengt-lateinischen-patriarchen-an-weihnachten",
+     "time": "2026-12-24T19:26:25Z"
+    },
+    {
+     "title": "Weihnachten an der Front – Die Christen im Südlibanon dürfen bleiben – ihre Nachbarn nicht",
+     "url": "https://www.srf.ch/news/international/nahost/weihnachten-an-der-front-die-christen-im-suedlibanon-duerfen-bleiben-ihre-nachbarn-nicht",
+     "time": "2026-12-24T19:22:35Z"
+    },
+    {
+     "title": "Endspurt an Heiligabend – Verhaltenes Weihnachtsgeschäft trotz Last-Minute-Einkäufen",
+     "url": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen",
+     "time": "2026-12-24T19:19:56Z"
+    },
+    {
+     "title": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
+     "url": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
+     "time": "2026-12-24T18:38:42Z"
+    },
+    {
+     "title": "Marketing-Gadget – Spotify Wrapped: Die Datenkrake mit Spassfaktor",
+     "url": "https://www.srf.ch/news/dialog/marketing-gadget-spotify-wrapped-die-datenkrake-mit-spassfaktor",
+     "time": "2026-12-24T18:20:06Z"
+    },
+    {
+     "title": "Kurioser Christbaumschmuck – Wenn die Bratwurst neben dem Senf am Christbaum hängt",
+     "url": "https://www.srf.ch/news/schweiz/kurioser-christbaumschmuck-wenn-die-bratwurst-neben-dem-senf-am-christbaum-haengt",
+     "time": "2026-12-24T17:46:34Z"
+    },
+    {
      "title": "1. Station nach YB-Entlassung – Zurück im Trainerbusiness: Contini übernimmt den FC Aarau",
      "url": "https://www.srf.ch/sport/fussball/challenge-league/1-station-nach-yb-entlassung-zurueck-im-trainerbusiness-contini-uebernimmt-den-fc-aarau",
      "time": "2026-12-24T15:41:04Z"
     },
     {
-     "title": "Kulturnews in Kurzform – «Avengers: Doomsday»: Disney verlangt mehr für Bonus-Szenen",
-     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-avengers-doomsday-disney-verlangt-mehr-fuer-bonus-szenen",
-     "time": "2026-12-24T15:08:08Z"
+     "title": "Wohl nur vereinzelt im Einsatz – Tiger Woods auf PGA Tour 2027 spielberechtigt",
+     "url": "https://www.srf.ch/sport/mehr-sport/golf/wohl-nur-vereinzelt-im-einsatz-tiger-woods-auf-pga-tour-2027-spielberechtigt",
+     "time": "2026-12-24T15:15:11Z"
     },
     {
      "title": "Krieg im Jemen – Die Stadt Taiz kämpft ums Überleben",
@@ -100,49 +140,9 @@
      "time": "2026-12-24T15:07:22Z"
     },
     {
-     "title": "Feiern trotz Krieg – Bethlehem empfängt lateinischen Patriarchen an Weihnachten",
-     "url": "https://www.srf.ch/news/international/feiern-trotz-krieg-bethlehem-empfaengt-lateinischen-patriarchen-an-weihnachten",
-     "time": "2026-12-24T15:05:15Z"
-    },
-    {
-     "title": "Streit um Smart Glasses – Heimliches Filmen: Gericht nimmt Meta in die Verantwortung",
-     "url": "https://www.srf.ch/news/wirtschaft/streit-um-smart-glasses-heimliches-filmen-gericht-nimmt-meta-in-die-verantwortung",
-     "time": "2026-12-24T14:47:49Z"
-    },
-    {
-     "title": "Start am Samstag – alle Infos – Schweizer Dominanz: Vorhang auf zum 98. Spengler Cup",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/start-am-samstag-alle-infos-schweizer-dominanz-vorhang-auf-zum-98-spengler-cup",
-     "time": "2026-12-24T14:32:33Z"
-    },
-    {
-     "title": "4 Sportarten im Hauptfokus – Das SRF-Liveprogramm über die Festtage",
-     "url": "https://www.srf.ch/sport/mehr-sport/allgemein/4-sportarten-im-hauptfokus-das-srf-liveprogramm-ueber-die-festtage-1",
-     "time": "2026-12-24T14:27:24Z"
-    },
-    {
-     "title": "Volle Spitalnotfallstationen – Wann muss ich über die Festtage auf den Notfall und wann nicht?",
-     "url": "https://www.srf.ch/news/schweiz/volle-spitalnotfallstationen-wann-muss-ich-ueber-die-festtage-auf-den-notfall-und-wann-nicht",
-     "time": "2026-12-24T13:43:26Z"
-    },
-    {
-     "title": "Weihnachten bei NL-Spielern – Viel Essen, näher zusammenrücken und lieber Darts als Hockey",
-     "url": "https://www.srf.ch/sport/eishockey/national-league/weihnachten-bei-nl-spielern-viel-essen-naeher-zusammenruecken-und-lieber-darts-als-hockey",
-     "time": "2026-12-24T13:18:42Z"
-    },
-    {
-     "title": "Neu im Stream – Justin Timberlake: Kann diese Doku sein Image retten?",
-     "url": "https://www.srf.ch/kultur/film-serien/neu-im-stream-justin-timberlake-kann-diese-doku-sein-image-retten",
-     "time": "2026-12-24T13:06:57Z"
-    },
-    {
-     "title": "Weihnachtsessen in Europa – Diese Gerichte werden bei unseren europäischen Nachbarn serviert",
-     "url": "https://www.srf.ch/radio-srf-1/weihnachtsessen-in-europa-diese-gerichte-werden-bei-unseren-europaeischen-nachbarn-serviert",
-     "time": "2026-12-24T13:04:59Z"
-    },
-    {
-     "title": "Pakistan – Mindestens 27 Tote bei Selbstmordanschlag in Pakistan",
-     "url": "https://www.srf.ch/news/international/pakistan-mindestens-27-tote-bei-selbstmordanschlag-in-pakistan",
-     "time": "2026-12-24T13:02:58Z"
+     "title": "Quiz zum Spengler Cup – Sind Sie reif für den Turniersieg in Davos?",
+     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/quiz-zum-spengler-cup-sind-sie-reif-fuer-den-turniersieg-in-davos",
+     "time": "2026-12-24T14:33:10Z"
     }
    ]
   },
@@ -156,6 +156,21 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "++ Il Papa, servire l'umanità dove è ferita e umiliata ++",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/-il-papa-servire-lumanita-dove-e-ferita-e-umiliata-_69e5e74e-9ebd-4ead-807e-b05845f73b73.html",
+     "time": "2026-12-24T21:53:55Z"
+    },
+    {
+     "title": "L'ultimo saluto di Sanchez alle truppe all'estero, 'è stato un onore'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/lultimo-saluto-di-sanchez-alle-truppe-allestero-e-stato-un-onore_e5bba58a-aeba-4a1a-bbde-d9ac0dc0239f.html",
+     "time": "2026-12-24T19:04:54Z"
+    },
+    {
+     "title": "Maltempo negli Usa, centinaia di voli cancellati per il vento e la pioggia",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/maltempo-negli-usa-centinaia-di-voli-cancellati-per-il-vento-e-la-pioggia_80f29ccd-db60-4c8d-8977-55b03eb61fcb.html",
+     "time": "2026-12-24T18:52:09Z"
+    },
     {
      "title": "Lula conclude il terzo mandato con più disapprovazione che gradimento",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/lula-conclude-il-terzo-mandato-con-piu-disapprovazione-che-gradimento_218cb660-e3fa-4209-bf8d-5a652e3ebd87.html",
@@ -190,21 +205,6 @@
      "title": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_f5a32f73-bf5b-4cec-aaeb-f612d4fd562d.html",
      "time": "2026-12-24T13:30:31Z"
-    },
-    {
-     "title": "Meloni, la pace si difende anche con la forza e ha sempre un costo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/meloni-la-pace-si-difende-anche-con-la-forza-e-ha-sempre-un-costo_60f89602-7084-45b2-9d59-62570a313d54.html",
-     "time": "2026-12-24T13:24:18Z"
-    },
-    {
-     "title": "Zelensky, 'maggior parte del fronte calmo, ma alcune violazioni russe della tregua'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/zelensky-maggior-parte-del-fronte-calmo-ma-alcune-violazioni-russe-della_c7e29ccd-c347-4382-8409-9f3d3c896ab3.html",
-     "time": "2026-12-24T12:34:25Z"
-    },
-    {
-     "title": "Meloni in Bosnia, in visita al contingente italiano",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/meloni-in-bosnia-in-visita-al-contingente-italiano_c0d6d9dc-26e1-4056-a7f4-1a50045b5b71.html",
-     "time": "2026-12-24T12:07:40Z"
     }
    ]
   },
@@ -214,6 +214,41 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T21:22:33Z"
+    },
+    {
+     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+     "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T20:56:02Z"
+    },
+    {
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T20:54:43Z"
+    },
+    {
+     "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+     "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T19:53:56Z"
+    },
+    {
+     "title": "Why talk of US military action against Cuba is growing",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T19:30:36Z"
+    },
+    {
+     "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T19:16:27Z"
+    },
+    {
+     "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
+     "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T18:08:52Z"
+    },
     {
      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
@@ -235,44 +270,9 @@
      "time": "2026-12-24T16:40:54Z"
     },
     {
-     "title": "Why talk of US military action against Cuba is growing",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T15:55:15Z"
-    },
-    {
      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-24T15:31:12Z"
-    },
-    {
-     "title": "US and China agree to extend trade truce by six months",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T14:25:11Z"
-    },
-    {
-     "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-     "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T14:22:48Z"
-    },
-    {
-     "title": "Peru landslide death toll jumps as rescue efforts continue",
-     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T13:07:54Z"
-    },
-    {
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T12:52:12Z"
-    },
-    {
-     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-     "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T12:46:02Z"
-    },
-    {
-     "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-     "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T12:35:23Z"
     }
    ]
   }
