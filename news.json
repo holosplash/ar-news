@@ -1,6 +1,6 @@
 {
- "version": 304,
- "updated": "2026-12-24T22:44:17Z",
+ "version": 305,
+ "updated": "2026-12-25T02:58:41Z",
  "fallback": "en",
  "regions": [
   {
@@ -14,6 +14,16 @@
     "LU"
    ],
    "items": [
+    {
+     "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+     "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+     "time": "2026-12-25T01:00:15Z"
+    },
+    {
+     "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+     "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+     "time": "2026-12-25T00:40:22Z"
+    },
     {
      "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
      "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
@@ -63,16 +73,6 @@
      "title": "Weihnachten in der Ukraine: Hält die Waffenruhe?",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706632.html",
      "time": "2026-12-24T19:12:05Z"
-    },
-    {
-     "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-     "time": "2026-12-24T18:00:35Z"
-    },
-    {
-     "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-     "time": "2026-12-24T16:31:03Z"
     }
    ]
   },
@@ -85,14 +85,14 @@
    ],
    "items": [
     {
+     "title": "Mitternachtsmesse in Rom – Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
+     "url": "https://www.srf.ch/news/international/mitternachtsmesse-in-rom-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten",
+     "time": "2026-12-25T00:36:02Z"
+    },
+    {
      "title": "Krieg in der Ukraine – Belgien übergibt der Ukraine zehn F-16-Kampfflugzeuge",
      "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-belgien-uebergibt-der-ukraine-zehn-f-16-kampfflugzeuge",
      "time": "2026-12-24T21:54:01Z"
-    },
-    {
-     "title": "Mitternachtsmesse in Rom – Papst Leo XIV. feiert an Heiligabend Christmette im Petersdom",
-     "url": "https://www.srf.ch/news/international/mitternachtsmesse-in-rom-papst-leo-xiv-feiert-an-heiligabend-christmette-im-petersdom",
-     "time": "2026-12-24T21:29:58Z"
     },
     {
      "title": "Feiern trotz Krieg – Bethlehem empfängt lateinischen Patriarchen an Weihnachten",
@@ -157,6 +157,16 @@
    ],
    "items": [
     {
+     "title": "Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_294f572d-3070-4974-a4f9-a5d80b925606.html",
+     "time": "2026-12-25T00:47:53Z"
+    },
+    {
+     "title": "L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/lavana-trump-noi-siamo-pronti-ad-affrontarlo-nessuno-pensa-a-scappare_f7939be5-02ba-4346-b234-c2d7fcb0496c.html",
+     "time": "2026-12-25T00:28:21Z"
+    },
+    {
      "title": "++ Il Papa, servire l'umanità dove è ferita e umiliata ++",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/-il-papa-servire-lumanita-dove-e-ferita-e-umiliata-_69e5e74e-9ebd-4ead-807e-b05845f73b73.html",
      "time": "2026-12-24T21:53:55Z"
@@ -195,16 +205,6 @@
      "title": "Macron sente Pezeshkian, 'basta atti ostili contro la Francia e riaprire Hormuz",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/macron-sente-pezeshkian-basta-atti-ostili-contro-la-francia-e-riaprire-hormuz_be2a8c51-6e59-4029-b02f-8ea74c7f5ffb.html",
      "time": "2026-12-24T15:19:15Z"
-    },
-    {
-     "title": "Duplice femminicidio, madre ha rivelato dove viveva figlia",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/duplice-femminicidio-madre-ha-rivelato-dove-viveva-figlia_0b0a6ced-8415-4cb5-b2c7-19d9201d2140.html",
-     "time": "2026-12-24T15:09:47Z"
-    },
-    {
-     "title": "Borsa: l'Europa conclude in lieve crescita, Francoforte +0,4%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/borsa-leuropa-conclude-in-lieve-crescita-francoforte-04_f5a32f73-bf5b-4cec-aaeb-f612d4fd562d.html",
-     "time": "2026-12-24T13:30:31Z"
     }
    ]
   },
@@ -215,9 +215,19 @@
    "countries": [],
    "items": [
     {
-     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T21:22:33Z"
+     "time": "2026-12-25T01:21:15Z"
+    },
+    {
+     "title": "Australian mainland set for first white Christmas in 20 years",
+     "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T23:45:25Z"
+    },
+    {
+     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+     "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T22:55:49Z"
     },
     {
      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -240,14 +250,9 @@
      "time": "2026-12-24T19:30:36Z"
     },
     {
-     "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+     "title": "Demand for cash jumps in Canada after cyber-attack warning",
      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-24T19:16:27Z"
-    },
-    {
-     "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-     "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T18:08:52Z"
     },
     {
      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
@@ -268,11 +273,6 @@
      "title": "Sale of Meta smart glasses banned in Netherlands",
      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-24T16:40:54Z"
-    },
-    {
-     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T15:31:12Z"
     }
    ]
   }
