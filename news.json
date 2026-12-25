@@ -1,6 +1,6 @@
 {
- "version": 306,
- "updated": "2026-12-25T10:13:41Z",
+ "version": 307,
+ "updated": "2026-12-25T17:21:16Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Weihnachtsmarkt in Tokio, Coogee Strand Australien, Dong-Xuan-Markt Vietnam",
+     "title": "Zehn Verletzte nach Explosion in Wohnhaus in Sachsen",
+     "url": "https://www.tagesschau.de/inland/regional/sachsen/erzgebirge-feuerwehr-pyrotechnik,explosion-haus-bockau-100.html",
+     "time": "2026-12-25T17:11:52Z"
+    },
+    {
+     "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+     "time": "2026-12-25T16:11:00Z"
+    },
+    {
+     "title": "Kirchen rufen zu mehr Mitgefühl auf",
+     "url": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+     "time": "2026-12-25T16:02:39Z"
+    },
+    {
+     "title": "Serienstart von \"Harry Potter\"",
+     "url": "https://www.tagesschau.de/video/video-1706806.html",
+     "time": "2026-12-25T15:24:41Z"
+    },
+    {
+     "title": "Außeneinsatz an der ISS",
+     "url": "https://www.tagesschau.de/video/video-1706802.html",
+     "time": "2026-12-25T15:19:52Z"
+    },
+    {
+     "title": "Britische Königsfamilie, Schwimmwettkampfs \"Copa Nadal\" Barcelona, Weihnachtsmarkt in Tokio",
      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10648.html",
-     "time": "2026-12-25T09:59:14Z"
+     "time": "2026-12-25T15:18:11Z"
     },
     {
-     "title": "Mann stirbt nach Schüssen - Täter auf der Flucht",
-     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/mann-in-laatzen-erschossen-taeter-auf-der-flucht,laatzen-112.html",
-     "time": "2026-12-25T09:07:54Z"
+     "title": "Mindestens 115 Tote durch Überschwemmungen und Erdrutsche in der Demokratischen Republik Kongo",
+     "url": "https://www.tagesschau.de/video/video-1706800.html",
+     "time": "2026-12-25T15:17:09Z"
     },
     {
-     "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-     "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-     "time": "2026-12-25T08:33:08Z"
+     "title": "Bilanz der Weihnachtsmärkte eher durchwachsen",
+     "url": "https://www.tagesschau.de/video/video-1706798.html",
+     "time": "2026-12-25T15:13:17Z"
     },
     {
-     "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-     "time": "2026-12-25T08:23:47Z"
+     "title": "Mariia Fedorova, ARD Kiew, zu den Verstößen gegen die vereinbarte Waffenruhe",
+     "url": "https://www.tagesschau.de/video/video-1706792.html",
+     "time": "2026-12-25T15:06:09Z"
     },
     {
-     "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-     "time": "2026-12-25T08:10:08Z"
+     "title": "Ukraine-Krieg: Verstöße gegen vereinbarte Waffenruhe",
+     "url": "https://www.tagesschau.de/video/video-1706790.html",
+     "time": "2026-12-25T15:01:23Z"
     },
     {
-     "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-     "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
-     "time": "2026-12-25T08:05:40Z"
+     "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
+     "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html",
+     "time": "2026-12-25T14:57:35Z"
     },
     {
-     "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
-     "time": "2026-12-25T07:40:55Z"
-    },
-    {
-     "title": "Harry Potter kehrt zurück - diesmal als Serie",
-     "url": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-     "time": "2026-12-25T07:17:33Z"
-    },
-    {
-     "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-     "time": "2026-12-25T06:40:54Z"
-    },
-    {
-     "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
-     "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
-     "time": "2026-12-25T06:12:52Z"
-    },
-    {
-     "title": "Pop-Ikone der 1980er-Jahre: Was heute von George Michael bleibt",
-     "url": "https://www.tagesschau.de/kultur/george-michael-214.html",
-     "time": "2026-12-25T05:49:01Z"
-    },
-    {
-     "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
-     "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
-     "time": "2026-12-25T01:00:15Z"
+     "title": "Bundespräsident Steinmeier hält zum letzten Mal die Weihnachtsansprache",
+     "url": "https://www.tagesschau.de/video/video-1706788.html",
+     "time": "2026-12-25T14:55:55Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Innovation und Forschung – Schweizer Innovationen: Von Mikrobots bis Flugtreibstoff",
-     "url": "https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff",
-     "time": "2026-12-25T09:46:59Z"
+     "title": "Vorfall in Nato-Land – Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?",
+     "url": "https://www.srf.ch/news/international/vorfall-in-nato-land-russische-rakete-ueber-finnland-wie-gefaehrlich-ist-der-vorfall",
+     "time": "2026-12-25T16:38:15Z"
     },
     {
-     "title": "Weihnachten in Kosovo – Wo Muslime üppig Weihnachten feiern",
-     "url": "https://www.srf.ch/news/international/weihnachten-in-kosovo-wo-muslime-ueppig-weihnachten-feiern",
-     "time": "2026-12-25T08:52:22Z"
+     "title": "Von Pakistan bis Australien – So wird in anderen Ländern Weihnachten gefeiert",
+     "url": "https://www.srf.ch/news/gesellschaft/von-pakistan-bis-australien-so-wird-in-anderen-laendern-weihnachten-gefeiert",
+     "time": "2026-12-25T16:02:04Z"
     },
     {
-     "title": "Spengler Cup als Abwechslung – Davos: Trotz Schlingerkurs in der Liga zum 18. Titel?",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-als-abwechslung-davos-trotz-schlingerkurs-in-der-liga-zum-18-titel",
-     "time": "2026-12-25T08:10:12Z"
+     "title": "Plötzlich Rockstar – Britische Kultrocker «Nazareth» touren mit Baselbieter Leadsänger",
+     "url": "https://www.srf.ch/news/schweiz/ploetzlich-rockstar-britische-kultrocker-nazareth-touren-mit-baselbieter-leadsaenger",
+     "time": "2026-12-25T15:35:39Z"
     },
     {
-     "title": "Familie hilft Tigers-Stürmer – Ein Spiel als Zuschauer bringt für Schmutz die Wende",
-     "url": "https://www.srf.ch/sport/eishockey/national-league/familie-hilft-tigers-stuermer-ein-spiel-als-zuschauer-bringt-fuer-schmutz-die-wende",
-     "time": "2026-12-25T08:01:12Z"
+     "title": "Schaufenster für NHL-Draft – Die U20-WM ist für Neuenschwander mehr als «nur» ein Turnier",
+     "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/schaufenster-fuer-nhl-draft-die-u20-wm-ist-fuer-neuenschwander-mehr-als-nur-ein-turnier",
+     "time": "2026-12-25T15:03:20Z"
     },
     {
-     "title": "Anhaltende Faszination – Harry Potter: Der junge Zauberer wird und wird nicht älter",
-     "url": "https://www.srf.ch/kultur/gesellschaft-religion/anhaltende-faszination-harry-potter-der-junge-zauberer-wird-und-wird-nicht-aelter",
-     "time": "2026-12-25T08:00:03Z"
+     "title": "Zurück als Streamingserie – Viel Neues, viel Altes: Die Neuauflage von Harry Potter",
+     "url": "https://www.srf.ch/kultur/film-serien/zurueck-als-streamingserie-viel-neues-viel-altes-die-neuauflage-von-harry-potter",
+     "time": "2026-12-25T14:54:10Z"
     },
     {
-     "title": "Preise an Zapfsäulen sinken – Treibstoffversorgung: Lage in der Schweiz entspannt sich",
-     "url": "https://www.srf.ch/news/schweiz/preise-an-zapfsaeulen-sinken-treibstoffversorgung-lage-in-der-schweiz-entspannt-sich",
-     "time": "2026-12-25T07:17:15Z"
+     "title": "Krieg im Nahen Osten – Eisenkot trifft Netanjahu inmitten politischer Spannungen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-eisenkot-trifft-netanjahu-inmitten-politischer-spannungen",
+     "time": "2026-12-25T14:34:29Z"
     },
     {
-     "title": "Im Wert von 6,5 bis 7,5 Mio. – Schumachers früherer Bugatti wird versteigert",
-     "url": "https://www.srf.ch/sport/mehr-sport/allgemein/im-wert-von-6-5-bis-7-5-mio-schumachers-frueherer-bugatti-wird-versteigert",
-     "time": "2026-12-25T07:09:15Z"
+     "title": "Wildwest bei E-Bikes – Fatbikes aus dem Internet: zu schnell, zu gefährlich",
+     "url": "https://www.srf.ch/news/dialog/wildwest-bei-e-bikes-fatbikes-aus-dem-internet-zu-schnell-zu-gefaehrlich",
+     "time": "2026-12-25T14:04:06Z"
     },
     {
-     "title": "Drohkulisse gegen Kuba – Trump erhöht Druck auf Kuba und lässt Militärschlag offen",
-     "url": "https://www.srf.ch/news/international/drohkulisse-gegen-kuba-trump-erhoeht-druck-auf-kuba-und-laesst-militaerschlag-offen",
-     "time": "2026-12-25T06:43:15Z"
+     "title": "«Urbi et Orbi» – Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
+     "url": "https://www.srf.ch/news/international/urbi-et-orbi-papst-mahnt-menschlichkeit-in-zeiten-von-krieg-und-krisen",
+     "time": "2026-12-25T13:17:24Z"
     },
     {
-     "title": "Gefragte Games – Schweizer Videospielbranche stellt neuen Rekord auf",
-     "url": "https://www.srf.ch/news/dialog/gefragte-games-schweizer-videospielbranche-stellt-neuen-rekord-auf",
-     "time": "2026-12-25T06:14:20Z"
+     "title": "Krieg in der Ukraine – Abgeschossenes Objekt in Finnland war russische Marschflugrakete",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-abgeschossenes-objekt-in-finnland-war-russische-marschflugrakete",
+     "time": "2026-12-25T13:09:25Z"
     },
     {
-     "title": "SRF-DOK «Inside High Society» – «Die hohe Pelzmanteldichte in St. Moritz hat sich bestätigt»",
-     "url": "https://www.srf.ch/radio-srf-3/srf-dok-inside-high-society-die-hohe-pelzmanteldichte-in-st-moritz-hat-sich-bestaetigt",
-     "time": "2026-12-25T05:56:52Z"
+     "title": "Verbunden sein an Weihnachten – «Wenn man mit sich eins ist, ist Alleinsein nicht schmerzlich»",
+     "url": "https://www.srf.ch/radio-srf-1/verbunden-sein-an-weihnachten-wenn-man-mit-sich-eins-ist-ist-alleinsein-nicht-schmerzlich",
+     "time": "2026-12-25T13:03:19Z"
     },
     {
-     "title": "Mitternachtsmesse in Rom – Papst: Friede von Weihnachten soll sich in Welt ausbreiten",
-     "url": "https://www.srf.ch/news/international/mitternachtsmesse-in-rom-papst-friede-von-weihnachten-soll-sich-in-welt-ausbreiten",
-     "time": "2026-12-25T00:36:02Z"
+     "title": "Es geht um 220 Mio. in der NBA – Towns vor Mega-Vertrag bei den Knicks",
+     "url": "https://www.srf.ch/sport/mehr-sport/basketball/es-geht-um-220-mio-in-der-nba-towns-vor-mega-vertrag-bei-den-knicks",
+     "time": "2026-12-25T12:25:03Z"
     },
     {
-     "title": "Krieg in der Ukraine – Kiew und Moskau werfen sich Bruch der Waffenruhe vor",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-kiew-und-moskau-werfen-sich-bruch-der-waffenruhe-vor",
-     "time": "2026-12-24T21:54:01Z"
+     "title": "Überschwemmungen – Mindestens 115 Tote nach schwerem Regen in Kongo-Kinshasa",
+     "url": "https://www.srf.ch/news/international/ueberschwemmungen-mindestens-115-tote-nach-schwerem-regen-in-kongo-kinshasa",
+     "time": "2026-12-25T11:53:14Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
+     "title": "Media, 'ministro della Difesa chiede al procuratore generale un'indagine su Netanyahu'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-ministro-della-difesa-chiede-al-procuratore-generale-unindagine-su-netanyahu_ddeb8b12-3544-47a8-a579-f3be946a2a32.html",
+     "time": "2026-12-25T16:17:20Z"
+    },
+    {
+     "title": "Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_a365e657-3dcd-4e77-bcd3-2a3803445aaa.html",
+     "time": "2026-12-25T15:23:31Z"
+    },
+    {
+     "title": "Neve, vento e piogge torrenziali, il maltempo si abbatte sugli Stati Uniti a Natale",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-stati-uniti-a-natale_e96e4fd1-4777-41f2-83df-0bcfb92e6ce4.html",
+     "time": "2026-12-25T15:02:04Z"
+    },
+    {
+     "title": "Calcio: Marotta sul rinnovo di Calhanoglu \"vogliamo proseguire con lui\"",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/calcio-marotta-sul-rinnovo-di-calhanoglu-vogliamo-proseguire-con-lui_42abed1b-f31b-4cfd-84b9-fe1d885138b9.html",
+     "time": "2026-12-25T13:26:04Z"
+    },
+    {
+     "title": "Putin firma un decreto sulla coscrizione militare nel 2027",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/putin-firma-un-decreto-sulla-coscrizione-militare-nel-2027_98b138ae-951a-4b2e-a4f5-d06081e14df9.html",
+     "time": "2026-12-25T13:23:13Z"
+    },
+    {
+     "title": "Costa e von der Leyen, 'solidarietà a Helsinki, proteggeremo ogni angolo dell'Unione'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/costa-e-von-der-leyen-solidarieta-a-helsinki-proteggeremo-ogni-angolo-dellunione_415ab462-dc29-469c-a6ba-1500f86eebdd.html",
+     "time": "2026-12-25T13:17:24Z"
+    },
+    {
+     "title": "Nato, drone russo abbattuto da Finlandia ennesimo pericoloso incidente",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/nato-drone-russo-abbattuto-da-finlandia-ennesimo-pericoloso-incidente_331c1061-c806-439c-bbb4-12e1a282ef70.html",
+     "time": "2026-12-25T12:13:33Z"
+    },
+    {
+     "title": "Il Papa, bambini Ucraina e Gaza ancora avvolti da buio e freddo",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/il-papa-bambini-ucraina-e-gaza-ancora-avvolti-da-buio-e-freddo_483b0f0c-635e-4c6e-bd5e-c2aae0817500.html",
+     "time": "2026-12-25T11:15:05Z"
+    },
+    {
+     "title": "Il Papa, guerre, ingiustizie e tecnologie, disprezzano il volto umano",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano_7a8f070d-aec4-4595-875a-239a5460121c.html",
+     "time": "2026-12-25T10:59:51Z"
+    },
+    {
      "title": "Mosca, 'oltre 3.000 violazioni del cessate il fuoco da parte ucraina'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/mosca-oltre-3.000-violazioni-del-cessate-il-fuoco-da-parte-ucraina_8b869ccc-7439-49a6-92ae-3211543cffaa.html",
      "time": "2026-12-25T09:37:31Z"
-    },
-    {
-     "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_2bd3f901-cabc-47f3-aa1a-90f0ff5abc16.html",
-     "time": "2026-12-25T09:02:58Z"
-    },
-    {
-     "title": "Scontro tra due automobili nel Trevigiano, due morti e due feriti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/scontro-tra-due-automobili-nel-trevigiano-due-morti-e-due-feriti_e4e3f86f-f9c7-4f61-b4fb-50bd01b06077.html",
-     "time": "2026-12-25T08:26:01Z"
-    },
-    {
-     "title": "Pechino agli Usa, 'cessi le minacce di ricorso alla forza contro Cuba'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_1aec36ca-5443-43fc-8cbd-18dec5ea0e36.html",
-     "time": "2026-12-25T07:59:16Z"
-    },
-    {
-     "title": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/media-violenti-scontri-a-taiz-in-yemen-tra-houthi-e-coalizione-saudita_ac10a20e-79ba-461e-b24e-b66e4edee602.html",
-     "time": "2026-12-25T04:22:46Z"
-    },
-    {
-     "title": "Trump, 'Cuba non deve avere armi, nulla che possa minacciare minimamente gli Usa'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-cuba-non-deve-avere-armi-nulla-che-possa-minacciare_16a91f87-e196-48ad-a537-63af44721421.html",
-     "time": "2026-12-25T04:20:44Z"
-    },
-    {
-     "title": "Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-parlato-con-putin-e-zelensky-speriamo-che-accordo-regga_294f572d-3070-4974-a4f9-a5d80b925606.html",
-     "time": "2026-12-25T00:47:53Z"
-    },
-    {
-     "title": "L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/lavana-trump-noi-siamo-pronti-ad-affrontarlo-nessuno-pensa-a-scappare_f7939be5-02ba-4346-b234-c2d7fcb0496c.html",
-     "time": "2026-12-25T00:28:21Z"
-    },
-    {
-     "title": "++ Il Papa, servire l'umanità dove è ferita e umiliata ++",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/-il-papa-servire-lumanita-dove-e-ferita-e-umiliata-_69e5e74e-9ebd-4ead-807e-b05845f73b73.html",
-     "time": "2026-12-24T21:53:55Z"
-    },
-    {
-     "title": "L'ultimo saluto di Sanchez alle truppe all'estero, 'è stato un onore'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/lultimo-saluto-di-sanchez-alle-truppe-allestero-e-stato-un-onore_e5bba58a-aeba-4a1a-bbde-d9ac0dc0239f.html",
-     "time": "2026-12-24T19:04:54Z"
     }
    ]
   },
@@ -215,14 +215,34 @@
    "countries": [],
    "items": [
     {
-     "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T09:57:25Z"
+     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+     "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T17:00:53Z"
     },
     {
-     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T01:21:15Z"
+     "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T16:19:14Z"
+    },
+    {
+     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T16:09:00Z"
+    },
+    {
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T14:55:53Z"
+    },
+    {
+     "title": "China warns of global economic chaos over US chip law",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T14:01:20Z"
+    },
+    {
+     "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T13:03:48Z"
     },
     {
      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -230,9 +250,19 @@
      "time": "2026-12-25T00:22:28Z"
     },
     {
+     "title": "The Nairobi roundabout home to 50 churches",
+     "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T00:09:13Z"
+    },
+    {
      "title": "Australian mainland set for first white Christmas in 20 years",
      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-24T23:45:25Z"
+    },
+    {
+     "title": "DR Congo floods kill at least 115 in Kinshasa",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-24T23:14:26Z"
     },
     {
      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
@@ -243,36 +273,6 @@
      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-24T20:56:02Z"
-    },
-    {
-     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T20:54:43Z"
-    },
-    {
-     "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-     "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T19:53:56Z"
-    },
-    {
-     "title": "Why talk of US military action against Cuba is growing",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T19:30:36Z"
-    },
-    {
-     "title": "Demand for cash jumps in Canada after cyber-attack warning",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T19:16:27Z"
-    },
-    {
-     "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-     "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T17:33:06Z"
-    },
-    {
-     "title": "Belgium's king uses Christmas message to call for end to political crisis",
-     "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-24T16:58:08Z"
     }
    ]
   }
