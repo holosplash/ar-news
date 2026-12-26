@@ -1,6 +1,6 @@
 {
- "version": 308,
- "updated": "2026-12-25T22:08:21Z",
+ "version": 309,
+ "updated": "2026-12-26T02:35:17Z",
  "fallback": "en",
  "regions": [
   {
@@ -14,6 +14,16 @@
     "LU"
    ],
    "items": [
+    {
+     "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+     "time": "2026-12-25T23:53:00Z"
+    },
+    {
+     "title": "Bundespräsident Steinmeier ruft in seiner Weihnachtsansprache zu mehr Dankbarkeit auf TS2315 Kornmeier Weihnachtsansprache_SEG.mxf",
+     "url": "https://www.tagesschau.de/video/video-1706906.html",
+     "time": "2026-12-25T22:31:28Z"
+    },
     {
      "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
@@ -33,11 +43,6 @@
      "title": "tagesschau",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82744.html",
      "time": "2026-12-25T19:27:01Z"
-    },
-    {
-     "title": "Bilanz der Weihnachtsmärkte",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706888.html",
-     "time": "2026-12-25T19:24:38Z"
     },
     {
      "title": "EU: Sorgenvoller Blick auf viele Wahlen",
@@ -68,11 +73,6 @@
      "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
      "url": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
      "time": "2026-12-25T18:41:30Z"
-    },
-    {
-     "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-     "time": "2026-12-25T18:09:04Z"
     }
    ]
   },
@@ -157,6 +157,16 @@
    ],
    "items": [
     {
+     "title": "Reuters, 'nave da guerra Usa al largo delle coste di Cuba'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/reuters-nave-da-guerra-usa-al-largo-delle-coste-di-cuba_b32c890f-b9d7-4984-9314-dbda8df21217.html",
+     "time": "2026-12-26T02:19:00Z"
+    },
+    {
+     "title": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua_4974950c-f318-4ce8-91fa-6eabcc12893b.html",
+     "time": "2026-12-25T22:44:48Z"
+    },
+    {
      "title": "Conclusa la tregua natalizia tra Russia e Ucraina",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/conclusa-la-tregua-natalizia-tra-russia-e-ucraina_7d6a4d71-c271-4556-b80b-74efa4e8ca58.html",
      "time": "2026-12-25T21:10:12Z"
@@ -195,16 +205,6 @@
      "title": "Re Carlo III, 'le nuove tecnologie non devono eclissare la nostra umanità'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/re-carlo-iii-le-nuove-tecnologie-non-devono-eclissare-la-nostra-umanita_a365e657-3dcd-4e77-bcd3-2a3803445aaa.html",
      "time": "2026-12-25T15:23:31Z"
-    },
-    {
-     "title": "Neve, vento e piogge torrenziali, il maltempo si abbatte sugli Stati Uniti a Natale",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-stati-uniti-a-natale_e96e4fd1-4777-41f2-83df-0bcfb92e6ce4.html",
-     "time": "2026-12-25T15:02:04Z"
-    },
-    {
-     "title": "Calcio: Marotta sul rinnovo di Calhanoglu \"vogliamo proseguire con lui\"",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/calcio-marotta-sul-rinnovo-di-calhanoglu-vogliamo-proseguire-con-lui_42abed1b-f31b-4cfd-84b9-fe1d885138b9.html",
-     "time": "2026-12-25T13:26:04Z"
     }
    ]
   },
@@ -215,14 +215,14 @@
    "countries": [],
    "items": [
     {
+     "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T02:03:46Z"
+    },
+    {
      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-25T21:15:05Z"
-    },
-    {
-     "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T21:14:34Z"
     },
     {
      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
