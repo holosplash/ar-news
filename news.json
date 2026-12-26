@@ -1,6 +1,6 @@
 {
- "version": 310,
- "updated": "2026-12-26T08:59:41Z",
+ "version": 311,
+ "updated": "2026-12-26T15:37:53Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Sydney Hobart Yacht Race, Gedenken an Tsunami, Gebet in Varanasi",
-     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10650.html",
-     "time": "2026-12-26T08:47:28Z"
+     "title": "Digitalminister Wildberger warnt vor Abhängigkeiten im Bereich KI",
+     "url": "https://www.tagesschau.de/video/video-1707016.html",
+     "time": "2026-12-26T14:49:11Z"
     },
     {
-     "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-     "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
-     "time": "2026-12-26T08:38:19Z"
+     "title": "Starke Schneefälle in den Alpen: Straßensperrungen und Lawinengefahr",
+     "url": "https://www.tagesschau.de/video/video-1707012.html",
+     "time": "2026-12-26T14:29:56Z"
     },
     {
-     "title": "Mann stirbt nach Schüssen - Täter auf der Flucht",
-     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/mann-in-laatzen-erschossen-polizei-fahndet-nach-taeter,laatzen-112.html",
-     "time": "2026-12-26T08:37:22Z"
+     "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+     "time": "2026-12-26T14:06:57Z"
     },
     {
-     "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
-     "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
-     "time": "2026-12-26T07:49:44Z"
+     "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
+     "url": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
+     "time": "2026-12-26T13:34:54Z"
     },
     {
-     "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
-     "time": "2026-12-26T07:31:31Z"
+     "title": "Direkt nach Weihnachtswaffenruhe: Tote und Verletzte in der Ukraine",
+     "url": "https://www.tagesschau.de/video/video-1706998.html",
+     "time": "2026-12-26T13:34:07Z"
     },
     {
-     "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
-     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
-     "time": "2026-12-26T07:21:56Z"
+     "title": "Islamistischer Gefährder in Berlin wieder frei",
+     "url": "https://www.tagesschau.de/inland/regional/berlin/islamistischer-gefaehrder-berlin-100.html",
+     "time": "2026-12-26T13:26:46Z"
     },
     {
-     "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-     "time": "2026-12-26T06:21:22Z"
-    },
-    {
-     "title": "Chile schließt Kupfermine wegen Umweltzerstörung",
-     "url": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
-     "time": "2026-12-26T02:51:34Z"
+     "title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+     "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
+     "time": "2026-12-26T12:10:16Z"
     },
     {
      "title": "Finnland meldet Luftraumverletzung durch Russland",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
-     "time": "2026-12-26T02:51:00Z"
+     "url": "https://www.tagesschau.de/video/video-1706962.html",
+     "time": "2026-12-26T11:39:32Z"
     },
     {
-     "title": "Nach Ende der Waffenruhe: Ukraine meldet neue Angriffe auf Kiew",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
-     "time": "2026-12-26T02:50:56Z"
+     "title": "Zahl der Toten nach Überschwemmungen in Ecuador steigt auf 17",
+     "url": "https://www.tagesschau.de/video/video-1706966.html",
+     "time": "2026-12-26T11:37:46Z"
     },
     {
-     "title": "Bundespräsident Steinmeier ruft in seiner Weihnachtsansprache zu mehr Dankbarkeit auf",
-     "url": "https://www.tagesschau.de/video/video-1706906.html",
-     "time": "2026-12-25T22:31:28Z"
+     "title": "Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000",
+     "url": "https://www.tagesschau.de/video/video-1706964.html",
+     "time": "2026-12-26T11:33:51Z"
     },
     {
-     "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
-     "time": "2026-12-25T21:40:36Z"
+     "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
+     "time": "2026-12-26T11:27:32Z"
+    },
+    {
+     "title": "Mann stirbt nach Schüssen - Täter auf der Flucht",
+     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/mann-in-laatzen-erschossen-leichnam-wird-heute-untersucht,laatzen-112.html",
+     "time": "2026-12-26T10:40:05Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Spengler-Cup-News – ZSC-Captain Geering verstärkt Ilves Tampere",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-news-zsc-captain-geering-verstaerkt-ilves-tampere",
-     "time": "2026-12-26T08:40:18Z"
+     "title": "Vorfälle in Nato-Staat – Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
+     "url": "https://www.srf.ch/news/international/vorfaelle-in-nato-staat-irrtum-oder-angriff-russland-verletzt-erneut-finnischen-luftraum",
+     "time": "2026-12-26T15:30:12Z"
     },
     {
-     "title": "Unautorisiertes Pistenfahrzeug – Skilifte in Bosco Gurin TI vorläufig ausser Betrieb",
-     "url": "https://www.srf.ch/news/schweiz/unautorisiertes-pistenfahrzeug-skilifte-in-bosco-gurin-ti-vorlaeufig-ausser-betrieb",
-     "time": "2026-12-26T08:30:42Z"
+     "title": "Schnee in Österreich – Strassen in Tirol und Osttirol wegen Lawinengefahr gesperrt",
+     "url": "https://www.srf.ch/news/international/schnee-in-oesterreich-strassen-in-tirol-und-osttirol-wegen-lawinengefahr-gesperrt",
+     "time": "2026-12-26T14:56:58Z"
     },
     {
-     "title": "Lakers vs. 76ers in der NBA – LeBron vs. Bronny: Der Superstar gewinnt das Vater-Sohn-Duell",
-     "url": "https://www.srf.ch/sport/mehr-sport/basketball/lakers-vs-76ers-in-der-nba-lebron-vs-bronny-der-superstar-gewinnt-das-vater-sohn-duell",
-     "time": "2026-12-26T08:13:27Z"
+     "title": "Konsumentjournalismus hilft – Wenn «Kassensturz»-Recherchen Wirkung zeigen",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/kassensturz/konsumentjournalismus-hilft-wenn-kassensturz-recherchen-wirkung-zeigen",
+     "time": "2026-12-26T14:27:25Z"
     },
     {
-     "title": "Neu im Kino – «Eurotrash»: Christian Krachts Bestseller kommt auf die Leinwand",
-     "url": "https://www.srf.ch/kultur/film-serien/neu-im-kino-eurotrash-christian-krachts-bestseller-kommt-auf-die-leinwand",
-     "time": "2026-12-26T08:10:10Z"
+     "title": "Krieg im Nahen Osten – Proiranische Miliz droht: Irak verstärkt Sicherheitsmassnahmen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-proiranische-miliz-droht-irak-verstaerkt-sicherheitsmassnahmen",
+     "time": "2026-12-26T14:14:55Z"
     },
     {
-     "title": "Die Welt in Unordnung – Kriege, Krisen und Konflikte – und ein bisschen Hoffnung",
-     "url": "https://www.srf.ch/news/international/die-welt-in-unordnung-kriege-krisen-und-konflikte-und-ein-bisschen-hoffnung",
-     "time": "2026-12-26T06:52:21Z"
+     "title": "Krieg in der Ukraine – Selenski: 3000 Wohnungen in Kiew ohne Heizung",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-3000-wohnungen-in-kiew-ohne-heizung",
+     "time": "2026-12-26T14:03:40Z"
     },
     {
-     "title": "Filmcheck – Harry Potters Tarnumhang: Wie realistisch ist Unsichtbarkeit?",
-     "url": "https://www.srf.ch/wissen/technik/filmcheck-harry-potters-tarnumhang-wie-realistisch-ist-unsichtbarkeit",
-     "time": "2026-12-26T06:02:49Z"
+     "title": "Roboter in der Industrie – Robotik boomt: Wie bringen wir das unseren Kindern bei?",
+     "url": "https://www.srf.ch/news/schweiz/roboter-in-der-industrie-robotik-boomt-wie-bringen-wir-das-unseren-kindern-bei",
+     "time": "2026-12-26T13:51:56Z"
     },
     {
-     "title": "Monatliche Europrämie – Finanzielle Unterstützung soll junge Menschen auf Sizilien halten",
-     "url": "https://www.srf.ch/news/international/monatliche-europraemie-finanzielle-unterstuetzung-soll-junge-menschen-auf-sizilien-halten",
-     "time": "2026-12-25T19:37:13Z"
+     "title": "Keine Gnade für Zhang Zhizhen – Dumm gelaufen: Tennisprofi verpasst Anmeldefrist für Melbourne",
+     "url": "https://www.srf.ch/sport/tennis/atp-tour/keine-gnade-fuer-zhang-zhizhen-dumm-gelaufen-tennisprofi-verpasst-anmeldefrist-fuer-melbourne",
+     "time": "2026-12-26T13:50:03Z"
     },
     {
-     "title": "Krieg in der Ukraine – Nach Waffenruhe: Ukrainische Behörden melden Raketenangriffe",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-nach-waffenruhe-ukrainische-behoerden-melden-raketenangriffe",
-     "time": "2026-12-25T19:21:02Z"
+     "title": "Rückblick 2026 – Das waren die kuriosesten Polizeieinsätze der Schweiz",
+     "url": "https://www.srf.ch/news/schweiz/rueckblick-2026-das-waren-die-kuriosesten-polizeieinsaetze-der-schweiz",
+     "time": "2026-12-26T13:07:17Z"
     },
     {
-     "title": "Von Pakistan bis Australien – So wird in anderen Ländern Weihnachten gefeiert",
-     "url": "https://www.srf.ch/news/gesellschaft/von-pakistan-bis-australien-so-wird-in-anderen-laendern-weihnachten-gefeiert",
-     "time": "2026-12-25T19:19:33Z"
+     "title": "Quervergleich mit 10 Fragen – Tournee oder Tour: Was trifft zu?",
+     "url": "https://www.srf.ch/sport/mehr-sport/allgemein/quervergleich-mit-10-fragen-tournee-oder-tour-was-trifft-zu",
+     "time": "2026-12-26T13:04:06Z"
     },
     {
-     "title": "«Urbi et Orbi» – Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
-     "url": "https://www.srf.ch/news/international/urbi-et-orbi-papst-mahnt-menschlichkeit-in-zeiten-von-krieg-und-krisen",
-     "time": "2026-12-25T19:18:48Z"
+     "title": "Nur verkürztes Training – Herausfordernder Auftakt zum Speed-Double in Bormio",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nur-verkuerztes-training-herausfordernder-auftakt-zum-speed-double-in-bormio",
+     "time": "2026-12-26T12:45:02Z"
     },
     {
-     "title": "Heimlich filmende Brillen – «Mittlerweile sind Millionen Smart Glasses im Umlauf»",
-     "url": "https://www.srf.ch/news/schweiz/heimlich-filmende-brillen-mittlerweile-sind-millionen-smart-glasses-im-umlauf",
-     "time": "2026-12-25T19:07:11Z"
+     "title": "Die etwas anderen News – 2026: Die Welt brennt, die Schweiz findets gmögig",
+     "url": "https://www.srf.ch/news/schweiz/satire-und-comedy/die-etwas-anderen-news-2026-die-welt-brennt-die-schweiz-findets-gmoegig",
+     "time": "2026-12-26T11:58:46Z"
     },
     {
-     "title": "Krippenfiguren zum Basteln – Wie Schwester Anitas Weihnachtsfiguren bis nach Thailand kamen",
-     "url": "https://www.srf.ch/news/dialog/krippenfiguren-zum-basteln-wie-schwester-anitas-weihnachtsfiguren-bis-nach-thailand-kamen",
-     "time": "2026-12-25T17:52:32Z"
+     "title": "US-Kriegsschiff vor Kuba – «Maritime und amphibische Übungen»: US-Militär hält sich bedeckt",
+     "url": "https://www.srf.ch/news/international/us-kriegsschiff-vor-kuba-maritime-und-amphibische-uebungen-us-militaer-haelt-sich-bedeckt",
+     "time": "2026-12-26T11:25:17Z"
     }
    ]
   },
@@ -156,6 +156,26 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_5e078224-7374-4df2-8d33-944474c21fd7.html",
+     "time": "2026-12-26T14:44:59Z"
+    },
+    {
+     "title": "Esercito Yemen, 7 morti e 60 feriti in raid Houthi su scuola con sfollati a Taiz",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_77b8f0ae-5e2e-476e-a7a2-c252623446cd.html",
+     "time": "2026-12-26T14:41:16Z"
+    },
+    {
+     "title": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_08a25700-cca0-4a38-aedc-23a24c6420d1.html",
+     "time": "2026-12-26T10:55:19Z"
+    },
+    {
+     "title": "Mosca, operazione speciale militare continua dopo la scadenza della tregua",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/mosca-operazione-speciale-militare-continua-dopo-la-scadenza-della-tregua_c1c66587-b198-4c9d-8076-f578ea5743d2.html",
+     "time": "2026-12-26T09:58:32Z"
+    },
     {
      "title": "Media, 'un morto e 13 feriti dopo i raid russi su Kiev'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/media-un-morto-e-13-feriti-dopo-i-raid-russi-su-kiev_a8465749-8a58-48b9-8d64-718e39db454b.html",
@@ -185,26 +205,6 @@
      "title": "Helsinki, aereo militare russo sospettato di aver violato spazio aereo stasera",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/helsinki-aereo-militare-russo-sospettato-di-aver-violato-spazio-aereo-stasera_2be23f2c-f575-4d57-a3fa-34e1bb25f537.html",
      "time": "2026-12-25T20:58:38Z"
-    },
-    {
-     "title": "Nba, San Antonio sbanca New York con 41 punti Wembanyama",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/nba-san-antonio-sbanca-new-york-con-41-punti-wembanyama_811c1962-35bd-40e2-ba85-7ead09ff2a32.html",
-     "time": "2026-12-25T20:36:40Z"
-    },
-    {
-     "title": "L'augurio di Galliani alle Nazionali azzurre 'tranquilli torniamo nel 2027'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/laugurio-di-galliani-alle-nazionali-azzurre-tranquilli-torniamo-nel-2027_86ce5ce6-1512-4b6e-92c4-9421e6bba49d.html",
-     "time": "2026-12-25T19:56:51Z"
-    },
-    {
-     "title": "Bonucci rifiuta la panchina del Lecce e resta in Nazionale",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/bonucci-rifiuta-la-panchina-del-lecce-e-resta-in-nazionale_3ecd6a0e-3ecf-4f4b-a790-cca86ba89483.html",
-     "time": "2026-12-25T18:21:42Z"
-    },
-    {
-     "title": "Trump, 'auguri di Buon Natale a tutti, tranne che ai ladri e agli assassini'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/25/trump-auguri-di-buon-natale-a-tutti-tranne-che-ai-ladri-e-agli-assassini_be47931e-aec2-49e9-9434-a6fbc1c9b457.html",
-     "time": "2026-12-25T17:20:32Z"
     }
    ]
   },
@@ -217,12 +217,27 @@
     {
      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T08:34:20Z"
+     "time": "2026-12-26T15:19:58Z"
     },
     {
-     "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+     "title": "US storm continues to disrupt holiday travel",
+     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T15:12:08Z"
+    },
+    {
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T13:50:26Z"
+    },
+    {
+     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T07:32:20Z"
+     "time": "2026-12-26T13:05:14Z"
+    },
+    {
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T12:10:29Z"
     },
     {
      "title": "Al Jazeera network banned from operating in Pakistan",
@@ -230,12 +245,7 @@
      "time": "2026-12-26T07:05:51Z"
     },
     {
-     "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T05:23:39Z"
-    },
-    {
-     "title": "Japan's defence minister admits communication failures in soldier's death",
+     "title": "Japan's defence minister admits failures over soldier's death",
      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-26T05:10:00Z"
     },
@@ -250,29 +260,19 @@
      "time": "2026-12-26T02:46:24Z"
     },
     {
-     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T21:15:05Z"
+     "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+     "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T00:02:20Z"
+    },
+    {
+     "title": "Bruce Willis' wife calls for US dementia registry",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-25T21:01:04Z"
     },
     {
      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-25T19:26:38Z"
-    },
-    {
-     "title": "Harry Potter fans and critics give their verdicts on new TV show",
-     "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T17:42:42Z"
-    },
-    {
-     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T16:09:00Z"
-    },
-    {
-     "title": "Why are tensions high between the US and Cuba right now?",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-25T14:55:53Z"
     }
    ]
   }
