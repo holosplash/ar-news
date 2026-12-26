@@ -1,6 +1,6 @@
 {
- "version": 312,
- "updated": "2026-12-26T20:02:56Z",
+ "version": 313,
+ "updated": "2026-12-26T23:33:15Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,14 +15,19 @@
    ],
    "items": [
     {
+     "title": "Erneut Auseinandersetzungen mit der Polizei bei Protesten gegen die neue Regierung in Israe",
+     "url": "https://www.tagesschau.de/video/video-1707144.html",
+     "time": "2026-12-26T22:22:40Z"
+    },
+    {
+     "title": "Erneut Proteste gegen Regierung in Israel",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "time": "2026-12-26T21:00:34Z"
+    },
+    {
      "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
      "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html",
      "time": "2026-12-26T19:45:20Z"
-    },
-    {
-     "title": "Versorgungslage angespannt: DRK bietet zusätzliche Blutspende-Termine",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707116.html",
-     "time": "2026-12-26T19:44:50Z"
     },
     {
      "title": "Größter Ebola-Ausbruch in der Demokratischen Republik Kongo",
@@ -45,7 +50,7 @@
      "time": "2026-12-26T19:39:56Z"
     },
     {
-     "title": "Bilanz des Deutschen Wetterdienstes: Zweitwärmster Sommer seit Aufzeichnungsbeginn",
+     "title": "Bilanz des Deutschen Wetterdienstes: zweitwärmster Sommer seit Aufzeichnungsbeginn",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707100.html",
      "time": "2026-12-26T19:38:47Z"
     },
@@ -68,11 +73,6 @@
      "title": "Selenskyj warnt vor neuen russischen Angriffen",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
      "time": "2026-12-26T19:15:12Z"
-    },
-    {
-     "title": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
-     "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html",
-     "time": "2026-12-26T17:01:02Z"
     }
    ]
   },
@@ -85,14 +85,34 @@
    ],
    "items": [
     {
-     "title": "Ausgabe von Weihnachtsspenden – Nigeria: Dutzende Tote bei Gedränge um Essensspenden",
-     "url": "https://www.srf.ch/news/international/ausgabe-von-weihnachtsspenden-nigeria-dutzende-tote-bei-gedraenge-um-essensspenden",
-     "time": "2026-12-26T19:45:52Z"
+     "title": "3 Tore innert 83 Sekunden – Mit viel Spektakel: Frölunda ringt die «College Boys» nieder",
+     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/3-tore-innert-83-sekunden-mit-viel-spektakel-froelunda-ringt-die-college-boys-nieder",
+     "time": "2026-12-26T21:57:16Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – Tausende demonstrieren in Tel Aviv gegen Regierung Eisenkot",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-tausende-demonstrieren-in-tel-aviv-gegen-regierung-eisenkot",
+     "time": "2026-12-26T21:38:27Z"
     },
     {
      "title": "Krieg in der Ukraine – Selenski: 3000 Wohnungen in Kiew ohne Heizung",
      "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-selenski-3000-wohnungen-in-kiew-ohne-heizung",
-     "time": "2026-12-26T19:23:16Z"
+     "time": "2026-12-26T21:38:19Z"
+    },
+    {
+     "title": "Nach langem Ringen – Einigung auf OSZE-Vorsitz-Lösung – Georgien gibt Widerstand auf",
+     "url": "https://www.srf.ch/news/international/nach-langem-ringen-einigung-auf-osze-vorsitz-loesung-georgien-gibt-widerstand-auf",
+     "time": "2026-12-26T21:19:37Z"
+    },
+    {
+     "title": "Final Four in Kriens – Kadetten Schaffhausen im Cupfinal – Stäfa überrascht",
+     "url": "https://www.srf.ch/sport/mehr-sport/handball/final-four-in-kriens-kadetten-schaffhausen-im-cupfinal-staefa-ueberrascht",
+     "time": "2026-12-26T19:49:50Z"
+    },
+    {
+     "title": "Ausgabe von Weihnachtsspenden – Nigeria: Dutzende Tote bei Gedränge um Essensspenden",
+     "url": "https://www.srf.ch/news/international/ausgabe-von-weihnachtsspenden-nigeria-dutzende-tote-bei-gedraenge-um-essensspenden",
+     "time": "2026-12-26T19:45:52Z"
     },
     {
      "title": "Pfarrer mit Ecken und Kanten – «Gott ist nicht Harry Potter, er zaubert nicht»",
@@ -103,11 +123,6 @@
      "title": "Vor 415 Millionen Jahren – Dieser Riesenskorpion war ein Urzeitgigant",
      "url": "https://www.srf.ch/wissen/natur-tiere/vor-415-millionen-jahren-dieser-riesenskorpion-war-ein-urzeitgigant",
      "time": "2026-12-26T18:04:53Z"
-    },
-    {
-     "title": "Keine Gnade für Zhizhen Zhang – Dumm gelaufen: Tennisprofi verpasst Anmeldefrist für Melbourne",
-     "url": "https://www.srf.ch/sport/tennis/atp-tour/keine-gnade-fuer-zhizhen-zhang-dumm-gelaufen-tennisprofi-verpasst-anmeldefrist-fuer-melbourne",
-     "time": "2026-12-26T17:33:58Z"
     },
     {
      "title": "4:2 gegen Adler Mannheim – Verspätete Weihnachten? SCL Tigers feiern Auftaktsieg",
@@ -125,24 +140,9 @@
      "time": "2026-12-26T16:39:08Z"
     },
     {
-     "title": "Krieg im Nahen Osten – Proiranische Miliz droht: Irak verstärkt Sicherheitsmassnahmen",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-proiranische-miliz-droht-irak-verstaerkt-sicherheitsmassnahmen",
-     "time": "2026-12-26T16:05:31Z"
-    },
-    {
      "title": "Familienbetriebe vor dem Aus – Ein letzter Tanz für Guido Besomi",
      "url": "https://www.srf.ch/news/schweiz/familienbetriebe-vor-dem-aus-ein-letzter-tanz-fuer-guido-besomi",
      "time": "2026-12-26T15:47:10Z"
-    },
-    {
-     "title": "Vorfälle in Nato-Staat – Irrtum oder Angriff? Russland verletzt erneut finnischen Luftraum",
-     "url": "https://www.srf.ch/news/international/vorfaelle-in-nato-staat-irrtum-oder-angriff-russland-verletzt-erneut-finnischen-luftraum",
-     "time": "2026-12-26T15:30:12Z"
-    },
-    {
-     "title": "Schnee in Österreich – Strassen in Tirol und Osttirol wegen Lawinengefahr gesperrt",
-     "url": "https://www.srf.ch/news/international/schnee-in-oesterreich-strassen-in-tirol-und-osttirol-wegen-lawinengefahr-gesperrt",
-     "time": "2026-12-26T14:56:58Z"
     }
    ]
   },
@@ -156,6 +156,26 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html",
+     "time": "2026-12-26T23:21:20Z"
+    },
+    {
+     "title": "Media, '67 feriti alla manifestazione a Tel Aviv, fra cui 16 agenti'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/media-67-feriti-alla-manifestazione-a-tel-aviv-fra-cui-16-agenti_a39d5645-2930-4015-bedb-cedcdd6bb1e4.html",
+     "time": "2026-12-26T22:20:03Z"
+    },
+    {
+     "title": "Polizia Israele, 'gli agenti feriti negli scontri a Tel Aviv salgono a 13'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/polizia-israele-gli-agenti-feriti-negli-scontri-a-tel-aviv-salgono_bb4dc41e-884e-43d9-9497-b53ed0b15895.html",
+     "time": "2026-12-26T21:50:16Z"
+    },
+    {
+     "title": "Tusk, 'violato il nostro spazio aereo da un drone probabilmente russo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/tusk-violato-il-nostro-spazio-aereo-da-un-drone-probabilmente-russo_f89b0698-4cf7-4e0e-9126-e3b433bd99bc.html",
+     "time": "2026-12-26T20:21:17Z"
+    },
     {
      "title": "Wsj, 'Raul Castro, i generali e Gaesa, chi guida Cuba'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/wsj-raul-castro-i-generali-e-gaesa-chi-guida-cuba_846855f0-413f-48ae-953b-ca2881192464.html",
@@ -185,26 +205,6 @@
      "title": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_78621afd-28e7-41f4-bcef-b8a12c9db352.html",
      "time": "2026-12-26T16:13:35Z"
-    },
-    {
-     "title": "Il Papa, 'troppe volte si chiede la pace ma si vuole la guerra'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/il-papa-troppe-volte-si-chiede-la-pace-ma-si-vuole-la-guerra_fe9d0a05-5bf0-4d1b-9e59-b7e83d99354c.html",
-     "time": "2026-12-26T15:57:09Z"
-    },
-    {
-     "title": "Autorità saudite, 2 morti e 24 feriti a Riad dopo intercettazione missile Houthi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/autorita-saudite-2-morti-e-24-feriti-a-riad-dopo-intercettazione-missile-houthi_5e078224-7374-4df2-8d33-944474c21fd7.html",
-     "time": "2026-12-26T14:44:59Z"
-    },
-    {
-     "title": "Esercito Yemen, 7 morti e 60 feriti in raid Houthi su scuola con sfollati a Taiz",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/esercito-yemen-7-morti-e-60-feriti-in-raid-houthi-su-scuola-con-sfollati-a-taiz_77b8f0ae-5e2e-476e-a7a2-c252623446cd.html",
-     "time": "2026-12-26T14:41:16Z"
-    },
-    {
-     "title": "Brasile, San Paolo registra il suo Natale più caldo di sempre",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/brasile-san-paolo-registra-il-suo-natale-piu-caldo-di-sempre_08a25700-cca0-4a38-aedc-23a24c6420d1.html",
-     "time": "2026-12-26T10:55:19Z"
     }
    ]
   },
@@ -215,19 +215,34 @@
    "countries": [],
    "items": [
     {
-     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T19:03:59Z"
+     "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T23:19:31Z"
     },
     {
-     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+     "title": "Korean food is having a global moment - but is struggling at home",
+     "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T23:05:52Z"
+    },
+    {
+     "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T18:27:47Z"
+     "time": "2026-12-26T23:03:13Z"
+    },
+    {
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T21:38:10Z"
     },
     {
      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T18:18:43Z"
+     "time": "2026-12-26T20:45:16Z"
+    },
+    {
+     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+     "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-26T19:03:59Z"
     },
     {
      "title": "Why are tensions high between the US and Cuba right now?",
@@ -258,21 +273,6 @@
      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-26T13:05:14Z"
-    },
-    {
-     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-     "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T12:10:29Z"
-    },
-    {
-     "title": "Al Jazeera network banned from operating in Pakistan",
-     "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T07:05:51Z"
-    },
-    {
-     "title": "Japan's defence minister admits failures over soldier's death",
-     "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T05:10:00Z"
     }
    ]
   }
