@@ -1,6 +1,6 @@
 {
- "version": 313,
- "updated": "2026-12-26T23:33:15Z",
+ "version": 314,
+ "updated": "2026-12-27T02:47:39Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,14 +15,24 @@
    ],
    "items": [
     {
+     "title": "Erneut Proteste gegen Regierung in Israel",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
+     "time": "2026-12-27T01:54:06Z"
+    },
+    {
+     "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
+     "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html",
+     "time": "2026-12-27T01:45:48Z"
+    },
+    {
+     "title": "Erstmals seit Monaten wieder israelischer Luftangriff nahe Beirut",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html",
+     "time": "2026-12-26T23:53:19Z"
+    },
+    {
      "title": "Erneut Auseinandersetzungen mit der Polizei bei Protesten gegen die neue Regierung in Israe",
      "url": "https://www.tagesschau.de/video/video-1707144.html",
      "time": "2026-12-26T22:22:40Z"
-    },
-    {
-     "title": "Erneut Proteste gegen Regierung in Israel",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html",
-     "time": "2026-12-26T21:00:34Z"
     },
     {
      "title": "Etwa 40 Tote bei Ansturm auf Lebensmittelspenden in Nigeria",
@@ -63,16 +73,6 @@
      "title": "tagesschau mit Gebärdensprache",
      "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12450.html",
      "time": "2026-12-26T19:34:35Z"
-    },
-    {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82776.html",
-     "time": "2026-12-26T19:33:13Z"
-    },
-    {
-     "title": "Selenskyj warnt vor neuen russischen Angriffen",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html",
-     "time": "2026-12-26T19:15:12Z"
     }
    ]
   },
@@ -157,6 +157,11 @@
    ],
    "items": [
     {
+     "title": "Diaz-Canel, 'aggressione Usa? Siamo pronti e non ci arrenderemo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/diaz-canel-aggressione-usa-siamo-pronti-e-non-ci-arrenderemo_fd29c1fb-1f55-49f1-9e4e-9b6ee420599d.html",
+     "time": "2026-12-27T01:56:02Z"
+    },
+    {
      "title": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html",
      "time": "2026-12-26T23:21:20Z"
@@ -200,11 +205,6 @@
      "title": "Oltre 7mila morti per l'epidemia di Ebola nella Repubblica Democratica del Congo",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/oltre-7mila-morti-per-lepidemia-di-ebola-nella-repubblica-democratica-del_9e594cf7-8b62-495e-a491-588a6b0cf0ee.html",
      "time": "2026-12-26T17:31:19Z"
-    },
-    {
-     "title": "Duplice femminicidio, 'Fatiha colpita con accanimento'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/26/duplice-femminicidio-fatiha-colpita-con-accanimento_78621afd-28e7-41f4-bcef-b8a12c9db352.html",
-     "time": "2026-12-26T16:13:35Z"
     }
    ]
   },
@@ -215,9 +215,19 @@
    "countries": [],
    "items": [
     {
-     "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T23:19:31Z"
+     "time": "2026-12-27T00:40:13Z"
+    },
+    {
+     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T00:38:41Z"
+    },
+    {
+     "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+     "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T00:03:03Z"
     },
     {
      "title": "Korean food is having a global moment - but is struggling at home",
@@ -228,11 +238,6 @@
      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-26T23:03:13Z"
-    },
-    {
-     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T21:38:10Z"
     },
     {
      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -268,11 +273,6 @@
      "title": "US storm continues to disrupt holiday travel",
      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-26T15:12:08Z"
-    },
-    {
-     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-26T13:05:14Z"
     }
    ]
   }
