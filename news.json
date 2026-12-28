@@ -1,6 +1,6 @@
 {
- "version": 317,
- "updated": "2026-12-27T21:21:37Z",
+ "version": 318,
+ "updated": "2026-12-28T01:34:48Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,14 +15,49 @@
    ],
    "items": [
     {
+     "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+     "time": "2026-12-27T23:36:34Z"
+    },
+    {
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13068.html",
+     "time": "2026-12-27T22:59:30Z"
+    },
+    {
+     "title": "Der Winter nach der Flutkatastrophe in Nepal",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1707430.html",
+     "time": "2026-12-27T22:36:30Z"
+    },
+    {
+     "title": "Erneut Ausschreitungen bei Protesten gegen Israels neue Regierung",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1707428.html",
+     "time": "2026-12-27T22:33:59Z"
+    },
+    {
+     "title": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1707426.html",
+     "time": "2026-12-27T22:29:46Z"
+    },
+    {
+     "title": "Andreas Herz, ARD Wien, zzt. Belgrad, zum Ergebnis der serbischen Präsidentschaftswahl",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1707424.html",
+     "time": "2026-12-27T22:21:27Z"
+    },
+    {
+     "title": "Präsidentschaftswahl in Serbien: Radomir Saicic gewinnt mit deutlichem Vorsprung",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1707422.html",
+     "time": "2026-12-27T22:20:33Z"
+    },
+    {
+     "title": "tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82838.html",
+     "time": "2026-12-27T21:54:08Z"
+    },
+    {
      "title": "Darts-WM: Schindler mit historischem Neundarter ins Achtelfinale",
      "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html",
      "time": "2026-12-27T21:19:25Z"
-    },
-    {
-     "title": "Saicic gewinnt laut Prognose Serbiens Präsidentenwahl",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-     "time": "2026-12-27T21:09:58Z"
     },
     {
      "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
@@ -35,44 +70,9 @@
      "time": "2026-12-27T19:35:04Z"
     },
     {
-     "title": "Nach Flutkatastrophe in Nepal warten immer noch Tausende auf Hilfe",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707400.html",
-     "time": "2026-12-27T19:32:46Z"
-    },
-    {
      "title": "Spritpreisdeckel soll am 6. Januar in Kraft treten",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707398.html",
      "time": "2026-12-27T19:30:15Z"
-    },
-    {
-     "title": "Präsidentschaftswahlen in Serbien",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707396.html",
-     "time": "2026-12-27T19:29:33Z"
-    },
-    {
-     "title": "tagesschau mit Gebärdensprache",
-     "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12458.html",
-     "time": "2026-12-27T19:27:56Z"
-    },
-    {
-     "title": "Mehr als 100 Verletzte nach gewaltsamen Protesten gegen die neue Regierung in Israel",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707394.html",
-     "time": "2026-12-27T19:27:32Z"
-    },
-    {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82838.html",
-     "time": "2026-12-27T19:26:39Z"
-    },
-    {
-     "title": "Sorge vor einem möglichen Militäreinsatz der USA in Kuba",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707392.html",
-     "time": "2026-12-27T19:25:19Z"
-    },
-    {
-     "title": "Erneut Tote bei russischen Angriffen in der Ukraine",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html",
-     "time": "2026-12-27T19:19:57Z"
     }
    ]
   },
@@ -87,7 +87,17 @@
     {
      "title": "Präsidentschaftswahl – Laut vorläufigen Daten: Saicic gewinnt Wahl in Serbien klar",
      "url": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar",
-     "time": "2026-12-27T21:09:51Z"
+     "time": "2026-12-27T22:09:59Z"
+    },
+    {
+     "title": "Höchste Pleite seit 1984 – 1:11-Klatsche: HC Davos wird von den «College Boys» vorgeführt",
+     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/hoechste-pleite-seit-1984-1-11-klatsche-hc-davos-wird-von-den-college-boys-vorgefuehrt",
+     "time": "2026-12-27T21:39:14Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – Libanesischer Präsident kritisiert jüngste israelische Angriffe",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-libanesischer-praesident-kritisiert-juengste-israelische-angriffe",
+     "time": "2026-12-27T21:33:17Z"
     },
     {
      "title": "Premier League am Sonntag – Manchester United verlässt Tabellenende – Arsenal patzt",
@@ -133,16 +143,6 @@
      "title": "Vor Auftritt von Rapper – Über 20 Tote bei Gedränge vor Konzert in Kamerun",
      "url": "https://www.srf.ch/news/international/vor-auftritt-von-rapper-ueber-20-tote-bei-gedraenge-vor-konzert-in-kamerun",
      "time": "2026-12-27T15:06:14Z"
-    },
-    {
-     "title": "Zwischen Krieg und Versöhnung – USA und Kuba: Ein Konflikt, der die Welt in Atem hält",
-     "url": "https://www.srf.ch/news/international/zwischen-krieg-und-versoehnung-usa-und-kuba-ein-konflikt-der-die-welt-in-atem-haelt",
-     "time": "2026-12-27T15:00:10Z"
-    },
-    {
-     "title": "OSZE-Führungskrise abgewendet – Ein Weihnachtsgeschenk für die Schweiz",
-     "url": "https://www.srf.ch/news/schweiz/osze-fuehrungskrise-abgewendet-ein-weihnachtsgeschenk-fuer-die-schweiz",
-     "time": "2026-12-27T14:13:25Z"
     }
    ]
   },
@@ -156,6 +156,26 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Calcio: Guinea, il ct Duarte lascia denunciando il mancato pagamento degli stipendi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/calcio-guinea-il-ct-duarte-lascia-denunciando-il-mancato-pagamento-degli-stipendi_38f47dba-a8ef-4751-ba71-8333093274c2.html",
+     "time": "2026-12-28T00:59:50Z"
+    },
+    {
+     "title": "Borsa: Tokyo, apertura in calo (-0,41%)",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-tokyo-apertura-in-calo-041_7a85dead-a7b2-4cf9-82e4-aede317ecfdc.html",
+     "time": "2026-12-28T00:37:24Z"
+    },
+    {
+     "title": "Femminicidio a Torino, il marito si consegna alla polizia",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_d6ceade5-fc8b-415d-925e-dcabffd97d45.html",
+     "time": "2026-12-27T23:23:43Z"
+    },
+    {
+     "title": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_4abe1a33-c47a-4f1e-824e-e59b9b8d25dd.html",
+     "time": "2026-12-27T21:48:28Z"
+    },
     {
      "title": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_7c11d7eb-3885-4dd2-8309-22edb05b0d55.html",
@@ -185,26 +205,6 @@
      "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_c0780a7b-39a6-4bf8-8512-8efa8a3056d2.html",
      "time": "2026-12-27T18:21:22Z"
-    },
-    {
-     "title": "Grande folla a Beirut ai funerali del comandante militare di Hezbollah Abu Issa",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/grande-folla-a-beirut-ai-funerali-del-comandante-militare-di-hezbollah-abu-issa_8e40457a-50f3-461b-a824-01e282259e1b.html",
-     "time": "2026-12-27T18:12:21Z"
-    },
-    {
-     "title": "Il Papa, adulti offrano ai giovani modelli di vita solidi e affidabili",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/il-papa-adulti-offrano-ai-giovani-modelli-di-vita-solidi-e-affidabili_11a587f3-fcd7-4e73-a5ea-4b5c08590bc8.html",
-     "time": "2026-12-27T16:24:41Z"
-    },
-    {
-     "title": "Lite tra giovani in piazza, 23enne accoltellato è gravissimo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_768bffb2-72eb-4c3a-8b1a-4357520ff6b4.html",
-     "time": "2026-12-27T12:51:20Z"
-    },
-    {
-     "title": "Voto fuorisede, in arrivo finestra per la revoca se ci sarà l'election day",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/voto-fuorisede-in-arrivo-finestra-per-la-revoca-se-ci-sara-lelection-day_b508904c-ce63-4dd0-a374-c2e4c38cd93a.html",
-     "time": "2026-12-27T12:35:29Z"
     }
    ]
   },
@@ -215,6 +215,16 @@
    "countries": [],
    "items": [
     {
+     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T22:37:54Z"
+    },
+    {
+     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T21:55:31Z"
+    },
+    {
      "title": "Serbia's student-led movement declares victory in presidential election",
      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-27T21:08:48Z"
@@ -223,11 +233,6 @@
      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-27T19:07:14Z"
-    },
-    {
-     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T18:18:37Z"
     },
     {
      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -243,11 +248,6 @@
      "title": "Historic Paris BHV department store closes after 170 years",
      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-27T16:09:39Z"
-    },
-    {
-     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T15:37:15Z"
     },
     {
      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
