@@ -1,6 +1,6 @@
 {
- "version": 318,
- "updated": "2026-12-28T01:34:48Z",
+ "version": 319,
+ "updated": "2026-12-28T08:48:15Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-     "time": "2026-12-27T23:36:34Z"
+     "title": "US-Militär hat laut Trump Ziele in Kuba angegriffen",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
+     "time": "2026-12-28T08:21:23Z"
     },
     {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13068.html",
-     "time": "2026-12-27T22:59:30Z"
+     "title": "Rupert Wiederwald, WDR, zum Hauseinsturz in Leverkusen",
+     "url": "https://www.tagesschau.de/video/video-1707518.html",
+     "time": "2026-12-28T08:17:16Z"
     },
     {
-     "title": "Der Winter nach der Flutkatastrophe in Nepal",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1707430.html",
-     "time": "2026-12-27T22:36:30Z"
+     "title": "Marie-Kristin Boese, ARD Mexiko-Stadt, zum US-Angriff auf Kuba",
+     "url": "https://www.tagesschau.de/video/video-1707514.html",
+     "time": "2026-12-28T08:10:58Z"
     },
     {
-     "title": "Erneut Ausschreitungen bei Protesten gegen Israels neue Regierung",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1707428.html",
-     "time": "2026-12-27T22:33:59Z"
+     "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
+     "time": "2026-12-28T07:54:52Z"
     },
     {
-     "title": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1707426.html",
-     "time": "2026-12-27T22:29:46Z"
+     "title": "IW-Verbandsumfrage: Mehr Produktion erwartet - mit weniger Jobs",
+     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
+     "time": "2026-12-28T07:26:13Z"
     },
     {
-     "title": "Andreas Herz, ARD Wien, zzt. Belgrad, zum Ergebnis der serbischen Präsidentschaftswahl",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1707424.html",
-     "time": "2026-12-27T22:21:27Z"
+     "title": "Wintermorgen in Indien, Gangesgavial am Narayani-Fluss, Times Square Ball",
+     "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10654.html",
+     "time": "2026-12-28T07:20:39Z"
     },
     {
-     "title": "Präsidentschaftswahl in Serbien: Radomir Saicic gewinnt mit deutlichem Vorsprung",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1707422.html",
-     "time": "2026-12-27T22:20:33Z"
+     "title": "Deutsche Wirtschaftsverbände blicken gemischt auf 2027",
+     "url": "https://www.tagesschau.de/video/video-1707494.html",
+     "time": "2026-12-28T07:20:05Z"
     },
     {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82838.html",
-     "time": "2026-12-27T21:54:08Z"
+     "title": "Krankenkassen warnen: Klinikreform droht an Ausnahmen der Länder zu scheitern",
+     "url": "https://www.tagesschau.de/video/video-1707498.html",
+     "time": "2026-12-28T07:15:00Z"
     },
     {
-     "title": "Darts-WM: Schindler mit historischem Neundarter ins Achtelfinale",
-     "url": "https://www.sportschau.de/darts/historischer-neundarter-schindler-laesst-ally-pally-beben,darts-wm-dritte-runde-schindler-ratajski-100.html",
-     "time": "2026-12-27T21:19:25Z"
+     "title": "Krankenhausreform aus Sicht der Kassen wirkungslos",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
+     "time": "2026-12-28T07:04:18Z"
     },
     {
-     "title": "FAQ: Kommt es zu einer Eskalation zwischen den USA und Kuba?",
-     "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html",
-     "time": "2026-12-27T20:12:12Z"
+     "title": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
+     "time": "2026-12-28T06:46:58Z"
     },
     {
-     "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707402.html",
-     "time": "2026-12-27T19:35:04Z"
+     "title": "Marktbericht: Gewinne mit angezogener Handbremse",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
+     "time": "2026-12-28T06:22:25Z"
     },
     {
-     "title": "Spritpreisdeckel soll am 6. Januar in Kraft treten",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707398.html",
-     "time": "2026-12-27T19:30:15Z"
+     "title": "Fake Science - Wie gefälschte Forschung in KI-Chatbots landet",
+     "url": "https://www.tagesschau.de/investigativ/ndr/fake-science-ki-chatbots-100.html",
+     "time": "2026-12-28T06:01:58Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Präsidentschaftswahl – Laut vorläufigen Daten: Saicic gewinnt Wahl in Serbien klar",
-     "url": "https://www.srf.ch/news/international/praesidentschaftswahl-laut-vorlaeufigen-daten-saicic-gewinnt-wahl-in-serbien-klar",
-     "time": "2026-12-27T22:09:59Z"
+     "title": "Nordrhein-Westfalen – Wohnhaus stürzt in Leverkusen ein – eine tote Person geborgen",
+     "url": "https://www.srf.ch/news/international/nordrhein-westfalen-wohnhaus-stuerzt-in-leverkusen-ein-eine-tote-person-geborgen",
+     "time": "2026-12-28T08:36:45Z"
     },
     {
-     "title": "Höchste Pleite seit 1984 – 1:11-Klatsche: HC Davos wird von den «College Boys» vorgeführt",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/hoechste-pleite-seit-1984-1-11-klatsche-hc-davos-wird-von-den-college-boys-vorgefuehrt",
-     "time": "2026-12-27T21:39:14Z"
+     "title": "Internationale Fussball-News – Australiens WM-Trainer Popovic tritt zurück",
+     "url": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-australiens-wm-trainer-popovic-tritt-zurueck",
+     "time": "2026-12-28T08:33:32Z"
     },
     {
-     "title": "Krieg im Nahen Osten – Libanesischer Präsident kritisiert jüngste israelische Angriffe",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-libanesischer-praesident-kritisiert-juengste-israelische-angriffe",
-     "time": "2026-12-27T21:33:17Z"
+     "title": "4 Tipps für den Schmaus zuhaus – Last-Minute-Tipps für das Weihnachtsessen im kleinen Kreis",
+     "url": "https://www.srf.ch/radio-srf-1/4-tipps-fuer-den-schmaus-zuhaus-last-minute-tipps-fuer-das-weihnachtsessen-im-kleinen-kreis",
+     "time": "2026-12-28T08:33:11Z"
     },
     {
-     "title": "Premier League am Sonntag – Manchester United verlässt Tabellenende – Arsenal patzt",
-     "url": "https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-am-sonntag-manchester-united-verlaesst-tabellenende-arsenal-patzt",
-     "time": "2026-12-27T20:54:11Z"
+     "title": "Zwischen den Feiertagen – Leichte Küche zwischen Weihnachtsschmaus und Silvestermenü",
+     "url": "https://www.srf.ch/radio-srf-1/zwischen-den-feiertagen-leichte-kueche-zwischen-weihnachtsschmaus-und-silvestermenue",
+     "time": "2026-12-28T08:26:16Z"
     },
     {
-     "title": "Kuba-Konflikt – US-Abgeordnete warnen Trump vor Militärschlag gegen Kuba",
-     "url": "https://www.srf.ch/news/international/kuba-konflikt-us-abgeordnete-warnen-trump-vor-militaerschlag-gegen-kuba",
-     "time": "2026-12-27T20:38:41Z"
+     "title": "Fragen aus der Konsumwelt – Mit diesem Alltagswissen glänzen Sie an jeder Silvesterparty",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/fragen-aus-der-konsumwelt-mit-diesem-alltagswissen-glaenzen-sie-an-jeder-silvesterparty",
+     "time": "2026-12-28T07:29:10Z"
     },
     {
-     "title": "Verkehrsunfälle Schweiz – Genf verzeichnet schweizweit die meisten schweren Alkoholunfälle",
-     "url": "https://www.srf.ch/news/schweiz/verkehrsunfaelle-schweiz-genf-verzeichnet-schweizweit-die-meisten-schweren-alkoholunfaelle",
-     "time": "2026-12-27T18:15:08Z"
+     "title": "Konflikt zwischen USA und Kuba – US-Militär greift Ziele in Kuba an",
+     "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-us-militaer-greift-ziele-in-kuba-an",
+     "time": "2026-12-28T07:23:57Z"
     },
     {
-     "title": "Wetter in der Altjahrswoche – Perfektes Bergwetter am Dienstag – turbulenter Silvester",
-     "url": "https://www.srf.ch/meteo/meteo-stories/wetter-in-der-altjahrswoche-perfektes-bergwetter-am-dienstag-turbulenter-silvester",
-     "time": "2026-12-27T17:55:47Z"
+     "title": "1:4 gegen Boston – Niederlagenserie der Devils geht weiter – 9. Goal für Suter",
+     "url": "https://www.srf.ch/sport/eishockey/nhl/1-4-gegen-boston-niederlagenserie-der-devils-geht-weiter-9-goal-fuer-suter",
+     "time": "2026-12-28T06:52:31Z"
     },
     {
-     "title": "Krieg in der Ukraine – Eindringen von Kampfdrohnen: Moldau protestiert gegen Russland",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-eindringen-von-kampfdrohnen-moldau-protestiert-gegen-russland",
-     "time": "2026-12-27T17:33:57Z"
+     "title": "U20-Nati besiegt Norwegen – Bissig erlöst die Schweiz in der Verlängerung",
+     "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/u20-nati-besiegt-norwegen-bissig-erloest-die-schweiz-in-der-verlaengerung",
+     "time": "2026-12-28T06:33:06Z"
     },
     {
-     "title": "Spengler Cup: Gruppe Torriani – Rückkehr nach Mass: Tampere schlägt Mannheim",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-torriani-rueckkehr-nach-mass-tampere-schlaegt-mannheim",
-     "time": "2026-12-27T16:43:27Z"
+     "title": "Präsidentenwahl in Serbien – Der neue Präsident ist alles andere als ein Proeuropäer",
+     "url": "https://www.srf.ch/news/international/praesidentenwahl-in-serbien-der-neue-praesident-ist-alles-andere-als-ein-proeuropaeer",
+     "time": "2026-12-28T05:41:20Z"
     },
     {
-     "title": "Wasserknappheit – Wengen muss vor Lauberhornrennen Wasser sparen",
-     "url": "https://www.srf.ch/news/schweiz/wasserknappheit-wengen-muss-vor-lauberhornrennen-wasser-sparen",
-     "time": "2026-12-27T15:52:13Z"
+     "title": "WWF-Jahresbilanz – Diese Tiere sind die Gewinner und Verlierer 2026",
+     "url": "https://www.srf.ch/news/schweiz/wwf-jahresbilanz-diese-tiere-sind-die-gewinner-und-verlierer-2026",
+     "time": "2026-12-28T05:04:43Z"
     },
     {
-     "title": "Ski-Stars, Papst und Heidi – Diese Schweizer Grossereignisse stehen 2027 an",
-     "url": "https://www.srf.ch/news/schweiz/ski-stars-papst-und-heidi-diese-schweizer-grossereignisse-stehen-2027-an",
-     "time": "2026-12-27T15:30:44Z"
+     "title": "Teures Fischfutter – Darum werden Lachse neu mit Geflügel gefüttert",
+     "url": "https://www.srf.ch/news/wirtschaft/teures-fischfutter-darum-werden-lachse-neu-mit-gefluegel-gefuettert",
+     "time": "2026-12-28T04:58:03Z"
     },
     {
-     "title": "Vor Auftritt von Rapper – Über 20 Tote bei Gedränge vor Konzert in Kamerun",
-     "url": "https://www.srf.ch/news/international/vor-auftritt-von-rapper-ueber-20-tote-bei-gedraenge-vor-konzert-in-kamerun",
-     "time": "2026-12-27T15:06:14Z"
+     "title": "Krieg im Nahen Osten – Erneut Hisbollah-Proteste im Libanon",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-erneut-hisbollah-proteste-im-libanon-1",
+     "time": "2026-12-28T04:57:32Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Calcio: Guinea, il ct Duarte lascia denunciando il mancato pagamento degli stipendi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/calcio-guinea-il-ct-duarte-lascia-denunciando-il-mancato-pagamento-degli-stipendi_38f47dba-a8ef-4751-ba71-8333093274c2.html",
-     "time": "2026-12-28T00:59:50Z"
+     "title": "Trump conferma, 'non previsti ulteriori attacchi a Cuba'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/trump-conferma-non-previsti-ulteriori-attacchi-a-cuba_5320c78e-acfe-4870-8d53-880ebb64e256.html",
+     "time": "2026-12-28T08:46:52Z"
     },
     {
-     "title": "Borsa: Tokyo, apertura in calo (-0,41%)",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-tokyo-apertura-in-calo-041_7a85dead-a7b2-4cf9-82e4-aede317ecfdc.html",
-     "time": "2026-12-28T00:37:24Z"
+     "title": "Petrolio in rialzo e scatto del gas dopo l'attacco Usa a Cuba",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/petrolio-in-rialzo-e-scatto-del-gas-dopo-lattacco-usa-a-cuba_d48518e0-71d7-498d-9dce-df73945ce6ec.html",
+     "time": "2026-12-28T08:45:18Z"
     },
     {
-     "title": "Femminicidio a Torino, il marito si consegna alla polizia",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_d6ceade5-fc8b-415d-925e-dcabffd97d45.html",
-     "time": "2026-12-27T23:23:43Z"
+     "title": "Borsa: Milano si orienta al rialzo (+0,25%), bene Stellantis, giù Nexi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-milano-si-orienta-al-rialzo-025-bene-stellantis-giu-nexi_e1530bf6-fffe-4ff4-8c3d-5178d9c79632.html",
+     "time": "2026-12-28T08:18:26Z"
     },
     {
-     "title": "Trump, 'non firmo la stretta sui controlli ai chip, danneggia i rapporti con la Cina'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-non-firmo-la-stretta-sui-controlli-ai-chip-danneggia-i-rapporti-con_4abe1a33-c47a-4f1e-824e-e59b9b8d25dd.html",
-     "time": "2026-12-27T21:48:28Z"
+     "title": "Borsa: Europa contrastata in apertura, Parigi -0,11%, Francoforte +0,14%",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-europa-contrastata-in-apertura-parigi-011-francoforte-014_cb304419-2b9c-444b-82c7-e6b40dc40e99.html",
+     "time": "2026-12-28T08:15:39Z"
     },
     {
-     "title": "Trump, 'Cuba sta costruendo droni e missili, non sono contento'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/trump-cuba-sta-costruendo-droni-e-missili-non-sono-contento_7c11d7eb-3885-4dd2-8309-22edb05b0d55.html",
-     "time": "2026-12-27T20:51:17Z"
+     "title": "Borsa: Milano apre poco mossa, +0,03%",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-milano-apre-poco-mossa-003_cda5c146-e036-478d-8c63-b25275af1d03.html",
+     "time": "2026-12-28T08:06:01Z"
     },
     {
-     "title": "Saičić eletto presidente della Serbia con l'83,7% dei voti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/saicic-eletto-presidente-della-serbia-con-l837-dei-voti_9c035802-97dc-4345-9000-0d620356774c.html",
-     "time": "2026-12-27T20:10:20Z"
+     "title": "Borsa: Asia debole, future contrastati dopo l'attacco Usa a Cuba",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/borsa-asia-debole-future-contrastati-dopo-lattacco-usa-a-cuba_bbbc4cac-46ab-4cd1-bcca-4153b3e816be.html",
+     "time": "2026-12-28T08:04:16Z"
     },
     {
-     "title": "Nella metro di New York 11 persone uccise nel 2026, polemiche su Mamdani",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/nella-metro-di-new-york-11-persone-uccise-nel-2026-polemiche-su-mamdani_b10f4381-e22f-4d65-be83-426e1d8ffbec.html",
-     "time": "2026-12-27T19:59:34Z"
+     "title": "Il gas gira al rialzo a 64,75 euro dopo l'attacco Usa a Cuba",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-gas-gira-al-rialzo-a-6475-euro-dopo-lattacco-usa-a-cuba_cfd1271b-20a8-4c55-b974-cdbe107a0a16.html",
+     "time": "2026-12-28T07:48:14Z"
     },
     {
-     "title": "Chiusi i seggi per le presidenziali in Serbia, affluenza solo al 31,8% alle 19",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/chiusi-i-seggi-per-le-presidenziali-in-serbia-affluenza-solo-al-318-alle-19_ae1769fd-c42c-41a1-af90-a4631274c877.html",
-     "time": "2026-12-27T19:16:52Z"
+     "title": "Lo spread tra Btp e Bund tedeschi scende a 105,6 punti in apertura",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/lo-spread-tra-btp-e-bund-tedeschi-scende-a-1056-punti-in-apertura_91f6ba08-3196-4b49-a2e6-33543b461a03.html",
+     "time": "2026-12-28T07:41:53Z"
     },
     {
-     "title": "'Casa Bianca, con stretta a export chip inevitabile un attacco della Cina a Taiwan'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/casa-bianca-con-stretta-a-export-chip-inevitabile-un-attacco-della-cina_f175daef-2d98-4ca0-b17c-de089383afd9.html",
-     "time": "2026-12-27T18:48:28Z"
+     "title": "Trump, lanciato attacco di precisione contro Cuba",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/trump-lanciato-attacco-di-precisione-contro-cuba_9b9f10f3-6c2a-44bd-a4dc-834266afb2d9.html",
+     "time": "2026-12-28T07:40:36Z"
     },
     {
-     "title": "'Vance e Bessent all'Iran, trattative dirette per evitare una escalation'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/vance-e-bessent-alliran-trattative-dirette-per-evitare-una-escalation_c0780a7b-39a6-4bf8-8512-8efa8a3056d2.html",
-     "time": "2026-12-27T18:21:22Z"
+     "title": "Il gas si mantiene sotto i 64 euro sulla piazza Ttf di Amsterdam",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-gas-si-mantiene-sotto-i-64-euro-sulla-piazza-ttf-di-amsterdam_a8b6dcd1-2579-4f4b-8c2f-3ae7a34a5813.html",
+     "time": "2026-12-28T07:08:29Z"
     }
    ]
   },
@@ -215,19 +215,39 @@
    "countries": [],
    "items": [
     {
-     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T22:37:54Z"
+     "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-28T08:29:23Z"
     },
     {
-     "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T21:55:31Z"
+     "title": "Japan executes man who stabbed 19 people in a care home",
+     "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-28T07:15:27Z"
+    },
+    {
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-28T03:37:58Z"
     },
     {
      "title": "Serbia's student-led movement declares victory in presidential election",
      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T21:08:48Z"
+     "time": "2026-12-28T03:10:33Z"
+    },
+    {
+     "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-28T01:13:42Z"
+    },
+    {
+     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T23:05:52Z"
+    },
+    {
+     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+     "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-27T22:37:54Z"
     },
     {
      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -253,26 +273,6 @@
      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-27T13:34:38Z"
-    },
-    {
-     "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-     "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T12:01:12Z"
-    },
-    {
-     "title": "Beirut flights to resume after street protests stopped air travel",
-     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T09:18:03Z"
-    },
-    {
-     "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T09:13:58Z"
-    },
-    {
-     "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T08:33:11Z"
     }
    ]
   }
