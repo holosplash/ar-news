@@ -1,6 +1,6 @@
 {
- "version": 320,
- "updated": "2026-12-28T19:56:50Z",
+ "version": 321,
+ "updated": "2026-12-29T02:53:09Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,6 +15,31 @@
    ],
    "items": [
     {
+     "title": "Kein leichtes Jahr für die britische Königsfamilie",
+     "url": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
+     "time": "2026-12-29T01:52:48Z"
+    },
+    {
+     "title": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
+     "time": "2026-12-29T01:33:06Z"
+    },
+    {
+     "title": "tagesthemen",
+     "url": "https://www.tagesschau.de/tagesthemen/tt-13070.html",
+     "time": "2026-12-28T23:58:54Z"
+    },
+    {
+     "title": "Reaktionen in den USA nach Angriff auf Kuba",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1708000.html",
+     "time": "2026-12-28T23:56:15Z"
+    },
+    {
+     "title": "US-Angriff auf Kuba: Zerstörung von kubanischen Drohnen als Ziel",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1707976.html",
+     "time": "2026-12-28T23:06:01Z"
+    },
+    {
      "title": "tagesschau mit Gebärdensprache",
      "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12460.html",
      "time": "2026-12-28T19:32:36Z"
@@ -23,21 +48,6 @@
      "title": "tagesschau",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82866.html",
      "time": "2026-12-28T19:30:16Z"
-    },
-    {
-     "title": "Hauseinsturz in Leverkusen: Einsatzkräfte suchen nach Überlebenden",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707936.html",
-     "time": "2026-12-28T19:18:45Z"
-    },
-    {
-     "title": "Unternehmen blicken überwiegend positiv auf 2027",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707938.html",
-     "time": "2026-12-28T19:18:43Z"
-    },
-    {
-     "title": "US-Präsident Trump wertet Angriffe auf Kuba als Erfolg und warnt vor Vergeltungsschlägen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707928.html",
-     "time": "2026-12-28T19:11:51Z"
     },
     {
      "title": "Reaktionen in Kuba nach US-Angriff auf Ziele in Havanna",
@@ -63,16 +73,6 @@
      "title": "Kommission soll sich mit Krawallen in Israel befassen",
      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
      "time": "2026-12-28T17:22:16Z"
-    },
-    {
-     "title": "tagesschau in Einfacher Sprache",
-     "url": "https://www.tagesschau.de/tagesschau_in_einfacher_sprache/tse-1620.html",
-     "time": "2026-12-28T17:20:27Z"
-    },
-    {
-     "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
-     "time": "2026-12-28T17:15:45Z"
     }
    ]
   },
@@ -85,14 +85,29 @@
    ],
    "items": [
     {
+     "title": "Konflikt zwischen USA und Kuba – US-Aussenminister Rubio soll zu Kuba aussagen",
+     "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-us-aussenminister-rubio-soll-zu-kuba-aussagen",
+     "time": "2026-12-29T02:15:20Z"
+    },
+    {
+     "title": "Spengler Cup: Gruppe Cattini – Davos zeigt sich verbessert, verliert aber erneut",
+     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-cattini-davos-zeigt-sich-verbessert-verliert-aber-erneut",
+     "time": "2026-12-28T21:43:08Z"
+    },
+    {
+     "title": "Spengler Cup: Gruppe Torriani – Die Tigers stehen dank Sieg gegen Ilves im Halbfinal",
+     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-torriani-die-tigers-stehen-dank-sieg-gegen-ilves-im-halbfinal",
+     "time": "2026-12-28T21:32:01Z"
+    },
+    {
+     "title": "Internationale Reaktionen – So reagiert die Welt auf den US-Angriff auf Kuba",
+     "url": "https://www.srf.ch/news/international/internationale-reaktionen-so-reagiert-die-welt-auf-den-us-angriff-auf-kuba",
+     "time": "2026-12-28T21:11:42Z"
+    },
+    {
      "title": "In den Top 100 – Schweizer Käse schneidet im Beliebtheits-Ranking schlecht ab",
      "url": "https://www.srf.ch/news/dialog/in-den-top-100-schweizer-kaese-schneidet-im-beliebtheits-ranking-schlecht-ab",
      "time": "2026-12-28T19:47:41Z"
-    },
-    {
-     "title": "Konflikt zwischen USA und Kuba – Kuba bezeichnet US-Begründung für Angriff als Lüge",
-     "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-kuba-bezeichnet-us-begruendung-fuer-angriff-als-luege",
-     "time": "2026-12-28T19:11:55Z"
     },
     {
      "title": "Auftakt Vierschanzentournee – Schweizer Duell in Oberstdorf",
@@ -128,21 +143,6 @@
      "title": "Regenbilanz – Regendefizit vom Tisch?",
      "url": "https://www.srf.ch/meteo/meteo-stories/regenbilanz-regendefizit-vom-tisch",
      "time": "2026-12-28T17:10:29Z"
-    },
-    {
-     "title": "Masernausbruch in Basel – BAG: Wenige Masernfälle führen zu erheblichem Aufwand",
-     "url": "https://www.srf.ch/news/schweiz/masernausbruch-in-basel-bag-wenige-masernfaelle-fuehren-zu-erheblichem-aufwand",
-     "time": "2026-12-28T16:51:01Z"
-    },
-    {
-     "title": "Spengler Cup: Gruppe Torriani – Die Tigers stehen dank Sieg gegen Ilves im Halbfinal",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-torriani-die-tigers-stehen-dank-sieg-gegen-ilves-im-halbfinal",
-     "time": "2026-12-28T16:42:12Z"
-    },
-    {
-     "title": "Saunakultur – Nackt oder bedeckt? Der Sauna-Röstigraben in der Schweiz",
-     "url": "https://www.srf.ch/news/dialog/saunakultur-nackt-oder-bedeckt-der-sauna-roestigraben-in-der-schweiz",
-     "time": "2026-12-28T16:34:41Z"
     }
    ]
   },
@@ -156,6 +156,26 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Sheinbaum esclude segnali di un intervento Usa in Messico",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/sheinbaum-esclude-segnali-di-un-intervento-usa-in-messico_30d6b115-8f53-4e29-9a3e-cc3ff15fdb0d.html",
+     "time": "2026-12-29T00:54:46Z"
+    },
+    {
+     "title": "Borsa: Tokyo, apertura in rialzo (+0,77%)",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-tokyo-apertura-in-rialzo-077_6a4d389c-00bc-4aef-85ea-aa1812c49f3a.html",
+     "time": "2026-12-29T00:33:15Z"
+    },
+    {
+     "title": "Il governo pone la fiducia in Aula al Senato sulla manovra, domani l'ok finale",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_0c92149a-ea86-49b2-a76f-99fdaefda610.html",
+     "time": "2026-12-28T20:45:18Z"
+    },
+    {
+     "title": "Riunione di emergenza del consiglio Sicurezza Onu su Cuba domani",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/riunione-di-emergenza-del-consiglio-sicurezza-onu-su-cuba-domani_6f97a98e-5c9c-4eea-b66f-93614a35d4ad.html",
+     "time": "2026-12-28T20:34:12Z"
+    },
     {
      "title": "Díaz-Canel, 'non attaccheremo mai gli Usa ma non rinunciamo a diritto a difenderci'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/diaz-canel-non-attaccheremo-mai-gli-usa-ma-non-rinunciamo-a-diritto_22c26eb5-c922-4d98-96a3-357ae6bf9e8d.html",
@@ -185,26 +205,6 @@
      "title": "Vescovi Cuba, 'la priorità è il benessere del popolo'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/vescovi-cuba-la-priorita-e-il-benessere-del-popolo_ed637928-0b98-4817-8b06-0f61d1840763.html",
      "time": "2026-12-28T17:40:28Z"
-    },
-    {
-     "title": "Mosca, Russia e Cina chiedono riunione Consiglio Sicurezza Onu su attacco Usa a Cuba",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/mosca-russia-e-cina-chiedono-riunione-consiglio-sicurezza-onu-su-attacco-usa_5c9bd7bd-4916-4249-a09d-e107e4a10736.html",
-     "time": "2026-12-28T17:39:08Z"
-    },
-    {
-     "title": "Putin smentisce drone russo in Polonia, 'Stubb lo comunichi a Varsavia'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/putin-smentisce-drone-russo-in-polonia-stubb-lo-comunichi-a-varsavia_882523fc-7709-4ae6-9d19-5f4e43e45609.html",
-     "time": "2026-12-28T17:26:24Z"
-    },
-    {
-     "title": "Lo spread tra Btp e Bund chiude stabile a 105,8 punti base",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/lo-spread-tra-btp-e-bund-chiude-stabile-a-1058-punti-base_66499e7e-059d-49cc-ad7d-225b085c152f.html",
-     "time": "2026-12-28T17:09:52Z"
-    },
-    {
-     "title": "Vescovi Usa, esortiamo Trump e i leader cubani al dialogo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/vescovi-usa-esortiamo-trump-e-i-leader-cubani-al-dialogo_df9ff547-9237-44c3-a41e-4ec291e3d2a8.html",
-     "time": "2026-12-28T16:58:03Z"
     }
    ]
   },
@@ -215,9 +215,19 @@
    "countries": [],
    "items": [
     {
+     "title": "How Canada is turning its cultural hits into a soft power play",
+     "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T00:08:40Z"
+    },
+    {
+     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-29T00:02:30Z"
+    },
+    {
      "title": "Why has the US struck Cuba and what do we know so far?",
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-28T16:36:02Z"
+     "time": "2026-12-28T20:28:25Z"
     },
     {
      "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
@@ -235,11 +245,6 @@
      "time": "2026-12-28T12:07:00Z"
     },
     {
-     "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-28T10:58:53Z"
-    },
-    {
      "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
      "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-28T09:35:35Z"
@@ -250,7 +255,7 @@
      "time": "2026-12-28T08:29:23Z"
     },
     {
-     "title": "Japan executes man who stabbed 19 people in a care home",
+     "title": "Japan executes man who stabbed 19 people to death in a care home",
      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-28T07:15:27Z"
     },
@@ -268,11 +273,6 @@
      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-28T01:13:42Z"
-    },
-    {
-     "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-27T23:05:52Z"
     }
    ]
   }
