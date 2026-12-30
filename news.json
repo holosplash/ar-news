@@ -1,6 +1,6 @@
 {
- "version": 324,
- "updated": "2026-12-30T00:22:27Z",
+ "version": 325,
+ "updated": "2026-12-30T07:07:02Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
+     "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+     "time": "2026-12-30T06:34:34Z"
+    },
+    {
+     "title": "Neue Angebote und Änderungen in Apotheken ab 2027",
+     "url": "https://www.tagesschau.de/video/video-1708546.html",
+     "time": "2026-12-30T06:27:43Z"
+    },
+    {
+     "title": "So könnte ein Silvester ohne Böller aussehen",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-alternativen-100.html",
+     "time": "2026-12-30T05:43:04Z"
+    },
+    {
+     "title": "Zahl der Todesopfer nach Einsturz eines Hauses in Leverkusen steigt",
+     "url": "https://www.tagesschau.de/video/video-1708518.html",
+     "time": "2026-12-30T05:15:11Z"
+    },
+    {
+     "title": "UN Sicherheitsrat kritisiert Angriff der USA auf Kuba",
+     "url": "https://www.tagesschau.de/video/video-1708514.html",
+     "time": "2026-12-30T04:57:46Z"
+    },
+    {
+     "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+     "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+     "time": "2026-12-30T04:10:26Z"
+    },
+    {
+     "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+     "time": "2026-12-30T03:59:08Z"
+    },
+    {
+     "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+     "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+     "time": "2026-12-30T02:49:12Z"
+    },
+    {
+     "title": "Warum Rubio in der Kuba-Krise viel zu verlieren hat",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+     "time": "2026-12-30T00:39:41Z"
+    },
+    {
      "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
      "url": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
      "time": "2026-12-29T23:05:20Z"
     },
     {
-     "title": "Markt der langen Gesichter: Wenn ungeliebte Weihnachtsgeschenke unter den Hammer kommen",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1708490.html",
-     "time": "2026-12-29T22:58:38Z"
+     "title": "Druck wächst auf US-Präsident Trump nach Angriff auf Kuba",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1708486.html",
+     "time": "2026-12-29T22:55:40Z"
     },
     {
-     "title": "tagesthemen",
-     "url": "https://www.tagesschau.de/tagesthemen/tt-13076.html",
-     "time": "2026-12-29T22:28:44Z"
-    },
-    {
-     "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
-     "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
-     "time": "2026-12-29T20:35:10Z"
-    },
-    {
-     "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
-     "time": "2026-12-29T20:24:21Z"
-    },
-    {
-     "title": "Diskussion um ein mögliches Böllerverbot: Der Andrang in den Geschäften ist groß",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708436.html",
-     "time": "2026-12-29T19:46:48Z"
-    },
-    {
-     "title": "\"Es könnte sich um eine Beziehungstat gehandelt haben\", Rupert Wiederwald, WDR, zu den Ermittlungen in Leverkusen",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708434.html",
-     "time": "2026-12-29T19:44:05Z"
-    },
-    {
-     "title": "Nach Einsturz eines Wohnhauses in Leverkusen ermittelt die Polizei gegen einen Hausbewohner",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708432.html",
-     "time": "2026-12-29T19:41:56Z"
-    },
-    {
-     "title": "Derzeitige Lage in Kuba nach US-Angriff",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708428.html",
-     "time": "2026-12-29T19:39:14Z"
-    },
-    {
-     "title": "Proteste in den USA gegen US-Angriff auf Havanna und gegen US-Präsident Trump",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708426.html",
-     "time": "2026-12-29T19:36:46Z"
-    },
-    {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82918.html",
-     "time": "2026-12-29T19:18:08Z"
-    },
-    {
-     "title": "Vierschanzentournee: Lindvik siegt, DSV-Adler ganz schwach",
-     "url": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html",
-     "time": "2026-12-29T18:42:05Z"
+     "title": "Böllerverbot und Grenzkontrollen: Wie die Niederlande gegen Einsatz und Einfuhr von Silvester-Feuerwerk vorgeht",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1708484.html",
+     "time": "2026-12-29T22:54:38Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Im Halbfinal warten die Tigers – «College Boys» fegen auch Adler vom Eis – und sorgen sich um Hage",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/im-halbfinal-warten-die-tigers-college-boys-fegen-auch-adler-vom-eis-und-sorgen-sich-um-hage",
-     "time": "2026-12-29T21:54:07Z"
-    },
-    {
-     "title": "Spengler Cup: Pre-Halbfinals – Vom 3:1 zum 3:4: Davos am Heim-Turnier gescheitert",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-pre-halbfinals-vom-3-1-zum-3-4-davos-am-heim-turnier-gescheitert",
-     "time": "2026-12-29T21:52:09Z"
-    },
-    {
-     "title": "1:4-Niederlage im 3. WM-Spiel – U20-Nati gegen Tschechien ohne Exploit",
-     "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/1-4-niederlage-im-3-wm-spiel-u20-nati-gegen-tschechien-ohne-exploit",
-     "time": "2026-12-29T20:32:03Z"
-    },
-    {
-     "title": "Konflikt zwischen USA und Kuba – Hunderte demonstrieren in Lausanne und Bern gegen US-Angriff",
-     "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-hunderte-demonstrieren-in-lausanne-und-bern-gegen-us-angriff",
-     "time": "2026-12-29T20:12:57Z"
-    },
-    {
-     "title": "Börsenranking 2026 – Die Schweiz ist mit 3 Konzernen in den Top 100 vertreten",
-     "url": "https://www.srf.ch/news/wirtschaft/boersenranking-2026-die-schweiz-ist-mit-3-konzernen-in-den-top-100-vertreten",
-     "time": "2026-12-29T20:05:32Z"
-    },
-    {
      "title": "– Stürmischer Start ins neue Jahr",
      "url": "https://www.srf.ch/meteo/meteo-stories/weatherwatch-stuermischer-start-ins-neue-jahr",
-     "time": "2026-12-29T19:29:28Z"
+     "time": "2026-12-30T06:58:59Z"
     },
     {
-     "title": "Rückblick auf 2026 – Die SVP ist die grosse Gewinnerin bei den kantonalen Wahlen",
-     "url": "https://www.srf.ch/news/schweiz/rueckblick-auf-2026-die-svp-ist-die-grosse-gewinnerin-bei-den-kantonalen-wahlen",
-     "time": "2026-12-29T19:12:27Z"
+     "title": "Nordrhein-Westfalen – Nach Hauseinsturz in Leverkusen: Achtes Todesopfer geborgen",
+     "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen",
+     "time": "2026-12-30T06:46:32Z"
     },
     {
-     "title": "Dramatische Gesundheitskrise – In Kuba muss man sogar Glühbirnen ins Spital bringen",
-     "url": "https://www.srf.ch/news/international/dramatische-gesundheitskrise-in-kuba-muss-man-sogar-gluehbirnen-ins-spital-bringen",
-     "time": "2026-12-29T19:08:26Z"
+     "title": "Wegen Verschuldung unter Druck – SVP-Nationalrat Alois Huber tritt aus Bauernverband zurück",
+     "url": "https://www.srf.ch/news/schweiz/wegen-verschuldung-unter-druck-svp-nationalrat-alois-huber-tritt-aus-bauernverband-zurueck",
+     "time": "2026-12-30T06:29:29Z"
     },
     {
-     "title": "Start der Vierschanzentournee – Deschwanden jubelt in Oberstdorf über Rang 4 – Lindvik gewinnt",
-     "url": "https://www.srf.ch/sport/mehr-sport/skispringen/start-der-vierschanzentournee-deschwanden-jubelt-in-oberstdorf-ueber-rang-4-lindvik-gewinnt",
-     "time": "2026-12-29T18:25:32Z"
+     "title": "Entwaldungsverordnung der EU – Neue EU-Regeln wirbeln den europäischen Kaffeemarkt durcheinander",
+     "url": "https://www.srf.ch/news/international/entwaldungsverordnung-der-eu-neue-eu-regeln-wirbeln-den-europaeischen-kaffeemarkt-durcheinander",
+     "time": "2026-12-30T06:09:54Z"
     },
     {
-     "title": "Russische Rakete über Finnland – Warum sich Putin bei Finnland entschuldigt – und zugleich droht",
-     "url": "https://www.srf.ch/news/international/russische-rakete-ueber-finnland-warum-sich-putin-bei-finnland-entschuldigt-und-zugleich-droht",
-     "time": "2026-12-29T18:09:26Z"
+     "title": "«Sonic Seasoning» – Klänge auf dem Teller: Das Ohr isst mit",
+     "url": "https://www.srf.ch/kultur/musik/sonic-seasoning-klaenge-auf-dem-teller-das-ohr-isst-mit",
+     "time": "2026-12-30T05:55:45Z"
     },
     {
-     "title": "Flutkatastrophe in Nepal – Die Flut ist vorbei, die Angst bleibt: Nepal, vier Monate danach",
-     "url": "https://www.srf.ch/news/international/flutkatastrophe-in-nepal-die-flut-ist-vorbei-die-angst-bleibt-nepal-vier-monate-danach",
-     "time": "2026-12-29T18:00:10Z"
+     "title": "Krieg in der Ukraine – Kurz vor Waffenruhe: Russische Angriffe auf Kiew und Umland",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-kurz-vor-waffenruhe-russische-angriffe-auf-kiew-und-umland",
+     "time": "2026-12-30T05:09:20Z"
     },
     {
-     "title": "Drohung per Telefon – Eisfeld in Lachen SZ nach Bombendrohung vorübergehend gesperrt",
-     "url": "https://www.srf.ch/news/schweiz/drohung-per-telefon-eisfeld-in-lachen-sz-nach-bombendrohung-voruebergehend-gesperrt",
-     "time": "2026-12-29T17:40:21Z"
+     "title": "US-Angriff auf Kuba – Sicherheitsexperte: «Es gibt zwei Zukunftsszenarien»",
+     "url": "https://www.srf.ch/news/international/us-angriff-auf-kuba-sicherheitsexperte-es-gibt-zwei-zukunftsszenarien",
+     "time": "2026-12-30T05:06:02Z"
+    },
+    {
+     "title": "Jahrzehnte der Einmischung – US-Interventionen in Lateinamerika: Ein historischer Überblick",
+     "url": "https://www.srf.ch/news/international/jahrzehnte-der-einmischung-us-interventionen-in-lateinamerika-ein-historischer-ueberblick",
+     "time": "2026-12-30T04:59:09Z"
+    },
+    {
+     "title": "Abstimmung über Foie gras – Ein Ja würde wohl den Stopfleber-Schmuggel befeuern",
+     "url": "https://www.srf.ch/news/schweiz/abstimmung-ueber-foie-gras-ein-ja-wuerde-wohl-den-stopfleber-schmuggel-befeuern",
+     "time": "2026-12-30T04:58:41Z"
+    },
+    {
+     "title": "Völkerrecht – Genozid: Das Verbrechen aller Verbrechen",
+     "url": "https://www.srf.ch/news/international/voelkerrecht-genozid-das-verbrechen-aller-verbrechen",
+     "time": "2026-12-30T04:57:37Z"
+    },
+    {
+     "title": "Wasserschutz verunmöglicht Bau – Aargauer Rechencenter von der Natur gebodigt",
+     "url": "https://www.srf.ch/news/schweiz/wasserschutz-verunmoeglicht-bau-aargauer-rechencenter-von-der-natur-gebodigt",
+     "time": "2026-12-30T04:56:41Z"
+    },
+    {
+     "title": "Konflikt zwischen USA und Kuba – Donald Trump: Geduld der USA sei nicht unbegrenzt",
+     "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-donald-trump-geduld-der-usa-sei-nicht-unbegrenzt",
+     "time": "2026-12-30T02:14:51Z"
     }
    ]
   },
@@ -156,6 +156,21 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Raid russi nella notte su Kiev, un morto e quattro feriti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/raid-russi-nella-notte-su-kiev-un-morto-e-quattro-feriti_a4649a70-e309-434c-9a09-90e9e6d6ce2a.html",
+     "time": "2026-12-30T04:01:16Z"
+    },
+    {
+     "title": "Trump: 'Le discussioni di Rubio con Cuba vanno bene, ma pronti ad altro raid se serve'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/trump-le-discussioni-di-rubio-con-cuba-vanno-bene-ma-pronti-ad-altro-raid_febff148-379b-49c1-9501-61071b8cd369.html",
+     "time": "2026-12-30T02:26:32Z"
+    },
+    {
+     "title": "Cuba resta in calma apparente, i prezzi tengono dopo l'attacco Usa all'Avana",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/cuba-resta-in-calma-apparente-i-prezzi-tengono-dopo-lattacco-usa-allavana_9e6b3eba-299f-4bb0-8438-04b78163086d.html",
+     "time": "2026-12-30T00:45:40Z"
+    },
     {
      "title": "Gli Usa riaprono alle compagnie americane lo spazio aereo su Cuba",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/gli-usa-riaprono-alle-compagnie-americane-lo-spazio-aereo-su-cuba_2d62784f-c6cb-47ce-8d37-800d5d0e13d5.html",
@@ -190,21 +205,6 @@
      "title": "Borsa: Milano chiude in lieve rialzo, Ftse Mib +0,36%",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/borsa-milano-chiude-in-lieve-rialzo-ftse-mib-036_d4f90a9b-4d4d-4e9e-b9b4-1dd85d3451a7.html",
      "time": "2026-12-29T16:45:37Z"
-    },
-    {
-     "title": "Ranucci ai pm, 'Lavitola mi disse che Salvini mi faceva spiare'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_54eb5816-3e42-437e-b04b-b2cabacff53b.html",
-     "time": "2026-12-29T16:29:25Z"
-    },
-    {
-     "title": "Ranucci ai pm, 'sondaggio su di me? Mai dato il via libera a Lavitola'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/ranucci-ai-pm-sondaggio-su-di-me-mai-dato-il-via-libera-a-lavitola_fd5fcb1d-db5e-4ddd-90db-901f0341d8c7.html",
-     "time": "2026-12-29T15:58:46Z"
-    },
-    {
-     "title": "Meloni, manovra seria e responsabile, risorse concentrate su priorità concrete",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/29/meloni-manovra-seria-e-responsabile-risorse-concentrate-su-priorita-concrete_08db6a6e-15b3-4ab3-921e-de18eb766579.html",
-     "time": "2026-12-29T15:46:26Z"
     }
    ]
   },
@@ -215,64 +215,64 @@
    "countries": [],
    "items": [
     {
-     "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T23:46:29Z"
-    },
-    {
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T21:34:32Z"
-    },
-    {
-     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T20:40:58Z"
+     "time": "2026-12-30T06:20:15Z"
     },
     {
-     "title": "Why has the US struck Cuba and what do we know so far?",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T19:26:38Z"
+     "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+     "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T06:10:02Z"
+    },
+    {
+     "title": "'The space mission that's kept me awake at night'",
+     "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T06:05:25Z"
+    },
+    {
+     "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+     "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T05:09:28Z"
+    },
+    {
+     "title": "Adoption rights campaigner Philomena Lee dies",
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T05:07:00Z"
+    },
+    {
+     "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T05:02:01Z"
+    },
+    {
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T03:43:45Z"
+    },
+    {
+     "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+     "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T03:31:51Z"
+    },
+    {
+     "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T02:28:36Z"
     },
     {
      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T17:54:00Z"
+     "time": "2026-12-30T02:07:07Z"
     },
     {
-     "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-     "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T17:48:33Z"
+     "title": "Cuba backlash puts distance between US and European allies",
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T01:33:11Z"
     },
     {
-     "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T16:44:33Z"
-    },
-    {
-     "title": "How the rivalry between the US and Cuba began",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T15:02:48Z"
-    },
-    {
-     "title": "One dead and five injured after California Sikh temple shooting",
-     "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T14:27:41Z"
-    },
-    {
-     "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-     "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T13:52:30Z"
-    },
-    {
-     "title": "US strike on Havana in maps and images",
-     "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T13:34:52Z"
-    },
-    {
-     "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-29T11:22:35Z"
+     "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T01:33:11Z"
     }
    ]
   }
