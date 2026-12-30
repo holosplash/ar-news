@@ -1,6 +1,6 @@
 {
- "version": 326,
- "updated": "2026-12-30T15:01:10Z",
+ "version": 327,
+ "updated": "2026-12-30T21:13:36Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
-     "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-     "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-     "time": "2026-12-30T14:29:43Z"
+     "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+     "time": "2026-12-30T20:49:46Z"
     },
     {
-     "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-     "time": "2026-12-30T14:15:59Z"
+     "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+     "time": "2026-12-30T20:24:21Z"
     },
     {
-     "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-     "time": "2026-12-30T14:05:51Z"
+     "title": "tagesschau mit Gebärdensprache",
+     "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12472.html",
+     "time": "2026-12-30T19:35:41Z"
     },
     {
-     "title": "Bundesanwaltschaft ermittelt: Brandanschlag im Auftrag Russlands geplant?",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
-     "time": "2026-12-30T14:04:02Z"
+     "title": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html",
+     "time": "2026-12-30T19:33:52Z"
     },
     {
-     "title": "Melonis umstrittene Bauamnestie: Stimmenfang mit Schwarzbauten?",
-     "url": "https://www.tagesschau.de/ausland/europa/italien-meloni-bauamnestie-100.html",
-     "time": "2026-12-30T13:56:25Z"
+     "title": "Geplanter Brandanschlag auf Rüstungsfirma: Bundesanwaltschaft übernimmt Ermittlungen",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708914.html",
+     "time": "2026-12-30T19:30:16Z"
     },
     {
-     "title": "Feuerwehr birgt acht Tote nach Hauseinsturz in Leverkusen",
-     "url": "https://www.tagesschau.de/video/video-1708676.html",
-     "time": "2026-12-30T13:39:38Z"
+     "title": "tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82984.html",
+     "time": "2026-12-30T19:27:34Z"
     },
     {
-     "title": "Reaktionen der Bundesregierung auf US-Angriff auf Kuba",
-     "url": "https://www.tagesschau.de/video/video-1708678.html",
-     "time": "2026-12-30T13:39:37Z"
+     "title": "Russland greift die Ukraine unvermindert weiter an",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708912.html",
+     "time": "2026-12-30T19:26:28Z"
     },
     {
-     "title": "Staatsanwaltschaft verdächtigt Russland, Anschlag auf Drohnenzulieferer geplant zu haben",
-     "url": "https://www.tagesschau.de/video/video-1708680.html",
-     "time": "2026-12-30T13:39:35Z"
+     "title": "Marie-Kristin Boese, ARD Mexiko-Stadt, zu den Entwicklungen auf Kuba nach US-Angriff",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708910.html",
+     "time": "2026-12-30T19:24:43Z"
     },
     {
-     "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
-     "url": "https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html",
-     "time": "2026-12-30T12:19:28Z"
+     "title": "US-Präsident Trump sucht Unterstützung bei Gästen aus Lateinamerika für seinen Angriff auf Kuba",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708906.html",
+     "time": "2026-12-30T19:22:49Z"
     },
     {
-     "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
-     "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
-     "time": "2026-12-30T12:14:26Z"
+     "title": "Insgesamt acht Menschen sterben bei Hauseinsturz in Leverkusen",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708902.html",
+     "time": "2026-12-30T19:19:48Z"
     },
     {
-     "title": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben",
-     "url": "https://www.tagesschau.de/ausland/europa/rueckblick-2026-bewegende-begegnungen-100.html",
-     "time": "2026-12-30T11:35:41Z"
+     "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+     "time": "2026-12-30T18:37:32Z"
     },
     {
-     "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
-     "time": "2026-12-30T11:18:37Z"
+     "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
+     "time": "2026-12-30T18:35:56Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
+     "title": "Kulturnews in Kurzform – Warum wir Krimis lieben – und es nicht am Mord liegt",
+     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-warum-wir-krimis-lieben-und-es-nicht-am-mord-liegt",
+     "time": "2026-12-30T21:06:54Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Heftige gegenseitige Angriffe vor zweiter Waffenruhe",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-heftige-gegenseitige-angriffe-vor-zweiter-waffenruhe",
+     "time": "2026-12-30T21:00:19Z"
+    },
+    {
+     "title": "Kupferabbau in Chile – Gift im Fluss: Umweltkrise setzt Präsident Kast unter Druck",
+     "url": "https://www.srf.ch/news/international/kupferabbau-in-chile-gift-im-fluss-umweltkrise-setzt-praesident-kast-unter-druck",
+     "time": "2026-12-30T20:53:30Z"
+    },
+    {
+     "title": "Kommunistische Bruderstaaten – China-Expertin: «Man kann Kuba und Taiwan nicht gleichsetzen»",
+     "url": "https://www.srf.ch/news/international/kommunistische-bruderstaaten-china-expertin-man-kann-kuba-und-taiwan-nicht-gleichsetzen",
+     "time": "2026-12-30T20:26:56Z"
+    },
+    {
+     "title": "Premiere im Skispringen – Wieso Frauen erst jetzt an der Vierschanzentournee teilnehmen",
+     "url": "https://www.srf.ch/news/schweiz/premiere-im-skispringen-wieso-frauen-erst-jetzt-an-der-vierschanzentournee-teilnehmen",
+     "time": "2026-12-30T20:21:42Z"
+    },
+    {
+     "title": "Cyberangriffe und Datenlecks – Mieterinnen- und Mieterverband meldet Cyberangriff",
+     "url": "https://www.srf.ch/news/wirtschaft/cyberangriffe-und-datenlecks-mieterinnen-und-mieterverband-meldet-cyberangriff",
+     "time": "2026-12-30T20:11:24Z"
+    },
+    {
+     "title": "Von Vermögen bis Lohn – In der Schweiz sprechen Familien kaum übers Geld",
+     "url": "https://www.srf.ch/news/wirtschaft/von-vermoegen-bis-lohn-in-der-schweiz-sprechen-familien-kaum-uebers-geld",
+     "time": "2026-12-30T19:28:31Z"
+    },
+    {
+     "title": "Krieg im Nahen Osten – UNO-Mission im Libanon endet trotz wachsender Spannungen",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-uno-mission-im-libanon-endet-trotz-wachsender-spannungen",
+     "time": "2026-12-30T19:27:30Z"
+    },
+    {
+     "title": "Konflikt zwischen USA und Kuba – Mehrere lateinamerikanische Staaten unterstützen USA",
+     "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-mehrere-lateinamerikanische-staaten-unterstuetzen-usa",
+     "time": "2026-12-30T19:26:51Z"
+    },
+    {
      "title": "Weatherwatch – Start ins neue Jahr wird stürmisch",
      "url": "https://www.srf.ch/meteo/meteo-stories/weatherwatch-sturmtief-eric-bringt-viel-wind",
-     "time": "2026-12-30T14:55:27Z"
+     "time": "2026-12-30T19:26:34Z"
     },
     {
-     "title": "Globale Demografie – Weltbevölkerung wächst auf 8.34 Milliarden Menschen",
-     "url": "https://www.srf.ch/news/international/globale-demografie-weltbevoelkerung-waechst-auf-8-34-milliarden-menschen",
-     "time": "2026-12-30T14:34:27Z"
+     "title": "Nach Cyberangriff – Mobiliar ruft ihre Kunden zur Vorsicht auf",
+     "url": "https://www.srf.ch/news/wirtschaft/nach-cyberangriff-mobiliar-ruft-ihre-kunden-zur-vorsicht-auf",
+     "time": "2026-12-30T19:11:06Z"
     },
     {
-     "title": "Ski-WM, Eishockey-WM etc. – Auf diese Sport-Events können Sie sich 2027 freuen",
-     "url": "https://www.srf.ch/sport/mehr-sport/allgemein/ski-wm-eishockey-wm-etc-auf-diese-sport-events-koennen-sie-sich-2027-freuen",
-     "time": "2026-12-30T14:26:20Z"
-    },
-    {
-     "title": "Nordrhein-Westfalen – Nach Hauseinsturz in Leverkusen: Feuerwehr beendet Einsatz",
-     "url": "https://www.srf.ch/news/international/nordrhein-westfalen-nach-hauseinsturz-in-leverkusen-feuerwehr-beendet-einsatz",
-     "time": "2026-12-30T14:13:53Z"
-    },
-    {
-     "title": "Heikle Ernennung in Mongolei – Warum ein 11-jähriges Kind für Spannungen mit China sorgt",
-     "url": "https://www.srf.ch/kultur/gesellschaft-religion/heikle-ernennung-in-mongolei-warum-ein-11-jaehriges-kind-fuer-spannungen-mit-china-sorgt",
-     "time": "2026-12-30T14:13:15Z"
-    },
-    {
-     "title": "News aus der National League – Ein NHL-Veteran für den EVZ",
-     "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-ein-nhl-veteran-fuer-den-evz",
-     "time": "2026-12-30T13:46:54Z"
-    },
-    {
-     "title": "Ansturm auf die Skigebiete – Stau statt Skispass: Gstaad zieht die Notbremse",
-     "url": "https://www.srf.ch/news/schweiz/ansturm-auf-die-skigebiete-stau-statt-skispass-gstaad-zieht-die-notbremse",
-     "time": "2026-12-30T13:23:33Z"
-    },
-    {
-     "title": "Krieg in der Ukraine – Kurz vor Waffenruhe: Moskau und Kiew melden gegenseitige Angriffe",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-kurz-vor-waffenruhe-moskau-und-kiew-melden-gegenseitige-angriffe",
-     "time": "2026-12-30T13:07:35Z"
-    },
-    {
-     "title": "Nach Out am Spengler Cup – Der Absturz des HC Davos",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/nach-out-am-spengler-cup-der-absturz-des-hc-davos",
-     "time": "2026-12-30T12:55:38Z"
-    },
-    {
-     "title": "Bei einer späten Scheidung – Getrennt, aber nicht geschieden: Kostenfalle bei Pensionskasse",
-     "url": "https://www.srf.ch/news/schweiz/bei-einer-spaeten-scheidung-getrennt-aber-nicht-geschieden-kostenfalle-bei-pensionskasse",
-     "time": "2026-12-30T12:07:01Z"
-    },
-    {
-     "title": "Cyberangriff auf Google – «Auch die Grossen können sich nicht zu 100 Prozent schützen»",
-     "url": "https://www.srf.ch/news/international/cyberangriff-auf-google-auch-die-grossen-koennen-sich-nicht-zu-100-prozent-schuetzen",
-     "time": "2026-12-30T11:39:44Z"
-    },
-    {
-     "title": "Generationen-Rechner – Rekordtiefe Geburtenrate: 1000 Urgrosseltern, nur 262 Urenkel",
-     "url": "https://www.srf.ch/news/schweiz/generationen-rechner-rekordtiefe-geburtenrate-1000-urgrosseltern-nur-262-urenkel",
-     "time": "2026-12-30T10:42:12Z"
+     "title": "Privatisierung durch US-Druck – Ausverkauf in Kuba",
+     "url": "https://www.srf.ch/news/international/privatisierung-durch-us-druck-ausverkauf-in-kuba",
+     "time": "2026-12-30T17:59:36Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Rai, concluso l'audit su \"Bellamà\", sospensione temporanea del programma",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/rai-concluso-laudit-su-bellama-sospensione-temporanea-del-programma_0820f9b8-cf48-4efd-adda-63e3afc005ca.html",
-     "time": "2026-12-30T14:55:48Z"
+     "title": "Attacco ucraino nella regione di Kursk, il bilancio sale a 18 morti e 40 feriti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_b050f9c2-f75b-42f7-b02b-b2db3952cecf.html",
+     "time": "2026-12-30T20:54:12Z"
     },
     {
-     "title": "P.Chigi, quadro aggravato degli attacchi cyber, 101 solo nella settimana di Natale",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_1de82307-74c1-4acd-ae99-fed3686307de.html",
-     "time": "2026-12-30T14:34:32Z"
+     "title": "'Trump ha convocato una riunione sull'Iran questa sera'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/trump-ha-convocato-una-riunione-sulliran-questa-sera_64de19c7-be6b-4f2e-be5a-0cccd6aaec1e.html",
+     "time": "2026-12-30T20:37:29Z"
     },
     {
-     "title": "Esplosione in un palazzo a Kiev, 'si temono persone sotto le macerie'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/esplosione-in-un-palazzo-a-kiev-si-temono-persone-sotto-le-macerie_a566b848-9fc2-4fd2-bdcd-17cc7348dc83.html",
-     "time": "2026-12-30T14:11:03Z"
+     "title": "Quasi tutti i membri della Fed ritengono necessari ulteriori rialzi dei tassi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/quasi-tutti-i-membri-della-fed-ritengono-necessari-ulteriori-rialzi-dei_dd53c397-52f6-4ba3-a064-e57a7b5591c2.html",
+     "time": "2026-12-30T19:12:46Z"
     },
     {
-     "title": "Trump, 'ho parlato con Putin, ho la netta l'impressione che voglia la pace'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/trump-ho-parlato-con-putin-ho-la-netta-limpressione-che-voglia-la-pace_8014a66f-3d81-4395-8c8c-639d06580e45.html",
-     "time": "2026-12-30T14:03:57Z"
+     "title": "Pupi Avati, 'lascio l'incarico di consigliere del Centro Sperimentale'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/pupi-avati-lascio-lincarico-di-consigliere-del-centro-sperimentale_e4fbb0d9-999c-4ae5-abbc-3257189779b6.html",
+     "time": "2026-12-30T18:10:22Z"
     },
     {
-     "title": "Giovane uccisa a Bologna, c'è un indagato",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/giovane-uccisa-a-bologna-ce-un-indagato_c743c6db-bee9-478d-ab21-f0b6f8015986.html",
-     "time": "2026-12-30T13:25:13Z"
+     "title": "Il prezzo del gas è in calo a 63,91 euro al megawattora",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/il-prezzo-del-gas-e-in-calo-a-6391-euro-al-megawattora_4f5eeee8-b421-4320-aa81-c1faa024160a.html",
+     "time": "2026-12-30T17:45:02Z"
     },
     {
-     "title": "Borsa: l'Europa resta cauta in attesa di Wall Street, giù il petrolio",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/borsa-leuropa-resta-cauta-in-attesa-di-wall-street-giu-il-petrolio_3ad99e24-3017-46e5-9990-78ff4f136219.html",
-     "time": "2026-12-30T13:10:54Z"
+     "title": "Quasi tutta Kiev e quattro distretti della regione sono senza elettricità",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/quasi-tutta-kiev-e-quattro-distretti-della-regione-sono-senza-elettricita_55351b80-609b-430e-b3ae-37e3ae7e260d.html",
+     "time": "2026-12-30T17:39:15Z"
     },
     {
-     "title": "Nel 2026 la capitalizzazione di Piazza Affari cresce ancora a 1.181 miliardi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/nel-2026-la-capitalizzazione-di-piazza-affari-cresce-ancora-a-1.181-miliardi_a2c24850-41ca-43d2-a305-14593c262afa.html",
-     "time": "2026-12-30T12:10:55Z"
+     "title": "Lo spread tra Btp e Bund chiude sopra i 107 punti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/lo-spread-tra-btp-e-bund-chiude-sopra-i-107-punti_ea5a62a9-bcef-4145-8886-44a6bc05b9cf.html",
+     "time": "2026-12-30T17:10:46Z"
     },
     {
-     "title": "La Pennicanza eccezionalmente su Rai1 il 10 gennaio, in seconda serata",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/la-pennicanza-eccezionalmente-su-rai1-il-10-gennaio-in-seconda-serata_1df87f6c-2454-476e-98df-ff8d791715a4.html",
-     "time": "2026-12-30T12:10:39Z"
+     "title": "Kering chiude in Borsa a -2%, resta su minimi 10 anni",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/kering-chiude-in-borsa-a-2-resta-su-minimi-10-anni_6717f19c-59fb-46c8-bf89-8cabfd1c91df.html",
+     "time": "2026-12-30T17:09:43Z"
     },
     {
-     "title": "Cremlino, 'provocatoria la dichiarazione francese su abbattimento missili russi'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/cremlino-provocatoria-la-dichiarazione-francese-su-abbattimento-missili-russi_972783e8-115b-4e94-99d9-e2820a0fceb1.html",
-     "time": "2026-12-30T11:42:04Z"
+     "title": "Giovani democratici, il voto ai sedicenni alle primarie per noi è identitario",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_c557a503-36e5-4196-a9bb-9fe1b6ac7903.html",
+     "time": "2026-12-30T16:56:33Z"
     },
     {
-     "title": "'Francia pronta a valutare l'intercettazione di missili russi in Ucraina'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina_b4e88a09-a3c5-40ed-a435-6b66d9a859b2.html",
-     "time": "2026-12-30T11:39:47Z"
+     "title": "Fonti Kiev, 'l'esplosione nel palazzo non legata ad un attacco russo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_85d733ef-796f-419d-8bcb-fd52a6a81fb5.html",
+     "time": "2026-12-30T16:55:45Z"
     }
    ]
   },
@@ -215,64 +215,64 @@
    "countries": [],
    "items": [
     {
-     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T14:53:49Z"
+     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T21:03:27Z"
     },
     {
-     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T13:14:06Z"
+     "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T19:17:46Z"
+    },
+    {
+     "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+     "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T18:49:24Z"
+    },
+    {
+     "title": "Ukrainians hope for respite ahead of new year ceasefire",
+     "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T18:33:47Z"
+    },
+    {
+     "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T18:09:22Z"
+    },
+    {
+     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T18:02:06Z"
     },
     {
      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T13:03:45Z"
+     "time": "2026-12-30T17:50:01Z"
     },
     {
-     "title": "New Dune film to be released in China despite cancellation of premiere",
-     "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T12:51:21Z"
+     "title": "Car leaves path of destruction in Colorado craft store crash",
+     "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T17:22:24Z"
     },
     {
-     "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T12:01:59Z"
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T16:27:31Z"
     },
     {
-     "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T11:56:25Z"
+     "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T16:12:12Z"
     },
     {
-     "title": "Corsican crime figure shot dead in French Riviera",
-     "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T11:50:23Z"
+     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T15:35:16Z"
     },
     {
-     "title": "What reasons are US leaders giving for Cuba strikes?",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T11:43:44Z"
-    },
-    {
-     "title": "Resident investigated after eight killed in German building collapse",
-     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T11:30:30Z"
-    },
-    {
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T10:47:35Z"
-    },
-    {
-     "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-     "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T10:28:38Z"
-    },
-    {
-     "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T08:25:19Z"
+     "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T15:32:19Z"
     }
    ]
   }
