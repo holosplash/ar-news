@@ -1,6 +1,6 @@
 {
- "version": 330,
- "updated": "2026-12-31T17:28:21Z",
+ "version": 331,
+ "updated": "2026-12-31T22:48:42Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,29 +15,54 @@
    ],
    "items": [
     {
-     "title": "Feuerwerk zum Jahreswechsel in Australien und Südkorea",
-     "url": "https://www.tagesschau.de/video/video-1709118.html",
-     "time": "2026-12-31T17:15:02Z"
+     "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
+     "url": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
+     "time": "2026-12-31T22:39:10Z"
+    },
+    {
+     "title": "tagesschau mit Gebärdensprache",
+     "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12464.html",
+     "time": "2026-12-31T19:27:39Z"
+    },
+    {
+     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+     "time": "2026-12-31T19:18:26Z"
+    },
+    {
+     "title": "tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82888.html",
+     "time": "2026-12-31T19:17:40Z"
+    },
+    {
+     "title": "Menschen weltweit feiern den Jahreswechseln",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709150.html",
+     "time": "2026-12-31T19:11:12Z"
+    },
+    {
+     "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
+     "time": "2026-12-31T19:09:53Z"
+    },
+    {
+     "title": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709148.html",
+     "time": "2026-12-31T19:08:23Z"
+    },
+    {
+     "title": "Silvesterfeier in Berlin",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709144.html",
+     "time": "2026-12-31T19:06:09Z"
+    },
+    {
+     "title": "Unfälle bei Hagelschauern - Toter und Verletzte",
+     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html",
+     "time": "2026-12-31T17:52:12Z"
     },
     {
      "title": "Tote und Verletzte bei Busunglück im Osten der Türkei",
      "url": "https://www.tagesschau.de/video/video-1709116.html",
      "time": "2026-12-31T17:14:14Z"
-    },
-    {
-     "title": "Waffenruhe zwischen Russland und Ukraine weitgehend eingehalten - weiterer Austausch von Kriegsgefangenen",
-     "url": "https://www.tagesschau.de/video/video-1709112.html",
-     "time": "2026-12-31T17:12:52Z"
-    },
-    {
-     "title": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
-     "url": "https://www.tagesschau.de/video/video-1709114.html",
-     "time": "2026-12-31T17:11:12Z"
-    },
-    {
-     "title": "Vorbereitungen in Berlin auf Silvesterfeier",
-     "url": "https://www.tagesschau.de/video/video-1709110.html",
-     "time": "2026-12-31T17:08:26Z"
     },
     {
      "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
@@ -48,31 +73,6 @@
      "title": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
      "url": "https://www.tagesschau.de/video/video-1709108.html",
      "time": "2026-12-31T17:05:05Z"
-    },
-    {
-     "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
-     "time": "2026-12-31T17:03:11Z"
-    },
-    {
-     "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
-     "url": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
-     "time": "2026-12-31T17:01:01Z"
-    },
-    {
-     "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
-     "url": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
-     "time": "2026-12-31T16:49:39Z"
-    },
-    {
-     "title": "Jahreswechsel in der Ukraine zwischen Freude und gebrochener Waffenruhe",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
-     "time": "2026-12-31T16:26:13Z"
-    },
-    {
-     "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
-     "time": "2026-12-31T15:47:30Z"
     }
    ]
   },
@@ -85,6 +85,46 @@
    ],
    "items": [
     {
+     "title": "WM in Edmonton – U20-Nati spielt sich für Viertelfinal in Form",
+     "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/wm-in-edmonton-u20-nati-spielt-sich-fuer-viertelfinal-in-form",
+     "time": "2026-12-31T21:03:09Z"
+    },
+    {
+     "title": "David Vocat – Feuerwehrchef von Crans-Montana tritt zurück",
+     "url": "https://www.srf.ch/news/schweiz/david-vocat-feuerwehrchef-von-crans-montana-tritt-zurueck",
+     "time": "2026-12-31T20:30:29Z"
+    },
+    {
+     "title": "Krieg in der Ukraine – Ukraine meldet drei Tote – trotz Neujahrs-Waffenruhe",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-meldet-drei-tote-trotz-neujahrs-waffenruhe",
+     "time": "2026-12-31T19:34:27Z"
+    },
+    {
+     "title": "Massive Schneefälle – Dutzende Lawinentote in Indiens Kaschmir",
+     "url": "https://www.srf.ch/news/international/massive-schneefaelle-dutzende-lawinentote-in-indiens-kaschmir",
+     "time": "2026-12-31T19:14:30Z"
+    },
+    {
+     "title": "Bundesratsfoto 2027 – Landesregierung posiert auf der Bahnkarte der Schweiz",
+     "url": "https://www.srf.ch/news/schweiz/bundesratsfoto-2027-landesregierung-posiert-auf-der-bahnkarte-der-schweiz",
+     "time": "2026-12-31T19:11:59Z"
+    },
+    {
+     "title": "Silvesterticker – Das Jahr 2027 rückt weiter nach Westen vor",
+     "url": "https://www.srf.ch/news/schweiz/silvesterticker-das-jahr-2027-rueckt-weiter-nach-westen-vor",
+     "time": "2026-12-31T19:05:20Z"
+    },
+    {
+     "title": "Schweizer Hilfe für Star – Lüthi soll Sabalenka zurück auf den Tennis-Thron führen",
+     "url": "https://www.srf.ch/sport/tennis/wta-tour/schweizer-hilfe-fuer-star-luethi-soll-sabalenka-zurueck-auf-den-tennis-thron-fuehren",
+     "time": "2026-12-31T18:09:23Z"
+    },
+    {
+     "title": "Sinkende Geburtenrate – China, Finnland, Schweiz: So wollen Länder Lust auf Kinder machen",
+     "url": "https://www.srf.ch/news/international/sinkende-geburtenrate-china-finnland-schweiz-so-wollen-laender-lust-auf-kinder-machen",
+     "time": "2026-12-31T17:48:03Z"
+    },
+    {
      "title": "Krieg im Nahen Osten – USA beschlagnahmen weitere Krypto-Vermögen Irans",
      "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-usa-beschlagnahmen-weitere-krypto-vermoegen-irans",
      "time": "2026-12-31T17:22:13Z"
@@ -95,11 +135,6 @@
      "time": "2026-12-31T17:02:49Z"
     },
     {
-     "title": "Silvesterticker – 2027 rückt nach Westen – jetzt ist das neue Jahr schon in China",
-     "url": "https://www.srf.ch/news/schweiz/silvesterticker-2027-rueckt-nach-westen-jetzt-ist-das-neue-jahr-schon-in-china",
-     "time": "2026-12-31T17:02:16Z"
-    },
-    {
      "title": "Windiger Jahreswechsel – Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?",
      "url": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu",
      "time": "2026-12-31T16:13:02Z"
@@ -108,41 +143,6 @@
      "title": "Das Jahr würdig verabschieden – Silvester 2026: Das läuft in den Regionen",
      "url": "https://www.srf.ch/news/gesellschaft/das-jahr-wuerdig-verabschieden-silvester-2026-das-laeuft-in-den-regionen",
      "time": "2026-12-31T15:51:29Z"
-    },
-    {
-     "title": "Spengler Cup: Final – Trotz viermaligem Rückstand: Die «US Boys» zaubern sich zum Titel",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-final-trotz-viermaligem-rueckstand-die-us-boys-zaubern-sich-zum-titel",
-     "time": "2026-12-31T15:07:50Z"
-    },
-    {
-     "title": "Die Börsen-Aufreger 2026 – Diese drei Aktien sorgen für Stirnrunzeln",
-     "url": "https://www.srf.ch/news/wirtschaft/die-boersen-aufreger-2026-diese-drei-aktien-sorgen-fuer-stirnrunzeln",
-     "time": "2026-12-31T14:28:35Z"
-    },
-    {
-     "title": "Historische Krankheitserreger – Die Geschichte von Pest, Syphilis, Pocken – und was sie uns lehrt",
-     "url": "https://www.srf.ch/wissen/gesundheit/historische-krankheitserreger-die-geschichte-von-pest-syphilis-pocken-und-was-sie-uns-lehrt",
-     "time": "2026-12-31T14:04:33Z"
-    },
-    {
-     "title": "Amtsmissbrauch – Polizist wegen Verkehrskontrolle in der Freizeit verurteilt",
-     "url": "https://www.srf.ch/news/schweiz/amtsmissbrauch-polizist-wegen-verkehrskontrolle-in-der-freizeit-verurteilt",
-     "time": "2026-12-31T14:02:08Z"
-    },
-    {
-     "title": "Krieg in der Ukraine – Weiterer Gefangenenaustausch zwischen Russland und der Ukraine",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-weiterer-gefangenenaustausch-zwischen-russland-und-der-ukraine",
-     "time": "2026-12-31T13:59:12Z"
-    },
-    {
-     "title": "Beziehungen Bern–Rom – Wie Crans-Montana die Schweiz und Italien entzweite",
-     "url": "https://www.srf.ch/news/schweiz/beziehungen-bern-rom-wie-crans-montana-die-schweiz-und-italien-entzweite",
-     "time": "2026-12-31T13:36:58Z"
-    },
-    {
-     "title": "Bundesratsfoto 2027 – Landesregierung posiert auf der Bahnkarte der Schweiz",
-     "url": "https://www.srf.ch/news/schweiz/bundesratsfoto-2027-landesregierung-posiert-auf-der-bahnkarte-der-schweiz",
-     "time": "2026-12-31T13:31:48Z"
     }
    ]
   },
@@ -156,6 +156,26 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Trump, 'Lee Zeldin nuovo ambasciatore Usa ad interim presso l'Onu'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-lee-zeldin-nuovo-ambasciatore-usa-ad-interim-presso-lonu_da851b04-89cc-468c-b2b5-9fc80cbb4acc.html",
+     "time": "2026-12-31T21:33:04Z"
+    },
+    {
+     "title": "Kiev, 3 morti e 11 feriti in violazioni della tregua da parte dei russi",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_c25e6a4f-1f60-4280-8064-e8fb7eaeddd8.html",
+     "time": "2026-12-31T20:01:01Z"
+    },
+    {
+     "title": "Trump, 'lavoriamo all'evacuazione degli americani da Cuba'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba_8f6afbb9-a129-4b37-9ad7-2fb02cb83b87.html",
+     "time": "2026-12-31T19:37:21Z"
+    },
+    {
+     "title": "Media, veicoli militari armati e soldati all'Avana dopo il raid Usa",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_271a2393-a0c5-491a-b115-fe235bb383e9.html",
+     "time": "2026-12-31T18:59:51Z"
+    },
     {
      "title": "Di Battista, per me un anno particolare, ma continuo a fare quello che amo",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/di-battista-per-me-un-anno-particolare-ma-continuo-a-fare-quello-che-amo_357bc203-d737-4fa2-afe2-d2d3abbe6f1c.html",
@@ -185,26 +205,6 @@
      "title": "Francesca Pascale a Kiev per Capodanno, 'qui si difende anche la nostra libertà'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a956c634-8bd5-4e68-bbb5-ab6c99a5e796.html",
      "time": "2026-12-31T15:46:37Z"
-    },
-    {
-     "title": "Uomo fermato dopo aver gridato 'Allah akbar' nella cattedrale di Strasburgo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/uomo-fermato-dopo-aver-gridato-allah-akbar-nella-cattedrale-di-strasburgo_b9d86887-b80a-4b12-8fe0-f4bc89ea1c70.html",
-     "time": "2026-12-31T14:40:27Z"
-    },
-    {
-     "title": "Borsa: Europa contrastata a fine anno, Parigi -0,32%, Londra +0,05%",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/borsa-europa-contrastata-a-fine-anno-parigi-032-londra-005_0cff5a12-031f-4c5e-9ce7-4048c8932fec.html",
-     "time": "2026-12-31T14:25:09Z"
-    },
-    {
-     "title": "Donna di 80 anni uccisa a martellate nel Barese, il marito ha confessato",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/donna-di-80-anni-uccisa-a-martellate-nel-barese-il-marito-ha-confessato_d82a177b-3111-4f0f-8c8e-16d13980274a.html",
-     "time": "2026-12-31T13:52:57Z"
-    },
-    {
-     "title": "Putin nel messaggio di Capodanno ai russi, 'insieme vinceremo'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/putin-nel-messaggio-di-capodanno-ai-russi-insieme-vinceremo_5b63dc3d-ada0-48e3-ac0d-6308c6a9115f.html",
-     "time": "2026-12-31T12:57:12Z"
     }
    ]
   },
@@ -215,24 +215,54 @@
    "countries": [],
    "items": [
     {
-     "title": "Why has the US banned Chinese cars?",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T15:16:36Z"
+     "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+     "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T22:01:34Z"
     },
     {
-     "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T21:46:27Z"
+    },
+    {
+     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T21:12:28Z"
+    },
+    {
+     "title": "'The toughest year for Cubans' - BBC reports from Havana",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T21:09:02Z"
+    },
+    {
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T14:55:56Z"
+     "time": "2026-12-31T20:15:31Z"
     },
     {
      "title": "California's Rose Parade postponed for first time ever over relentless storm",
      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T14:48:18Z"
+     "time": "2026-12-31T18:59:27Z"
     },
     {
      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T13:29:33Z"
+     "time": "2026-12-31T17:53:40Z"
+    },
+    {
+     "title": "'This is no way to live': Cubans call for change after US strikes",
+     "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T17:51:20Z"
+    },
+    {
+     "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T17:09:13Z"
+    },
+    {
+     "title": "Why has the US banned Chinese cars?",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T15:16:36Z"
     },
     {
      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
@@ -243,36 +273,6 @@
      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-31T11:08:35Z"
-    },
-    {
-     "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T10:52:37Z"
-    },
-    {
-     "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T10:26:02Z"
-    },
-    {
-     "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-     "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T10:11:44Z"
-    },
-    {
-     "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T08:35:33Z"
-    },
-    {
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T07:20:23Z"
-    },
-    {
-     "title": "Former Liberia vice-president ordered back to prison over drug charges",
-     "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T06:48:52Z"
     }
    ]
   }
