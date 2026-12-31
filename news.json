@@ -1,6 +1,6 @@
 {
- "version": 327,
- "updated": "2026-12-30T21:13:36Z",
+ "version": 328,
+ "updated": "2026-12-31T01:53:29Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,14 +15,24 @@
    ],
    "items": [
     {
+     "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
+     "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
+     "time": "2026-12-31T00:03:17Z"
+    },
+    {
+     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+     "time": "2026-12-30T23:00:35Z"
+    },
+    {
      "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
      "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-     "time": "2026-12-30T20:49:46Z"
+     "time": "2026-12-30T21:38:30Z"
     },
     {
      "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
-     "time": "2026-12-30T20:24:21Z"
+     "time": "2026-12-30T21:17:57Z"
     },
     {
      "title": "tagesschau mit Gebärdensprache",
@@ -63,16 +73,6 @@
      "title": "Insgesamt acht Menschen sterben bei Hauseinsturz in Leverkusen",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708902.html",
      "time": "2026-12-30T19:19:48Z"
-    },
-    {
-     "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-     "time": "2026-12-30T18:37:32Z"
-    },
-    {
-     "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
-     "time": "2026-12-30T18:35:56Z"
     }
    ]
   },
@@ -85,14 +85,24 @@
    ],
    "items": [
     {
-     "title": "Kulturnews in Kurzform – Warum wir Krimis lieben – und es nicht am Mord liegt",
-     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-warum-wir-krimis-lieben-und-es-nicht-am-mord-liegt",
-     "time": "2026-12-30T21:06:54Z"
+     "title": "Kulturnews in Kurzform – «Wallace und Gromit»-Erfinder, Nick Park, bekommt Ritterschlag",
+     "url": "https://www.srf.ch/kultur/gesellschaft-religion/kulturnews-in-kurzform-wallace-und-gromit-erfinder-nick-park-bekommt-ritterschlag",
+     "time": "2026-12-30T23:10:17Z"
+    },
+    {
+     "title": "1:5 im Spengler-Cup-Halbfinal – Tigers beissen sich an den «College Boys» die Zähne aus",
+     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/1-5-im-spengler-cup-halbfinal-tigers-beissen-sich-an-den-college-boys-die-zaehne-aus",
+     "time": "2026-12-30T21:37:09Z"
     },
     {
      "title": "Krieg in der Ukraine – Heftige gegenseitige Angriffe vor zweiter Waffenruhe",
      "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-heftige-gegenseitige-angriffe-vor-zweiter-waffenruhe",
-     "time": "2026-12-30T21:00:19Z"
+     "time": "2026-12-30T21:26:42Z"
+    },
+    {
+     "title": "Aktienkurs sinkt wegen Aussage – Kunden als «Verrückte» bezeichnet: Gucci-Boss entschuldigt sich",
+     "url": "https://www.srf.ch/news/gesellschaft/aktienkurs-sinkt-wegen-aussage-kunden-als-verrueckte-bezeichnet-gucci-boss-entschuldigt-sich",
+     "time": "2026-12-30T21:21:45Z"
     },
     {
      "title": "Kupferabbau in Chile – Gift im Fluss: Umweltkrise setzt Präsident Kast unter Druck",
@@ -130,19 +140,9 @@
      "time": "2026-12-30T19:26:51Z"
     },
     {
-     "title": "Weatherwatch – Start ins neue Jahr wird stürmisch",
-     "url": "https://www.srf.ch/meteo/meteo-stories/weatherwatch-sturmtief-eric-bringt-viel-wind",
-     "time": "2026-12-30T19:26:34Z"
-    },
-    {
      "title": "Nach Cyberangriff – Mobiliar ruft ihre Kunden zur Vorsicht auf",
      "url": "https://www.srf.ch/news/wirtschaft/nach-cyberangriff-mobiliar-ruft-ihre-kunden-zur-vorsicht-auf",
      "time": "2026-12-30T19:11:06Z"
-    },
-    {
-     "title": "Privatisierung durch US-Druck – Ausverkauf in Kuba",
-     "url": "https://www.srf.ch/news/international/privatisierung-durch-us-druck-ausverkauf-in-kuba",
-     "time": "2026-12-30T17:59:36Z"
     }
    ]
   },
@@ -156,6 +156,21 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Panama, l'ex presidente Martinelli condannato a 10 anni per il caso Odebrecht",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/panama-lex-presidente-martinelli-condannato-a-10-anni-per-il-caso-odebrecht_95621c99-3e3e-42d2-b06b-e6fa7f186d2c.html",
+     "time": "2026-12-31T01:29:37Z"
+    },
+    {
+     "title": "Anthropic annuncia di aver impedito un attacco hacker contro l'azienda",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/anthropic-annuncia-di-aver-impedito-un-attacco-hacker-contro-lazienda_be5843c7-c1d7-4938-8efb-7a871e6ed557.html",
+     "time": "2026-12-31T00:41:08Z"
+    },
+    {
+     "title": "Presidente Corte Suprema israeliana, 'i coloni violenti sono terroristi ebrei'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/presidente-corte-suprema-israeliana-i-coloni-violenti-sono-terroristi-ebrei_b0fd6d27-9b17-4d32-9485-0f5d4b288e56.html",
+     "time": "2026-12-30T22:04:14Z"
+    },
     {
      "title": "Attacco ucraino nella regione di Kursk, il bilancio sale a 18 morti e 40 feriti",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/attacco-ucraino-nella-regione-di-kursk-il-bilancio-sale-a-18-morti-e-40-feriti_b050f9c2-f75b-42f7-b02b-b2db3952cecf.html",
@@ -190,21 +205,6 @@
      "title": "Lo spread tra Btp e Bund chiude sopra i 107 punti",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/lo-spread-tra-btp-e-bund-chiude-sopra-i-107-punti_ea5a62a9-bcef-4145-8886-44a6bc05b9cf.html",
      "time": "2026-12-30T17:10:46Z"
-    },
-    {
-     "title": "Kering chiude in Borsa a -2%, resta su minimi 10 anni",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/kering-chiude-in-borsa-a-2-resta-su-minimi-10-anni_6717f19c-59fb-46c8-bf89-8cabfd1c91df.html",
-     "time": "2026-12-30T17:09:43Z"
-    },
-    {
-     "title": "Giovani democratici, il voto ai sedicenni alle primarie per noi è identitario",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/giovani-democratici-il-voto-ai-sedicenni-alle-primarie-per-noi-e-identitario_c557a503-36e5-4196-a9bb-9fe1b6ac7903.html",
-     "time": "2026-12-30T16:56:33Z"
-    },
-    {
-     "title": "Fonti Kiev, 'l'esplosione nel palazzo non legata ad un attacco russo'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/fonti-kiev-lesplosione-nel-palazzo-non-legata-ad-un-attacco-russo_85d733ef-796f-419d-8bcb-fd52a6a81fb5.html",
-     "time": "2026-12-30T16:55:45Z"
     }
    ]
   },
@@ -214,6 +214,21 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T01:34:18Z"
+    },
+    {
+     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T01:16:09Z"
+    },
+    {
+     "title": "The 'quiet' Indian films that made a mark in 2026",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-30T23:17:53Z"
+    },
     {
      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -228,16 +243,6 @@
      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-30T18:49:24Z"
-    },
-    {
-     "title": "Ukrainians hope for respite ahead of new year ceasefire",
-     "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T18:33:47Z"
-    },
-    {
-     "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T18:09:22Z"
     },
     {
      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -263,11 +268,6 @@
      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-30T16:12:12Z"
-    },
-    {
-     "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-30T15:35:16Z"
     },
     {
      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
