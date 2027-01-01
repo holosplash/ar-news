@@ -1,6 +1,6 @@
 {
- "version": 331,
- "updated": "2026-12-31T22:48:42Z",
+ "version": 332,
+ "updated": "2027-01-01T03:43:18Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,9 +15,14 @@
    ],
    "items": [
     {
+     "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+     "time": "2027-01-01T03:17:31Z"
+    },
+    {
      "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
      "url": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
-     "time": "2026-12-31T22:39:10Z"
+     "time": "2027-01-01T00:55:40Z"
     },
     {
      "title": "tagesschau mit Gebärdensprache",
@@ -68,11 +73,6 @@
      "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
      "time": "2026-12-31T17:07:55Z"
-    },
-    {
-     "title": "Bundeskanzler Merz ruft für das neue Jahr zu Zusammenhalt auf",
-     "url": "https://www.tagesschau.de/video/video-1709108.html",
-     "time": "2026-12-31T17:05:05Z"
     }
    ]
   },
@@ -84,6 +84,16 @@
     "CH"
    ],
    "items": [
+    {
+     "title": "Handelskonflikt flammt neu auf – USA wollen Autozölle gegen Kanada auf 35 Prozent erhöhen",
+     "url": "https://www.srf.ch/news/international/handelskonflikt-flammt-neu-auf-usa-wollen-autozoelle-gegen-kanada-auf-35-prozent-erhoehen",
+     "time": "2027-01-01T02:59:42Z"
+    },
+    {
+     "title": "Silvesterticker – Happy New Year! Die Schweiz startet ins 2027",
+     "url": "https://www.srf.ch/news/schweiz/silvesterticker-happy-new-year-die-schweiz-startet-ins-2027",
+     "time": "2027-01-01T01:54:36Z"
+    },
     {
      "title": "WM in Edmonton – U20-Nati spielt sich für Viertelfinal in Form",
      "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/wm-in-edmonton-u20-nati-spielt-sich-fuer-viertelfinal-in-form",
@@ -110,11 +120,6 @@
      "time": "2026-12-31T19:11:59Z"
     },
     {
-     "title": "Silvesterticker – Das Jahr 2027 rückt weiter nach Westen vor",
-     "url": "https://www.srf.ch/news/schweiz/silvesterticker-das-jahr-2027-rueckt-weiter-nach-westen-vor",
-     "time": "2026-12-31T19:05:20Z"
-    },
-    {
      "title": "Schweizer Hilfe für Star – Lüthi soll Sabalenka zurück auf den Tennis-Thron führen",
      "url": "https://www.srf.ch/sport/tennis/wta-tour/schweizer-hilfe-fuer-star-luethi-soll-sabalenka-zurueck-auf-den-tennis-thron-fuehren",
      "time": "2026-12-31T18:09:23Z"
@@ -138,11 +143,6 @@
      "title": "Windiger Jahreswechsel – Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?",
      "url": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu",
      "time": "2026-12-31T16:13:02Z"
-    },
-    {
-     "title": "Das Jahr würdig verabschieden – Silvester 2026: Das läuft in den Regionen",
-     "url": "https://www.srf.ch/news/gesellschaft/das-jahr-wuerdig-verabschieden-silvester-2026-das-laeuft-in-den-regionen",
-     "time": "2026-12-31T15:51:29Z"
     }
    ]
   },
@@ -156,6 +156,36 @@
     "VA"
    ],
    "items": [
+    {
+     "title": "Francia, esplosione durante un falò causa una ventina di feriti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_2dd85f0d-379d-4a4c-9a2b-4cc9835f1a20.html",
+     "time": "2027-01-01T03:01:30Z"
+    },
+    {
+     "title": "Trump, 'la famiglia Castro? Immagino che lascerà Cuba'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/trump-la-famiglia-castro-immagino-che-lascera-cuba_e35c1252-802e-4727-9553-60af87a5df72.html",
+     "time": "2027-01-01T02:55:09Z"
+    },
+    {
+     "title": "Trump, 'nulla di imminente sull'Iran, ma si stanno comportando male'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_5aec8fd8-cf30-4d9c-9078-a3b3cf3990ad.html",
+     "time": "2027-01-01T02:39:39Z"
+    },
+    {
+     "title": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_174a5db8-3250-436c-926c-bf2e7c1326c0.html",
+     "time": "2027-01-01T02:14:05Z"
+    },
+    {
+     "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_20909eb0-5f8c-40e0-affb-326e234f3c9a.html",
+     "time": "2026-12-31T23:29:14Z"
+    },
+    {
+     "title": "Trump rialza al 35% i dazi su auto e componentistica dal Canada",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_0216eac7-ec5f-4b2a-a4a8-9767866ef67f.html",
+     "time": "2026-12-31T22:57:17Z"
+    },
     {
      "title": "Trump, 'Lee Zeldin nuovo ambasciatore Usa ad interim presso l'Onu'",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-lee-zeldin-nuovo-ambasciatore-usa-ad-interim-presso-lonu_da851b04-89cc-468c-b2b5-9fc80cbb4acc.html",
@@ -175,36 +205,6 @@
      "title": "Media, veicoli militari armati e soldati all'Avana dopo il raid Usa",
      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_271a2393-a0c5-491a-b115-fe235bb383e9.html",
      "time": "2026-12-31T18:59:51Z"
-    },
-    {
-     "title": "Di Battista, per me un anno particolare, ma continuo a fare quello che amo",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/di-battista-per-me-un-anno-particolare-ma-continuo-a-fare-quello-che-amo_357bc203-d737-4fa2-afe2-d2d3abbe6f1c.html",
-     "time": "2026-12-31T16:16:00Z"
-    },
-    {
-     "title": "La Russa e Fontana, 'Crans-Montana una ferita profonda, diritto a verità e giustizia'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/la-russa-e-fontana-crans-montana-una-ferita-profonda-diritto-a-verita-e-giustizia_4285f8da-27d3-4afc-834d-02fffc0cc45a.html",
-     "time": "2026-12-31T16:12:24Z"
-    },
-    {
-     "title": "Meloni a vittime Crans-Montana, Italia si stringe a voi, non siete soli",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/meloni-a-vittime-crans-montana-italia-si-stringe-a-voi-non-siete-soli_55c47815-34b9-4d3c-a8e4-82b7aef2a647.html",
-     "time": "2026-12-31T15:54:42Z"
-    },
-    {
-     "title": "Il sindaco di Kiev a Nardella (Pd), 'non ci dimenticate'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/il-sindaco-di-kiev-a-nardella-pd-non-ci-dimenticate_018f107f-2f18-4ccb-a66c-919c622c83cd.html",
-     "time": "2026-12-31T15:50:03Z"
-    },
-    {
-     "title": "Nominato l'Organismo per le parità, Versace presidente e Garavaglia tra i componenti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/nominato-lorganismo-per-le-parita-versace-presidente-e-garavaglia-tra-i-componenti_326567bd-60e3-466d-84d3-53535d21bc46.html",
-     "time": "2026-12-31T15:47:43Z"
-    },
-    {
-     "title": "Francesca Pascale a Kiev per Capodanno, 'qui si difende anche la nostra libertà'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/francesca-pascale-a-kiev-per-capodanno-qui-si-difende-anche-la-nostra-liberta_a956c634-8bd5-4e68-bbb5-ab6c99a5e796.html",
-     "time": "2026-12-31T15:46:37Z"
     }
    ]
   },
@@ -214,6 +214,36 @@
    "lang": "en",
    "countries": [],
    "items": [
+    {
+     "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T02:52:11Z"
+    },
+    {
+     "title": "California's Rose Parade postponed for first time ever over relentless storm",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T02:43:08Z"
+    },
+    {
+     "title": "At least 60 dead after avalanche buries Kashmir village",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T01:43:18Z"
+    },
+    {
+     "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T01:08:55Z"
+    },
+    {
+     "title": "South Africans turn to drones to help tackle sky-high crime rate",
+     "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T00:38:44Z"
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-31T23:49:15Z"
+    },
     {
      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
@@ -240,39 +270,9 @@
      "time": "2026-12-31T20:15:31Z"
     },
     {
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T18:59:27Z"
-    },
-    {
-     "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T17:53:40Z"
-    },
-    {
      "title": "'This is no way to live': Cubans call for change after US strikes",
      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-31T17:51:20Z"
-    },
-    {
-     "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T17:09:13Z"
-    },
-    {
-     "title": "Why has the US banned Chinese cars?",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T15:16:36Z"
-    },
-    {
-     "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T12:33:17Z"
-    },
-    {
-     "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-     "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T11:08:35Z"
     }
    ]
   }
