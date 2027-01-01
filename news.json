@@ -1,6 +1,6 @@
 {
- "version": 332,
- "updated": "2027-01-01T03:43:18Z",
+ "version": 333,
+ "updated": "2027-01-01T12:34:21Z",
  "fallback": "en",
  "regions": [
   {
@@ -15,64 +15,64 @@
    ],
    "items": [
     {
+     "title": "Gedenkzeremonie ein Jahr nach Brandkatastrophe von Crans-Montana - Anna Knake, ARD Genf",
+     "url": "https://www.tagesschau.de/video/video-1709284.html",
+     "time": "2027-01-01T12:24:25Z"
+    },
+    {
+     "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+     "time": "2027-01-01T12:15:57Z"
+    },
+    {
+     "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+     "time": "2027-01-01T12:11:18Z"
+    },
+    {
+     "title": "Menschen auf der ganzen Welt feiern den Jahresbeginn",
+     "url": "https://www.tagesschau.de/video/video-1709258.html",
+     "time": "2027-01-01T11:44:29Z"
+    },
+    {
+     "title": "Tanken wird teurer - neues Jahr beginnt mit Preissprung",
+     "url": "https://www.tagesschau.de/video/video-1709262.html",
+     "time": "2027-01-01T11:38:18Z"
+    },
+    {
+     "title": "Offizielle Gedenkzeremonie ein Jahr nach Brandkatastrophe von Crans-Montana",
+     "url": "https://www.tagesschau.de/video/video-1709260.html",
+     "time": "2027-01-01T11:34:51Z"
+    },
+    {
+     "title": "Bilanz der Silvesternacht: 2027 startet meist friedlich",
+     "url": "https://www.tagesschau.de/video/video-1709256.html",
+     "time": "2027-01-01T11:33:02Z"
+    },
+    {
+     "title": "Was die AfD im Westen vom Osten lernen will",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
+     "time": "2027-01-01T11:25:19Z"
+    },
+    {
+     "title": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
+     "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+     "time": "2027-01-01T11:00:49Z"
+    },
+    {
      "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-     "time": "2027-01-01T03:17:31Z"
+     "time": "2027-01-01T10:52:49Z"
     },
     {
-     "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
-     "url": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
-     "time": "2027-01-01T00:55:40Z"
+     "title": "Viele Tote bei neuen Angriffen Israels in Gaza",
+     "url": "https://www.tagesschau.de/video/video-1709240.html",
+     "time": "2027-01-01T10:17:55Z"
     },
     {
-     "title": "tagesschau mit Gebärdensprache",
-     "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12464.html",
-     "time": "2026-12-31T19:27:39Z"
-    },
-    {
-     "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-     "time": "2026-12-31T19:18:26Z"
-    },
-    {
-     "title": "tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82888.html",
-     "time": "2026-12-31T19:17:40Z"
-    },
-    {
-     "title": "Menschen weltweit feiern den Jahreswechseln",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709150.html",
-     "time": "2026-12-31T19:11:12Z"
-    },
-    {
-     "title": "Verstöße gegen die Waffenruhe und Gefangenenaustausch zwischen Russland und der Ukraine",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html",
-     "time": "2026-12-31T19:09:53Z"
-    },
-    {
-     "title": "Gedenken an die Opfer der Brandkatastrophe im Schweizer Skiort Crans-Montana",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709148.html",
-     "time": "2026-12-31T19:08:23Z"
-    },
-    {
-     "title": "Silvesterfeier in Berlin",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709144.html",
-     "time": "2026-12-31T19:06:09Z"
-    },
-    {
-     "title": "Unfälle bei Hagelschauern - Toter und Verletzte",
-     "url": "https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html",
-     "time": "2026-12-31T17:52:12Z"
-    },
-    {
-     "title": "Tote und Verletzte bei Busunglück im Osten der Türkei",
-     "url": "https://www.tagesschau.de/video/video-1709116.html",
-     "time": "2026-12-31T17:14:14Z"
-    },
-    {
-     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-     "time": "2026-12-31T17:07:55Z"
+     "title": "Wintertransfers in der Bundesliga - zwischen Sinn und Aktionismus",
+     "url": "https://www.sportschau.de/fussball/bundesliga/wintertransfers-fliessende-grenzen-zwischen-sinn-und-aktionismus,wintertransfers-sinnfrage-100.html",
+     "time": "2027-01-01T09:57:32Z"
     }
    ]
   },
@@ -85,64 +85,64 @@
    ],
    "items": [
     {
-     "title": "Handelskonflikt flammt neu auf – USA wollen Autozölle gegen Kanada auf 35 Prozent erhöhen",
-     "url": "https://www.srf.ch/news/international/handelskonflikt-flammt-neu-auf-usa-wollen-autozoelle-gegen-kanada-auf-35-prozent-erhoehen",
-     "time": "2027-01-01T02:59:42Z"
+     "title": "Tragödie von Crans-Montana – Cassis: «Ihr habt ein Recht auf die Wahrheit»",
+     "url": "https://www.srf.ch/news/schweiz/tragoedie-von-crans-montana-cassis-ihr-habt-ein-recht-auf-die-wahrheit",
+     "time": "2027-01-01T12:05:03Z"
     },
     {
-     "title": "Silvesterticker – Happy New Year! Die Schweiz startet ins 2027",
-     "url": "https://www.srf.ch/news/schweiz/silvesterticker-happy-new-year-die-schweiz-startet-ins-2027",
-     "time": "2027-01-01T01:54:36Z"
+     "title": "United Cup in Australien – Bencic mit Auftaktpleite: Schweiz gegen Polen in Rücklage",
+     "url": "https://www.srf.ch/sport/tennis/tennis-allgemein/united-cup-in-australien-bencic-mit-auftaktpleite-schweiz-gegen-polen-in-ruecklage",
+     "time": "2027-01-01T11:52:06Z"
     },
     {
-     "title": "WM in Edmonton – U20-Nati spielt sich für Viertelfinal in Form",
-     "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/wm-in-edmonton-u20-nati-spielt-sich-fuer-viertelfinal-in-form",
-     "time": "2026-12-31T21:03:09Z"
+     "title": "Tour de Ski: 1. Etappe, Sprint – Grond bei schwierigen Bedingungen 10. – Kläbo mit Saisonpremiere",
+     "url": "https://www.srf.ch/sport/mehr-sport/langlauf/tour-de-ski-1-etappe-sprint-grond-bei-schwierigen-bedingungen-10-klaebo-mit-saisonpremiere",
+     "time": "2027-01-01T11:07:45Z"
     },
     {
-     "title": "David Vocat – Feuerwehrchef von Crans-Montana tritt zurück",
-     "url": "https://www.srf.ch/news/schweiz/david-vocat-feuerwehrchef-von-crans-montana-tritt-zurueck",
-     "time": "2026-12-31T20:30:29Z"
+     "title": "Neues Namensrecht ab 2027 – Der Doppelname ist zurück – bringt er nun Gleichstellung?",
+     "url": "https://www.srf.ch/radio-srf-1/mundart/neues-namensrecht-ab-2027-der-doppelname-ist-zurueck-bringt-er-nun-gleichstellung",
+     "time": "2027-01-01T10:50:51Z"
     },
     {
-     "title": "Krieg in der Ukraine – Ukraine meldet drei Tote – trotz Neujahrs-Waffenruhe",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-meldet-drei-tote-trotz-neujahrs-waffenruhe",
-     "time": "2026-12-31T19:34:27Z"
+     "title": "Bilanz an Neujahr – Mehrere Festnahmen in Zürich: Schweizer Polizeien im Dauereinsatz",
+     "url": "https://www.srf.ch/news/schweiz/bilanz-an-neujahr-mehrere-festnahmen-in-zuerich-schweizer-polizeien-im-dauereinsatz",
+     "time": "2027-01-01T09:55:26Z"
     },
     {
-     "title": "Massive Schneefälle – Dutzende Lawinentote in Indiens Kaschmir",
-     "url": "https://www.srf.ch/news/international/massive-schneefaelle-dutzende-lawinentote-in-indiens-kaschmir",
-     "time": "2026-12-31T19:14:30Z"
+     "title": "Krieg im Nahen Osten – Berichte: Viele Tote bei neuen Angriffen Israels auf Gaza",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-berichte-viele-tote-bei-neuen-angriffen-israels-auf-gaza",
+     "time": "2027-01-01T09:50:26Z"
     },
     {
-     "title": "Bundesratsfoto 2027 – Landesregierung posiert auf der Bahnkarte der Schweiz",
-     "url": "https://www.srf.ch/news/schweiz/bundesratsfoto-2027-landesregierung-posiert-auf-der-bahnkarte-der-schweiz",
-     "time": "2026-12-31T19:11:59Z"
+     "title": "Beliebte illegale Droge – Warum immer mehr Kokain nach Europa gelangt",
+     "url": "https://www.srf.ch/news/dialog/beliebte-illegale-droge-warum-immer-mehr-kokain-nach-europa-gelangt",
+     "time": "2027-01-01T09:50:16Z"
     },
     {
-     "title": "Schweizer Hilfe für Star – Lüthi soll Sabalenka zurück auf den Tennis-Thron führen",
-     "url": "https://www.srf.ch/sport/tennis/wta-tour/schweizer-hilfe-fuer-star-luethi-soll-sabalenka-zurueck-auf-den-tennis-thron-fuehren",
-     "time": "2026-12-31T18:09:23Z"
+     "title": "Krieg in der Ukraine – Ukraine meldet mehrere Tote – trotz Neujahrs-Waffenruhe",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-meldet-mehrere-tote-trotz-neujahrs-waffenruhe",
+     "time": "2027-01-01T08:11:34Z"
     },
     {
-     "title": "Sinkende Geburtenrate – China, Finnland, Schweiz: So wollen Länder Lust auf Kinder machen",
-     "url": "https://www.srf.ch/news/international/sinkende-geburtenrate-china-finnland-schweiz-so-wollen-laender-lust-auf-kinder-machen",
-     "time": "2026-12-31T17:48:03Z"
+     "title": "NHL in der Nacht auf Freitag – Moser mit Assist – Utah gewinnt echte «Winter Classics»",
+     "url": "https://www.srf.ch/sport/eishockey/nhl/nhl-in-der-nacht-auf-freitag-moser-mit-assist-utah-gewinnt-echte-winter-classics",
+     "time": "2027-01-01T07:52:25Z"
     },
     {
-     "title": "Krieg im Nahen Osten – USA beschlagnahmen weitere Krypto-Vermögen Irans",
-     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-usa-beschlagnahmen-weitere-krypto-vermoegen-irans",
-     "time": "2026-12-31T17:22:13Z"
+     "title": "Säen, pflanzen, giessen – Gartentrends 2027: Blumenmischungen, Yuzu und Gurken anbauen",
+     "url": "https://www.srf.ch/radio-srf-1/saeen-pflanzen-giessen-gartentrends-2027-blumenmischungen-yuzu-und-gurken-anbauen",
+     "time": "2027-01-01T07:37:55Z"
     },
     {
-     "title": "Uno-Abzug im Libanon – Die letzte Patrouille",
-     "url": "https://www.srf.ch/news/dialog/uno-abzug-im-libanon-die-letzte-patrouille",
-     "time": "2026-12-31T17:02:49Z"
+     "title": "Konflikt zwischen USA und Kuba – Trump dringt auf Anwendung von Gesetz aus dem Kalten Krieg",
+     "url": "https://www.srf.ch/news/international/usa/konflikt-zwischen-usa-und-kuba-trump-dringt-auf-anwendung-von-gesetz-aus-dem-kalten-krieg",
+     "time": "2027-01-01T07:08:48Z"
     },
     {
-     "title": "Windiger Jahreswechsel – Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?",
-     "url": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu",
-     "time": "2026-12-31T16:13:02Z"
+     "title": "«3 vo 5» – das Kultquiz – 25 Jahre Euro-Bargeld: Wie gut kennen Sie die Währung?",
+     "url": "https://www.srf.ch/radio-srf-1/3-vo-5-das-kultquiz-25-jahre-euro-bargeld-wie-gut-kennen-sie-die-waehrung",
+     "time": "2027-01-01T06:44:40Z"
     }
    ]
   },
@@ -157,54 +157,54 @@
    ],
    "items": [
     {
-     "title": "Francia, esplosione durante un falò causa una ventina di feriti",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/francia-esplosione-durante-un-falo-causa-una-ventina-di-feriti_2dd85f0d-379d-4a4c-9a2b-4cc9835f1a20.html",
-     "time": "2027-01-01T03:01:30Z"
+     "title": "E' morto Ettore Salvini, padre del leader della Lega",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/e-morto-ettore-salvini-padre-del-leader-della-lega_62c7c65b-5363-475d-a2cc-911a22fcaffe.html",
+     "time": "2027-01-01T11:40:44Z"
     },
     {
-     "title": "Trump, 'la famiglia Castro? Immagino che lascerà Cuba'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/trump-la-famiglia-castro-immagino-che-lascera-cuba_e35c1252-802e-4727-9553-60af87a5df72.html",
-     "time": "2027-01-01T02:55:09Z"
+     "title": "Il Papa, 'profondo dolore per i cristiani uccisi in Mozambico'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/il-papa-profondo-dolore-per-i-cristiani-uccisi-in-mozambico_5f25907a-7f8f-403a-bc03-cdbed880cc56.html",
+     "time": "2027-01-01T11:33:54Z"
     },
     {
-     "title": "Trump, 'nulla di imminente sull'Iran, ma si stanno comportando male'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/trump-nulla-di-imminente-sulliran-ma-si-stanno-comportando-male_5aec8fd8-cf30-4d9c-9078-a3b3cf3990ad.html",
-     "time": "2027-01-01T02:39:39Z"
+     "title": "Scatta l'aumento dei pedaggi autostradali, da oggi +2,1%",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21_cbced009-c54e-4854-96e4-294dd7ca20c8.html",
+     "time": "2027-01-01T10:54:34Z"
     },
     {
-     "title": "Teheran, 'droni Iran a Cuba? Una menzogna bella e buona'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/teheran-droni-iran-a-cuba-una-menzogna-bella-e-buona_174a5db8-3250-436c-926c-bf2e7c1326c0.html",
-     "time": "2027-01-01T02:14:05Z"
+     "title": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_97d47032-b007-4a34-98b3-78a0d08d91be.html",
+     "time": "2027-01-01T10:46:00Z"
     },
     {
-     "title": "Carney, 'ingiustificati i dazi Usa al 35% su auto e componenti dal Canada'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_20909eb0-5f8c-40e0-affb-326e234f3c9a.html",
-     "time": "2026-12-31T23:29:14Z"
+     "title": "Mosca, le forze russe continuano a rispettare rigorosamente la tregua",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/mosca-le-forze-russe-continuano-a-rispettare-rigorosamente-la-tregua_67e1a85a-3be7-4ed7-b6a9-450d3974187f.html",
+     "time": "2027-01-01T10:27:43Z"
     },
     {
-     "title": "Trump rialza al 35% i dazi su auto e componentistica dal Canada",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-rialza-al-35-i-dazi-su-auto-e-componentistica-dal-canada_0216eac7-ec5f-4b2a-a4a8-9767866ef67f.html",
-     "time": "2026-12-31T22:57:17Z"
+     "title": "Mattarella, conflitti di inusitata drammaticità e minacce nucleari",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_0a9ea69f-ba4f-4bd7-9b48-1e4f091c9640.html",
+     "time": "2027-01-01T10:10:44Z"
     },
     {
-     "title": "Trump, 'Lee Zeldin nuovo ambasciatore Usa ad interim presso l'Onu'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-lee-zeldin-nuovo-ambasciatore-usa-ad-interim-presso-lonu_da851b04-89cc-468c-b2b5-9fc80cbb4acc.html",
-     "time": "2026-12-31T21:33:04Z"
+     "title": "Media, 7 membri di una famiglia tra le 14 vittime dei raid israeliani a Gaza",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/media-7-membri-di-una-famiglia-tra-le-14-vittime-dei-raid-israeliani-a-gaza_19786bb7-db6c-47d9-8973-80b11e3208a3.html",
+     "time": "2027-01-01T09:58:45Z"
     },
     {
-     "title": "Kiev, 3 morti e 11 feriti in violazioni della tregua da parte dei russi",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_c25e6a4f-1f60-4280-8064-e8fb7eaeddd8.html",
-     "time": "2026-12-31T20:01:01Z"
+     "title": "Rincari in vista per le sigarette, nel 2027 doppio rialzo delle accise",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_8ada993e-378d-4b63-9b2c-45e7f12759da.html",
+     "time": "2027-01-01T09:47:05Z"
     },
     {
-     "title": "Trump, 'lavoriamo all'evacuazione degli americani da Cuba'",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/trump-lavoriamo-allevacuazione-degli-americani-da-cuba_8f6afbb9-a129-4b37-9ad7-2fb02cb83b87.html",
-     "time": "2026-12-31T19:37:21Z"
+     "title": "Un uomo spara contro ristorante etnico e ferisce tre stranieri",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/un-uomo-spara-contro-ristorante-etnico-e-ferisce-tre-stranieri_b8c8c4d7-dbee-484c-a36a-1b860b5d01ad.html",
+     "time": "2027-01-01T09:35:49Z"
     },
     {
-     "title": "Media, veicoli militari armati e soldati all'Avana dopo il raid Usa",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/31/media-veicoli-militari-armati-e-soldati-allavana-dopo-il-raid-usa_271a2393-a0c5-491a-b115-fe235bb383e9.html",
-     "time": "2026-12-31T18:59:51Z"
+     "title": "Raul Castro rompe il silenzio, 'Cuba supererà ogni ostacolo'",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/raul-castro-rompe-il-silenzio-cuba-superera-ogni-ostacolo_32047ca0-30d0-44e0-a3e8-49802400edbd.html",
+     "time": "2027-01-01T07:54:56Z"
     }
    ]
   },
@@ -215,6 +215,36 @@
    "countries": [],
    "items": [
     {
+     "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+     "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T12:16:53Z"
+    },
+    {
+     "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T11:53:42Z"
+    },
+    {
+     "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T11:03:29Z"
+    },
+    {
+     "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T10:41:37Z"
+    },
+    {
+     "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+     "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T06:13:43Z"
+    },
+    {
+     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+     "time": "2027-01-01T04:10:27Z"
+    },
+    {
      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
      "time": "2027-01-01T02:52:11Z"
@@ -223,11 +253,6 @@
      "title": "California's Rose Parade postponed for first time ever over relentless storm",
      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
      "time": "2027-01-01T02:43:08Z"
-    },
-    {
-     "title": "At least 60 dead after avalanche buries Kashmir village",
-     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-     "time": "2027-01-01T01:43:18Z"
     },
     {
      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
@@ -240,39 +265,14 @@
      "time": "2027-01-01T00:38:44Z"
     },
     {
-     "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T23:49:15Z"
-    },
-    {
      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-31T22:01:34Z"
     },
     {
-     "title": "Trump says US working to get stranded Americans out of Cuba",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T21:46:27Z"
-    },
-    {
      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
      "time": "2026-12-31T21:12:28Z"
-    },
-    {
-     "title": "'The toughest year for Cubans' - BBC reports from Havana",
-     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T21:09:02Z"
-    },
-    {
-     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T20:15:31Z"
-    },
-    {
-     "title": "'This is no way to live': Cubans call for change after US strikes",
-     "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-     "time": "2026-12-31T17:51:20Z"
     }
    ]
   }
